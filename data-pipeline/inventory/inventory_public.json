@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-02T00:22:42.337822+00:00",
- "code_version": "e9889fa",
- "runtime_s": 1086.7,
+ "generated_utc": "2026-12-03T05:33:21.858979+00:00",
+ "code_version": "e183b20",
+ "runtime_s": 605.0,
  "data_span": {
   "first": "2023-01-01",
-  "last": "2026-11-28"
+  "last": "2026-11-29"
  },
- "n_pixels": 20696813,
+ "n_pixels": 20723876,
  "n_tested": 61,
  "n_confirmed": 10,
  "n_detected": 13,
@@ -26,8 +26,8 @@
   "n_reviewed": 0
  },
  "fx": {
-  "inr_per_usd": 92.5,
-  "source": "ECB reference rate via frankfurter.dev, 2026-12-01"
+  "inr_per_usd": 92.99,
+  "source": "ECB reference rate via frankfurter.dev, 2026-12-02"
  },
  "method": {
   "stack": "wind-rotated, footprint-drizzled, plane background, monsoon (Jun-Sep) excluded, noise-weighted, albedo/AOT bias removed (ABD)",
@@ -59,7 +59,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 8.057345146308622,
+     "z": 8.061119984752636,
      "passed": true,
      "false_pass_rate": 0.08333333333333333,
      "independence": "same data, different estimator"
@@ -67,7 +67,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 7.969064829332784,
-     "z_late": 9.064222671360572,
+     "z_late": 9.0759611088059,
      "passed": true,
      "status": "evaluated",
      "false_pass_rate": 0.041666666666666664,
@@ -75,7 +75,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": 3.8722623678057264,
+     "z": 3.868078408178115,
      "passed": true,
      "false_pass_rate": 0.041666666666666664,
      "independence": "independent species, same overpasses"
@@ -100,15 +100,15 @@
     "organisation": null
    },
    "status": "confirmed",
-   "z": 8.735927410548058,
-   "p": 6.597140032511458e-09,
-   "q": 6.299655091252505e-07,
-   "rate_gamma1_kg_h": 20717.47209143511,
-   "null_floor_1sigma_kg_h": 2559.980936315031,
+   "z": 8.709088220675312,
+   "p": 6.966563881026959e-09,
+   "q": 6.652420504243868e-07,
+   "rate_gamma1_kg_h": 20643.26132838667,
+   "null_floor_1sigma_kg_h": 2559.3471620459663,
    "rate_t_h": {
-    "p16": 25.610303946772476,
-    "p50": 30.16579320389873,
-    "p84": 35.150535622170786,
+    "p16": 25.6029463137644,
+    "p50": 30.179307106540822,
+    "p84": 35.082055097541684,
     "upper_limit_p84": null
    },
    "gamma": {
@@ -166,38 +166,38 @@
    },
    "chemistry": {
     "status": "classified",
-    "ratio": 0.535684408298346,
+    "ratio": 0.5399127947793159,
     "ci68": [
-     0.5083516527557433,
-     0.5668336729108157
+     0.5060366922618078,
+     0.5703153047322977
     ],
     "process": "non-combustion: anaerobic decay, coal seam or gas release (CO/CH4 < 1)",
-    "n_overpasses": 307
+    "n_overpasses": 308
    },
    "priority": {
     "avoidable_tco2e20_per_yr": [
-     10132737.995784333,
-     13826634.54147898,
-     18421130.074378185
+     10176417.385986932,
+     13846479.987651732,
+     18454803.83430613
     ],
     "abatement_cost_inr_per_yr": [
-     1360891344.4423568,
-     2070353628.4494553,
-     2989180059.8478904
+     1379837547.0544434,
+     2074167222.8462782,
+     3013878980.5921593
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     462.5654849230896,
-     655.4325214444463,
-     1003.5922641871471
+     460.12803361648156,
+     651.9787729312951,
+     998.3039161469741
     ],
-    "p_real": 0.9999993700344909,
+    "p_real": 0.9999993347579496,
     "sector": "landfill",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
-    "n_overpasses": 307,
+    "n_overpasses": 308,
     "first_overpass": "2023-01-07",
-    "last_overpass": "2026-11-26",
+    "last_overpass": "2026-11-29",
     "overpasses_per_month": {
      "2023-01": 7,
      "2023-02": 14,
@@ -229,13 +229,13 @@
      "2026-04": 7,
      "2026-05": 6,
      "2026-10": 10,
-     "2026-11": 16
+     "2026-11": 17
     },
-    "mean_wind10_ms": 2.737500423372581
+    "mean_wind10_ms": 2.7318662052198563
    },
    "tasking": {
     "voi": 0.0,
-    "p_real_ramp": 0.9999999999997689
+    "p_real_ramp": 0.9999999999997183
    },
    "priority_rank": 1
   },
@@ -256,7 +256,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 6.154461087773767,
+     "z": 6.167431035992147,
      "passed": true,
      "false_pass_rate": 0.0,
      "independence": "same data, different estimator"
@@ -264,7 +264,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 8.658048066472583,
-     "z_late": 6.089180592229792,
+     "z_late": 6.131875465972614,
      "passed": true,
      "status": "evaluated",
      "false_pass_rate": 0.0,
@@ -272,7 +272,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": 7.147273444194058,
+     "z": 7.172302959093478,
      "passed": true,
      "false_pass_rate": 0.041666666666666664,
      "independence": "independent species, same overpasses"
@@ -297,15 +297,15 @@
     "organisation": null
    },
    "status": "confirmed",
-   "z": 7.781400451717709,
-   "p": 4.8470053967889134e-08,
-   "q": 2.777063582831257e-06,
-   "rate_gamma1_kg_h": 26926.450292694873,
-   "null_floor_1sigma_kg_h": 3636.9180861314135,
+   "z": 7.807864250182012,
+   "p": 4.5790759041843225e-08,
+   "q": 2.6235549366119654e-06,
+   "rate_gamma1_kg_h": 26927.88788780353,
+   "null_floor_1sigma_kg_h": 3624.2859205622417,
    "rate_t_h": {
-    "p16": 30.995437726055222,
-    "p50": 36.96792495469892,
-    "p84": 43.373093037091174,
+    "p16": 31.06076957538877,
+    "p50": 36.98637317296735,
+    "p84": 43.34090534096996,
     "upper_limit_p84": null
    },
    "gamma": {
@@ -363,38 +363,38 @@
    },
    "chemistry": {
     "status": "classified",
-    "ratio": 0.6079565382395921,
+    "ratio": 0.6100088544967937,
     "ci68": [
-     0.5766299982095994,
-     0.6376223309782076
+     0.5830153844557939,
+     0.6337938841390275
     ],
     "process": "non-combustion: anaerobic decay, coal seam or gas release (CO/CH4 < 1)",
-    "n_overpasses": 270
+    "n_overpasses": 271
    },
    "priority": {
     "avoidable_tco2e20_per_yr": [
-     12450082.328875182,
-     16926649.54278093,
-     22687198.30226651
+     12362908.537570084,
+     16955832.672331348,
+     22614768.0859165
     ],
     "abatement_cost_inr_per_yr": [
-     1676719042.9471092,
-     2562983735.8610682,
-     3767170088.437085
+     1684291315.8842542,
+     2578912753.0524406,
+     3769969776.107924
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     452.8692840390205,
-     653.8410933481407,
-     998.20167879422
+     450.48301112127325,
+     650.3958535216469,
+     992.9419234597177
     ],
-    "p_real": 0.9999972229364171,
+    "p_real": 0.9999973764450634,
     "sector": "landfill",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
-    "n_overpasses": 270,
+    "n_overpasses": 271,
     "first_overpass": "2023-01-16",
-    "last_overpass": "2026-11-24",
+    "last_overpass": "2026-11-29",
     "overpasses_per_month": {
      "2023-01": 5,
      "2023-02": 9,
@@ -425,13 +425,13 @@
      "2026-04": 6,
      "2026-05": 1,
      "2026-10": 9,
-     "2026-11": 13
+     "2026-11": 14
     },
-    "mean_wind10_ms": 2.040679930037267
+    "mean_wind10_ms": 2.0377160298751194
    },
    "tasking": {
     "voi": 0.0,
-    "p_real_ramp": 0.9999999998322316
+    "p_real_ramp": 0.9999999998585439
    },
    "priority_rank": 2
   },
@@ -574,18 +574,18 @@
      46424568.85603324
     ],
     "abatement_cost_inr_per_yr": [
-     3529941824.9322762,
-     5480716937.231335,
-     7694897044.112423
+     3548640976.221106,
+     5509749924.250182,
+     7735659201.42718
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     464.5503868797026,
-     652.910771321425,
-     1000.838316804647
+     462.1024925946068,
+     649.4703338771031,
+     995.5645155869433
     ],
     "p_real": 0.9999999998474105,
     "sector": "landfill",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 165,
@@ -771,18 +771,18 @@
      39999852.57167544
     ],
     "abatement_cost_inr_per_yr": [
-     2831608383.313711,
-     4433104470.763895,
-     6544547826.565379
+     2846608254.7496433,
+     4456587943.095509,
+     6579216242.079077
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     455.7568193581196,
-     647.530669787509,
-     976.4965019020748
+     453.3552617553077,
+     644.1185821630777,
+     971.3509670495959
     ],
     "p_real": 0.9992668924325018,
     "sector": "landfill",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 331,
@@ -848,7 +848,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 4.370385379816718,
+     "z": 4.375558501219221,
      "passed": true,
      "false_pass_rate": 0.0,
      "independence": "same data, different estimator"
@@ -856,7 +856,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 4.069910287324197,
-     "z_late": 4.5116487311622375,
+     "z_late": 4.531046661367939,
      "passed": true,
      "status": "evaluated",
      "false_pass_rate": 0.041666666666666664,
@@ -864,7 +864,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": 8.83918697850197,
+     "z": 8.745921805570555,
      "passed": true,
      "false_pass_rate": 0.041666666666666664,
      "independence": "independent species, same overpasses"
@@ -889,15 +889,15 @@
     "organisation": null
    },
    "status": "confirmed",
-   "z": 4.714843515440396,
-   "p": 6.006602475156894e-05,
-   "q": 0.0024581771371885307,
-   "rate_gamma1_kg_h": 9820.822050817904,
-   "null_floor_1sigma_kg_h": 2309.934513790156,
+   "z": 4.725698061110013,
+   "p": 5.8494589923815146e-05,
+   "q": 0.002393866818965494,
+   "rate_gamma1_kg_h": 9808.852568845032,
+   "null_floor_1sigma_kg_h": 2303.15797411307,
    "rate_t_h": {
-    "p16": 10.895699302129739,
-    "p50": 14.207456270775996,
-    "p84": 17.86592936926768,
+    "p16": 10.980337729867403,
+    "p50": 14.363293901769897,
+    "p84": 17.940824651660257,
     "upper_limit_p84": null
    },
    "gamma": {
@@ -955,38 +955,38 @@
    },
    "chemistry": {
     "status": "inconclusive",
-    "ratio": 1.028262300481716,
+    "ratio": 1.019621176132572,
     "ci68": [
-     0.9403697263412226,
-     1.1243774600476166
+     0.9272431481983082,
+     1.1167662903867195
     ],
     "process": null,
-    "n_overpasses": 421
+    "n_overpasses": 422
    },
    "priority": {
     "avoidable_tco2e20_per_yr": [
-     4443785.744965218,
-     6487026.335378829,
-     9024548.823758805
+     4480624.838530265,
+     6537680.300045885,
+     9044585.423118107
     ],
     "abatement_cost_inr_per_yr": [
-     614817274.6921166,
-     981238387.6824636,
-     1466194917.8872857
+     627996001.7744712,
+     987840966.137285,
+     1476603271.1508813
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     459.766469194864,
-     645.2181545609163,
-     974.4909056362014
+     457.3732676102585,
+     641.8596297154322,
+     969.4184322484917
     ],
-    "p_real": 0.9975418228628115,
+    "p_real": 0.9976061331810345,
     "sector": "landfill",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
-    "n_overpasses": 421,
+    "n_overpasses": 422,
     "first_overpass": "2023-01-01",
-    "last_overpass": "2026-11-28",
+    "last_overpass": "2026-11-29",
     "overpasses_per_month": {
      "2023-01": 22,
      "2023-02": 18,
@@ -1018,13 +1018,13 @@
      "2026-04": 16,
      "2026-05": 13,
      "2026-10": 12,
-     "2026-11": 14
+     "2026-11": 15
     },
-    "mean_wind10_ms": 2.5642621929579494
+    "mean_wind10_ms": 2.567242161753987
    },
    "tasking": {
     "voi": 0.0,
-    "p_real_ramp": 0.999347421750916
+    "p_real_ramp": 0.9993716707348816
    },
    "priority_rank": 5
   },
@@ -1167,18 +1167,18 @@
      48142073.26340523
     ],
     "abatement_cost_inr_per_yr": [
-     3654473994.0658636,
-     5577980275.5960655,
-     7930567687.503866
+     3673832829.2776713,
+     5607528495.434359,
+     7972578262.280912
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     457.29367021694515,
-     644.5049359487009,
-     998.7524595776144
+     454.88401435710745,
+     641.1087920771571,
+     993.4896495422017
     ],
     "p_real": 0.9999999605996626,
     "sector": "landfill",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 159,
@@ -1243,7 +1243,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 2.5127740980072546,
+     "z": 2.505375189833115,
      "passed": true,
      "false_pass_rate": 0.041666666666666664,
      "independence": "same data, different estimator"
@@ -1251,7 +1251,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 3.557059257443163,
-     "z_late": 3.789352509231893,
+     "z_late": 3.7542946355840514,
      "passed": true,
      "status": "evaluated",
      "false_pass_rate": 0.0,
@@ -1259,7 +1259,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": 3.072548412764295,
+     "z": 3.080626180136941,
      "passed": true,
      "false_pass_rate": 0.0,
      "independence": "independent species, same overpasses"
@@ -1284,15 +1284,15 @@
     "organisation": null
    },
    "status": "confirmed",
-   "z": 4.046232081604196,
-   "p": 0.00030719580585072086,
-   "q": 0.009778114015072628,
-   "rate_gamma1_kg_h": 12769.529248471878,
-   "null_floor_1sigma_kg_h": 3328.946201833282,
+   "z": 4.022647406109814,
+   "p": 0.0003253192172772743,
+   "q": 0.010354986419889979,
+   "rate_gamma1_kg_h": 12706.715577116203,
+   "null_floor_1sigma_kg_h": 3331.8964190260413,
    "rate_t_h": {
-    "p16": 12.540929450378767,
-    "p50": 17.234316273508956,
-    "p84": 22.270233299190295,
+    "p16": 12.35983153994051,
+    "p50": 17.331975219751687,
+    "p84": 22.32084557702308,
     "upper_limit_p84": null
    },
    "gamma": {
@@ -1350,38 +1350,38 @@
    },
    "chemistry": {
     "status": "classified",
-    "ratio": 0.7106638995317558,
+    "ratio": 0.7273878708789104,
     "ci68": [
-     0.6105638146562773,
-     0.874517271574281
+     0.5928110203109421,
+     0.8880972589714672
     ],
     "process": "non-combustion: anaerobic decay, coal seam or gas release (CO/CH4 < 1)",
-    "n_overpasses": 147
+    "n_overpasses": 148
    },
    "priority": {
     "avoidable_tco2e20_per_yr": [
-     5220748.728680193,
-     7891781.706873401,
-     11174303.952918086
+     5095996.872703406,
+     7878421.405188519,
+     11219466.75206569
     ],
     "abatement_cost_inr_per_yr": [
-     715029864.3156885,
-     1174095786.3471222,
-     1822541183.8388946
+     716674995.0608989,
+     1176791330.0486135,
+     1840267204.956893
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     458.40151963765993,
-     644.0915400801734,
-     994.8483663621847
+     455.7203828486501,
+     640.3243241142143,
+     989.0296148086379
     ],
-    "p_real": 0.9902218859849273,
+    "p_real": 0.98964501358011,
     "sector": "landfill",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
-    "n_overpasses": 147,
+    "n_overpasses": 148,
     "first_overpass": "2023-01-07",
-    "last_overpass": "2026-11-28",
+    "last_overpass": "2026-11-29",
     "overpasses_per_month": {
      "2023-01": 13,
      "2023-02": 13,
@@ -1409,13 +1409,13 @@
      "2026-04": 2,
      "2026-05": 1,
      "2026-10": 1,
-     "2026-11": 8
+     "2026-11": 9
     },
-    "mean_wind10_ms": 2.7613904617941323
+    "mean_wind10_ms": 2.761724408899518
    },
    "tasking": {
     "voi": 0.0,
-    "p_real_ramp": 0.9945553617521292
+    "p_real_ramp": 0.9941762438727448
    },
    "priority_rank": 7
   },
@@ -1436,7 +1436,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 4.149400517471022,
+     "z": 4.14711637652915,
      "passed": true,
      "false_pass_rate": 0.041666666666666664,
      "independence": "same data, different estimator"
@@ -1444,7 +1444,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 3.9031976103235237,
-     "z_late": 1.3232629154460795,
+     "z_late": 1.3195522857810738,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.0,
@@ -1452,7 +1452,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": 2.7484357525058907,
+     "z": 2.7493966002121306,
      "passed": true,
      "false_pass_rate": 0.041666666666666664,
      "independence": "independent species, same overpasses"
@@ -1477,15 +1477,15 @@
     "organisation": null
    },
    "status": "confirmed",
-   "z": 3.841803355649957,
-   "p": 0.0005042652571437069,
-   "q": 0.014445792474551003,
+   "z": 3.832860645205483,
+   "p": 0.0005152801566538104,
+   "q": 0.014761338608647732,
    "rate_gamma1_kg_h": 13658.620786897634,
-   "null_floor_1sigma_kg_h": 4125.070378151107,
+   "null_floor_1sigma_kg_h": 4132.812372084724,
    "rate_t_h": {
-    "p16": 14.725518357650785,
-    "p50": 20.617216081790176,
-    "p84": 26.51426744050477,
+    "p16": 14.703484296300132,
+    "p50": 20.610215752589205,
+    "p84": 26.51651998276574,
     "upper_limit_p84": null
    },
    "gamma": {
@@ -1553,23 +1553,23 @@
    },
    "priority": {
     "avoidable_tco2e20_per_yr": [
-     6152024.008489571,
-     9297327.510085076,
-     13367934.193180088
+     6144034.239217363,
+     9295115.429344289,
+     13366408.283200234
     ],
     "abatement_cost_inr_per_yr": [
-     848482482.0179058,
-     1377919119.7382896,
-     2148219790.294706
+     851774163.7424045,
+     1384599546.7376688,
+     2159210286.1199546
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     453.75035060378195,
-     642.3391651729464,
-     993.2844585587563
+     451.21485355728316,
+     638.7498587316858,
+     987.7341161564691
     ],
-    "p_real": 0.985554207525449,
+    "p_real": 0.9852386613913523,
     "sector": "landfill",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 385,
@@ -1612,7 +1612,7 @@
    },
    "tasking": {
     "voi": 0.0,
-    "p_real_ramp": 0.9904045884040479
+    "p_real_ramp": 0.990172269758298
    },
    "priority_rank": 8
   },
@@ -1633,7 +1633,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 5.513485387412179,
+     "z": 5.469845026426603,
      "passed": true,
      "false_pass_rate": 0.0,
      "independence": "same data, different estimator"
@@ -1641,7 +1641,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 7.13940615385623,
-     "z_late": 3.982088479414918,
+     "z_late": 4.165527697137929,
      "passed": true,
      "status": "evaluated",
      "false_pass_rate": 0.0,
@@ -1649,7 +1649,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": 0.5008874715490265,
+     "z": 0.49338855371669954,
      "passed": false,
      "false_pass_rate": 0.0,
      "independence": "independent species, same overpasses"
@@ -1674,15 +1674,15 @@
     "organisation": null
    },
    "status": "confirmed",
-   "z": 8.044123001027394,
-   "p": 2.7671341786833974e-08,
-   "q": 1.981766814598619e-06,
-   "rate_gamma1_kg_h": 15270.362398312946,
-   "null_floor_1sigma_kg_h": 1933.5979139755723,
+   "z": 8.190570437681277,
+   "p": 2.0323455963079127e-08,
+   "q": 1.4555257528115284e-06,
+   "rate_gamma1_kg_h": 15223.243364055876,
+   "null_floor_1sigma_kg_h": 1896.2467054301821,
    "rate_t_h": {
-    "p16": 15.98193041557299,
-    "p50": 19.435510831580324,
-    "p84": 23.125952046383908,
+    "p16": 16.090872545443215,
+    "p50": 19.42762761441594,
+    "p84": 23.174671976382587,
     "upper_limit_p84": null
    },
    "gamma": {
@@ -1716,38 +1716,38 @@
    },
    "chemistry": {
     "status": "classified",
-    "ratio": 0.05742894789205916,
+    "ratio": 0.05928201120199281,
     "ci68": [
-     0.007631218232475166,
-     0.1134104445375347
+     0.005385478734586079,
+     0.10900918821016384
     ],
     "process": "non-combustion: anaerobic decay, coal seam or gas release (CO/CH4 < 1)",
-    "n_overpasses": 265
+    "n_overpasses": 266
    },
    "priority": {
     "avoidable_tco2e20_per_yr": [
-     6188419.565674094,
-     8388651.972874904,
-     11193403.831176234
+     6214732.559790783,
+     8405942.299284138,
+     11207752.378821397
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     1385368492.0281072,
-     3610284272.304952
+     1389016236.6719341,
+     3595259146.5714426
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     230.1837455103811,
-     622.5666327795532,
-     7206752.464685272
+     228.97093950376689,
+     619.2864161418471,
+     7206756.257181857
     ],
-    "p_real": 0.9999980182331853,
+    "p_real": 0.9999985444742472,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
-    "n_overpasses": 265,
+    "n_overpasses": 266,
     "first_overpass": "2023-01-04",
-    "last_overpass": "2026-11-28",
+    "last_overpass": "2026-11-29",
     "overpasses_per_month": {
      "2023-01": 6,
      "2023-02": 3,
@@ -1779,13 +1779,13 @@
      "2026-04": 6,
      "2026-05": 9,
      "2026-10": 14,
-     "2026-11": 13
+     "2026-11": 14
     },
-    "mean_wind10_ms": 2.655337168325051
+    "mean_wind10_ms": 2.6560973957912086
    },
    "tasking": {
     "voi": 0.0,
-    "p_real_ramp": 0.9999999999700773
+    "p_real_ramp": 0.9999999999888849
    },
    "priority_rank": 9
   },
@@ -1937,18 +1937,18 @@
      12301870.482259171
     ],
     "abatement_cost_inr_per_yr": [
-     117520323.57313573,
-     2479308495.1169844,
-     5093348879.827681
+     118142863.6655772,
+     2492442129.307334,
+     5120329863.082983
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     179.21684559740135,
-     345.82493938962205,
-     7068.666754554813
+     178.27248325367913,
+     344.0026550547375,
+     7031.419236437469
     ],
     "p_real": 0.9958364871081862,
     "sector": "coal",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 216,
@@ -2134,17 +2134,17 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     3330791495.559654,
-     9043181885.078182
+     3348435688.346943,
+     9091086308.036974
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     223.59735879494616,
-     611.2016342088373,
+     222.4191384937361,
+     607.9809782161249,
      6923712.476550072
     ],
     "p_real": 0.9475640092358336,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 202,
@@ -2183,7 +2183,7 @@
    "tasking": {
     "voi": 1.9134446557642866,
     "p_real_ramp": 0.9608672509327877,
-    "rank": 30,
+    "rank": 29,
     "recommend": false
    },
    "priority_rank": 11
@@ -2205,7 +2205,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 3.5468314835647092,
+     "z": 3.549439614814993,
      "passed": true,
      "false_pass_rate": 0.0,
      "independence": "same data, different estimator"
@@ -2213,7 +2213,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 2.5373681956188348,
-     "z_late": 2.1621328534844095,
+     "z_late": 2.169469734856597,
      "passed": true,
      "status": "evaluated",
      "false_pass_rate": 0.0,
@@ -2221,7 +2221,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": 1.8594637351539707,
+     "z": 1.8631049211720765,
      "passed": false,
      "false_pass_rate": 0.041666666666666664,
      "independence": "independent species, same overpasses"
@@ -2246,15 +2246,15 @@
     "organisation": null
    },
    "status": "detected",
-   "z": 3.119285835668346,
-   "p": 0.0027988142597367995,
+   "z": 3.1210800900686766,
+   "p": 0.0027872243896667577,
    "q": 0.06459592959791051,
    "rate_gamma1_kg_h": 8762.875252432785,
-   "null_floor_1sigma_kg_h": 3522.809790420943,
+   "null_floor_1sigma_kg_h": 3523.6129606037666,
    "rate_t_h": {
-    "p16": 8.541587478009404,
-    "p50": 13.140405150407982,
-    "p84": 17.894786453140608,
+    "p16": 8.551104227917394,
+    "p50": 13.150348164491412,
+    "p84": 17.905528599875154,
     "upper_limit_p84": null
    },
    "gamma": {
@@ -2289,23 +2289,23 @@
    },
    "priority": {
     "avoidable_tco2e20_per_yr": [
-     3457044.5878399927,
-     5600111.066350017,
-     8469525.257107865
+     3460358.339462245,
+     5605505.189086182,
+     8475625.104836801
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     853907930.0130087,
-     2412439307.868437
+     859285806.1173556,
+     2427610685.417373
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     213.57875364304027,
-     589.1369498688243,
+     212.45332521756342,
+     586.0325611664293,
      6695954.821964172
     ],
     "p_real": 0.9354040704020895,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 386,
@@ -2345,8 +2345,8 @@
     "mean_wind10_ms": 3.269473728773415
    },
    "tasking": {
-    "voi": 0.6559210354849362,
-    "p_real_ramp": 0.9473071115751881,
+    "voi": 0.6541503582202592,
+    "p_real_ramp": 0.9474997683249694,
     "rank": 43,
     "recommend": false
    },
@@ -2464,17 +2464,17 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     1545966775.4044657,
-     4572712360.048535
+     1554156221.025527,
+     4596935376.874738
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     212.51626176411594,
-     581.8348580876024,
+     211.39643201613856,
+     578.7689469093798,
      6823991.32108723
     ],
     "p_real": 0.9354040704020895,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 164,
@@ -2648,17 +2648,17 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     12824152.944271933,
-     5029802093.80806
+     12892086.29500375,
+     5056446450.84553
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     178.7990514942514,
-     30636.096489149277,
+     177.85689066801007,
+     30474.663138469812,
      7341094.742623569
     ],
     "p_real": 0.8213769352127639,
     "sector": "oil_gas",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 74,
@@ -2805,17 +2805,17 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     703537203.4531536,
-     1881923222.0803375
+     707264049.1795541,
+     1891892328.8783846
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     217.17413574096787,
-     585.8510559506341,
+     216.0297618672925,
+     582.7639818844355,
      6909206.873493385
     ],
     "p_real": 0.9189627742777593,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 237,
@@ -2968,17 +2968,17 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     904162957.0498921,
-     2472092110.414447
+     908952577.0385888,
+     2485187517.2696147
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     207.3485413845707,
-     572.7394517612529,
+     206.2559423386686,
+     569.7214677698237,
      6484555.989957605
     ],
     "p_real": 0.9164978625511403,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 252,
@@ -3041,7 +3041,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 1.8629045427509991,
+     "z": 1.8632196537182095,
      "passed": false,
      "false_pass_rate": 0.041666666666666664,
      "independence": "same data, different estimator"
@@ -3049,7 +3049,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 2.6730469404579025,
-     "z_late": 1.926907559267723,
+     "z_late": 1.9276549266575138,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.041666666666666664,
@@ -3057,7 +3057,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": 2.1958576205356826,
+     "z": 2.195926103736019,
      "passed": true,
      "false_pass_rate": 0.041666666666666664,
      "independence": "independent species, same overpasses"
@@ -3082,15 +3082,15 @@
     "organisation": null
    },
    "status": "tentative",
-   "z": 2.528141511457202,
-   "p": 0.010514901740854005,
-   "q": 0.17718976073058904,
+   "z": 2.528707008379606,
+   "p": 0.010502104541547864,
+   "q": 0.17697411128954224,
    "rate_gamma1_kg_h": 10796.559540802802,
-   "null_floor_1sigma_kg_h": 4242.655547273998,
+   "null_floor_1sigma_kg_h": 4241.207747443818,
    "rate_t_h": {
-    "p16": 7.941264765472302,
-    "p50": 13.670413694079903,
-    "p84": 19.678132357833576,
+    "p16": 7.941598865322588,
+    "p50": 13.668373063066651,
+    "p84": 19.67514267945044,
     "upper_limit_p84": null
    },
    "gamma": {
@@ -3158,23 +3158,23 @@
    },
    "priority": {
     "avoidable_tco2e20_per_yr": [
-     3342724.508379611,
-     6147407.592364516,
-     9773812.771430854
+     3343048.3923380664,
+     6146621.193338178,
+     9772387.641435333
     ],
     "abatement_cost_inr_per_yr": [
-     472143264.6621814,
-     918679714.7360187,
-     1533807775.3846717
+     474720656.64109796,
+     923454790.0619493,
+     1541701917.3670619
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     376.03000492487513,
-     534.2409929224686,
-     823.6376782518697
+     374.14659248687053,
+     531.5651529155971,
+     819.5123440303662
     ],
-    "p_real": 0.822810239269411,
+    "p_real": 0.8230258887104578,
     "sector": "landfill",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 330,
@@ -3216,8 +3216,8 @@
     "mean_wind10_ms": 3.019250023854646
    },
    "tasking": {
-    "voi": 1.7615062592775645,
-    "p_real_ramp": 0.848058366846825,
+    "voi": 1.7599781253043232,
+    "p_real_ramp": 0.8481913121901952,
     "rank": 31,
     "recommend": false
    },
@@ -3240,7 +3240,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 0.24953975834838366,
+     "z": 0.2531992180106927,
      "passed": false,
      "false_pass_rate": 0.0,
      "independence": "same data, different estimator"
@@ -3248,7 +3248,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 2.7727925614318525,
-     "z_late": 1.740889666556436,
+     "z_late": 1.7631653343508502,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.0,
@@ -3256,7 +3256,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": 0.8416046054043791,
+     "z": 0.8440043476675799,
      "passed": false,
      "false_pass_rate": 0.0,
      "independence": "independent species, same overpasses"
@@ -3281,15 +3281,15 @@
     "organisation": null
    },
    "status": "tentative",
-   "z": 2.5326059882678726,
-   "p": 0.010414263415417903,
-   "q": 0.17718976073058904,
+   "z": 2.5415429374439853,
+   "p": 0.010215488891175122,
+   "q": 0.17697411128954224,
    "rate_gamma1_kg_h": 5328.246204489278,
-   "null_floor_1sigma_kg_h": 2427.5221830593964,
+   "null_floor_1sigma_kg_h": 2424.471650862586,
    "rate_t_h": {
-    "p16": 3.9678840191319145,
-    "p50": 7.677502911964398,
-    "p84": 11.304846649372545,
+    "p16": 3.9837163208857502,
+    "p50": 7.693229504936471,
+    "p84": 11.320406125069242,
     "upper_limit_p84": null
    },
    "gamma": {
@@ -3341,23 +3341,23 @@
    },
    "priority": {
     "avoidable_tco2e20_per_yr": [
-     1647492.9738455086,
-     3439152.9647424966,
-     5546605.450948139
+     1655469.3809557077,
+     3447253.221467451,
+     5554546.617830661
     ],
     "abatement_cost_inr_per_yr": [
-     245819243.77573326,
-     508498450.5639849,
-     891525381.8712672
+     248248656.68096343,
+     512721270.6465342,
+     897323610.0040592
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     374.58855899840944,
-     528.6651472377449,
-     813.3898165822603
+     372.7123662959341,
+     526.0172348349938,
+     809.3158105789273
     ],
-    "p_real": 0.822810239269411,
+    "p_real": 0.8230258887104578,
     "sector": "landfill",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 143,
@@ -3389,8 +3389,8 @@
     "mean_wind10_ms": 2.262915219431282
    },
    "tasking": {
-    "voi": 0.9836809366406921,
-    "p_real_ramp": 0.849105837668904,
+    "voi": 0.9744772317554788,
+    "p_real_ramp": 0.8511881818574678,
     "rank": 39,
     "recommend": false
    },
@@ -3503,17 +3503,17 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     1362105031.5442727,
-     3875310524.015751
+     1369320506.846507,
+     3895839195.980807
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     180.77639584791726,
-     503.3433585338636,
+     179.8238156353624,
+     500.69104919219683,
      5773890.569332206
     ],
     "p_real": 0.7966013278625557,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 275,
@@ -3576,7 +3576,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 2.3409660466870053,
+     "z": 2.34100288769838,
      "passed": true,
      "false_pass_rate": 0.0,
      "independence": "same data, different estimator"
@@ -3584,7 +3584,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 1.807322106122325,
-     "z_late": 1.3479058317923782,
+     "z_late": 1.349066182568399,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.0,
@@ -3592,7 +3592,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": -0.3704392844625608,
+     "z": -0.370650690346021,
      "passed": false,
      "false_pass_rate": 0.0,
      "independence": "independent species, same overpasses"
@@ -3617,15 +3617,15 @@
     "organisation": null
    },
    "status": "tentative",
-   "z": 2.352281811085832,
-   "p": 0.016625747775632152,
-   "q": 0.23814063996933776,
+   "z": 2.3524984404473623,
+   "p": 0.016618551323669035,
+   "q": 0.23803756083574729,
    "rate_gamma1_kg_h": 21399.766492991967,
-   "null_floor_1sigma_kg_h": 10577.234956242055,
+   "null_floor_1sigma_kg_h": 10577.288649445049,
    "rate_t_h": {
-    "p16": 14.533305268822726,
-    "p50": 27.490951005737074,
-    "p84": 41.358088902544424,
+    "p16": 14.535754551883597,
+    "p50": 27.49352876771258,
+    "p84": 41.36084327953321,
     "upper_limit_p84": null
    },
    "gamma": {
@@ -3665,23 +3665,23 @@
    },
    "priority": {
     "avoidable_tco2e20_per_yr": [
-     5922044.215446534,
-     11609292.557078097,
-     19026928.29287518
+     5922790.103871541,
+     11610591.786823127,
+     19028239.56316965
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     1729401994.4056187,
-     4830233097.859648
+     1738745319.8596423,
+     4856317045.424851
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     175.9404328975337,
-     481.1034468518699,
-     5468300.787249451
+     175.03701443351056,
+     478.6330781604145,
+     5469040.645203469
     ],
-    "p_real": 0.7618593600306622,
+    "p_real": 0.7619624391642528,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 431,
@@ -3721,8 +3721,8 @@
     "mean_wind10_ms": 4.490926158182833
    },
    "tasking": {
-    "voi": 4.349301624944784,
-    "p_real_ramp": 0.802971150586385,
+    "voi": 4.348708158992364,
+    "p_real_ramp": 0.8030312478845489,
     "rank": 1,
     "recommend": true
    },
@@ -3745,7 +3745,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 0.3939093649244337,
+     "z": 0.3938026747704682,
      "passed": false,
      "false_pass_rate": 0.041666666666666664,
      "independence": "same data, different estimator"
@@ -3753,7 +3753,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 2.342727088574994,
-     "z_late": -0.052075160232452684,
+     "z_late": -0.04990131393834698,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.0,
@@ -3761,7 +3761,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": 1.4174634497197622,
+     "z": 1.4178538748765512,
      "passed": false,
      "false_pass_rate": 0.08333333333333333,
      "independence": "independent species, same overpasses"
@@ -3786,15 +3786,15 @@
     "organisation": null
    },
    "status": "tentative",
-   "z": 2.2798849772575283,
-   "p": 0.017753711396125346,
-   "q": 0.2421877571927429,
+   "z": 2.282873607063377,
+   "p": 0.017644495058312483,
+   "q": 0.2406978794250174,
    "rate_gamma1_kg_h": 12368.365644062787,
-   "null_floor_1sigma_kg_h": 5099.353189542975,
+   "null_floor_1sigma_kg_h": 5094.612269856776,
    "rate_t_h": {
-    "p16": 4.734842658196801,
-    "p50": 13.11306014758004,
-    "p84": 21.536222810700515,
+    "p16": 4.746940354152273,
+    "p50": 13.118746171735758,
+    "p84": 21.540735855166073,
     "upper_limit_p84": null
    },
    "gamma": {
@@ -3829,23 +3829,23 @@
    },
    "priority": {
     "avoidable_tco2e20_per_yr": [
-     1884566.7129482094,
-     5628168.122250016,
-     9641538.88768183
+     1889445.2860050162,
+     5629749.098534675,
+     9640662.972701877
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     752616313.6585737,
-     2452202516.0533195
+     756871177.1530089,
+     2465408000.297691
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     170.1576699226538,
-     462.8760139184379,
-     5294418.734230499
+     169.59381528577208,
+     461.3421730585586,
+     5304827.693494522
     ],
-    "p_real": 0.7578122428072571,
+    "p_real": 0.7593021205749826,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 232,
@@ -3885,8 +3885,8 @@
     "mean_wind10_ms": 3.473218376910534
    },
    "tasking": {
-    "voi": 2.2334589794337445,
-    "p_real_ramp": 0.7822707091240945,
+    "voi": 2.227910172881601,
+    "p_real_ramp": 0.7831493311716484,
     "rank": 25,
     "recommend": false
    },
@@ -3909,7 +3909,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 1.9567182996893462,
+     "z": 1.9569748705573013,
      "passed": false,
      "false_pass_rate": 0.047619047619047616,
      "independence": "same data, different estimator"
@@ -3917,7 +3917,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 1.1427928909583445,
-     "z_late": 1.9949221070647363,
+     "z_late": 1.9893379218510767,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.0,
@@ -3925,7 +3925,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": -0.013014211273159963,
+     "z": -0.012976144315302671,
      "passed": false,
      "false_pass_rate": 0.047619047619047616,
      "independence": "independent species, same overpasses"
@@ -3950,15 +3950,15 @@
     "organisation": null
    },
    "status": "tentative",
-   "z": 2.1954746731595383,
-   "p": 0.022207864702897102,
+   "z": 2.1936551311312074,
+   "p": 0.02228763835006572,
    "q": 0.28778006915201176,
    "rate_gamma1_kg_h": 5027.047553601643,
-   "null_floor_1sigma_kg_h": 3349.4254468965164,
+   "null_floor_1sigma_kg_h": 3353.908991235795,
    "rate_t_h": {
-    "p16": 4.645878799133398,
-    "p50": 9.077684471542447,
-    "p84": 13.904096540860937,
+    "p16": 4.646248799813121,
+    "p50": 9.079819476549261,
+    "p84": 13.913836250581578,
     "upper_limit_p84": null
    },
    "gamma": {
@@ -3993,23 +3993,23 @@
    },
    "priority": {
     "avoidable_tco2e20_per_yr": [
-     1919442.9941683298,
-     3837099.7215815107,
-     6414211.772868951
+     1920075.5818238552,
+     3838880.9853810216,
+     6417855.082387866
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     568935831.112998,
-     1650477192.590301
+     572069478.0792515,
+     1660142366.9653394
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     161.0331931778225,
-     438.49993644278464,
+     160.18464747767052,
+     436.18931197932665,
      5073594.731825786
     ],
     "p_real": 0.7122199308479882,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 174,
@@ -4045,8 +4045,8 @@
     "mean_wind10_ms": 2.0280870979743435
    },
    "tasking": {
-    "voi": 1.6716159352206215,
-    "p_real_ramp": 0.7566210610591435,
+    "voi": 1.674663891380439,
+    "p_real_ramp": 0.756050744650687,
     "rank": 32,
     "recommend": false
    },
@@ -4164,17 +4164,17 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     1385101646.6809447,
-     3995887931.7156544
+     1392438941.8903897,
+     4017055338.0566344
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     162.77805482315907,
-     438.25608632583385,
+     161.9203147773117,
+     435.94674680223295,
      5124931.801797809
     ],
     "p_real": 0.7122199308479882,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 176,
@@ -4327,17 +4327,17 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     682416085.5916972,
-     2040106897.89763
+     686031046.4775343,
+     2050913950.6540606
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     159.23838046012,
-     436.27976719072456,
+     158.39929231703516,
+     433.980841651167,
      4825906.925339052
     ],
     "p_real": 0.6802935415315576,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 258,
@@ -4498,17 +4498,17 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     840447245.6817634,
-     2451779589.225719
+     844899344.6048343,
+     2464767394.617293
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     157.32484554345007,
-     432.0223741149199,
+     156.4958405502649,
+     429.7458824134863,
      5076153.480944298
     ],
     "p_real": 0.6988050309294445,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 236,
@@ -4696,17 +4696,17 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     1727415489.896663,
-     4704367764.353495
+     1736566123.3026018,
+     4729288198.997096
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     119.87237245884302,
-     232.67697821790634,
-     11179.558931317359
+     119.2407189207762,
+     231.45091391715602,
+     11120.649544540873
     ],
     "p_real": 0.6680105478999567,
     "sector": "coal",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 249,
@@ -4852,8 +4852,8 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     926769864.1543522,
-     3354885608.2089725
+     931679239.6509535,
+     3372657434.6740794
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -4862,7 +4862,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 248,
@@ -5008,8 +5008,8 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     960077124.4624221,
-     2848324999.974759
+     965162938.4190339,
+     2863413424.2989492
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -5018,7 +5018,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 180,
@@ -5158,8 +5158,8 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     819768728.8522086,
-     2793960229.088643
+     824111287.5239662,
+     2808760667.058951
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -5168,7 +5168,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 202,
@@ -5312,8 +5312,8 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     846209341.4510685,
-     2731544678.946621
+     850691963.9084849,
+     2746014483.1918516
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -5322,7 +5322,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 247,
@@ -5387,7 +5387,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 1.2180384632677603,
+     "z": 1.2157767405627482,
      "passed": false,
      "false_pass_rate": 0.0,
      "independence": "same data, different estimator"
@@ -5395,7 +5395,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 1.6666436801723619,
-     "z_late": 2.0351457407862292,
+     "z_late": 2.0277059624915803,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.0,
@@ -5403,7 +5403,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": -0.43240493653189593,
+     "z": -0.4302724019414432,
      "passed": false,
      "false_pass_rate": 0.0,
      "independence": "independent species, same overpasses"
@@ -5428,16 +5428,16 @@
     "organisation": null
    },
    "status": "not detected",
-   "z": 1.8686876836309676,
-   "p": 0.04004886793546249,
-   "q": 0.39445344179430347,
+   "z": 1.867271361955724,
+   "p": 0.04015599517762549,
+   "q": 0.39458621035991687,
    "rate_gamma1_kg_h": 11325.627300138385,
-   "null_floor_1sigma_kg_h": 6028.488944032639,
+   "null_floor_1sigma_kg_h": 6031.506097369782,
    "rate_t_h": {
-    "p16": 6.472571726772782,
-    "p50": 14.914739093514811,
-    "p84": 23.174118988772122,
-    "upper_limit_p84": 23.174118988772122
+    "p16": 6.465966766743053,
+    "p50": 14.910949829606619,
+    "p84": 23.174637800582534,
+    "upper_limit_p84": 23.174637800582534
    },
    "gamma": {
     "value": 1.2958665506756797,
@@ -5462,14 +5462,14 @@
    "chemistry": null,
    "priority": {
     "avoidable_tco2e20_per_yr": [
-     2670369.8394420384,
-     6302241.274798667,
-     10785466.576609544
+     2668142.0834142445,
+     6299854.439857582,
+     10782996.701986523
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     911163066.038552,
-     2736959297.745863
+     915722486.9057539,
+     2751587321.3497076
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -5478,7 +5478,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 130,
@@ -5512,8 +5512,8 @@
     "mean_wind10_ms": 3.2735672007972867
    },
    "tasking": {
-    "voi": 3.420186577373536,
-    "p_real_ramp": 0.6438197349692497,
+    "voi": 3.421578240667523,
+    "p_real_ramp": 0.6432916932205065,
     "rank": 8,
     "recommend": false
    },
@@ -5536,7 +5536,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 0.7792913828887877,
+     "z": 0.7695104846674627,
      "passed": false,
      "false_pass_rate": 0.0,
      "independence": "same data, different estimator"
@@ -5544,7 +5544,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 1.0111688201759041,
-     "z_late": 1.54737007178401,
+     "z_late": 1.5634522652601053,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.0,
@@ -5552,7 +5552,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": 0.07996658271871544,
+     "z": 0.07261502275220355,
      "passed": false,
      "false_pass_rate": 0.0,
      "independence": "independent species, same overpasses"
@@ -5577,16 +5577,16 @@
     "organisation": null
    },
    "status": "not detected",
-   "z": 1.0702259212670584,
-   "p": 0.1535679726218997,
-   "q": 0.9563682363279294,
-   "rate_gamma1_kg_h": 7729.665029414768,
-   "null_floor_1sigma_kg_h": 10347.36723132709,
+   "z": 1.0802502688621345,
+   "p": 0.15137024324672896,
+   "q": 0.9426815376591058,
+   "rate_gamma1_kg_h": 7841.640921919496,
+   "null_floor_1sigma_kg_h": 10346.081940614795,
    "rate_t_h": {
-    "p16": 0.7660702469289034,
-    "p50": 13.936397543666608,
-    "p84": 26.939047365964626,
-    "upper_limit_p84": 26.939047365964626
+    "p16": 0.6712448628879629,
+    "p50": 13.743519148397361,
+    "p84": 26.583063236401713,
+    "upper_limit_p84": 26.583063236401713
    },
    "gamma": {
     "value": 1.2079229366004738,
@@ -5611,14 +5611,14 @@
    "chemistry": null,
    "priority": {
     "avoidable_tco2e20_per_yr": [
-     324470.3833907722,
-     5918575.11745199,
-     12163248.06180969
+     284557.19271450944,
+     5759981.144853368,
+     11962374.865191845
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     639219266.7033607,
-     2711126769.2148333
+     627113958.1716895,
+     2702377677.2700744
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -5627,12 +5627,12 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
-    "n_overpasses": 198,
+    "n_overpasses": 199,
     "first_overpass": "2023-01-03",
-    "last_overpass": "2026-11-28",
+    "last_overpass": "2026-11-29",
     "overpasses_per_month": {
      "2023-01": 8,
      "2023-02": 6,
@@ -5663,13 +5663,13 @@
      "2026-04": 3,
      "2026-05": 5,
      "2026-10": 2,
-     "2026-11": 12
+     "2026-11": 13
     },
-    "mean_wind10_ms": 2.603861360584162
+    "mean_wind10_ms": 2.5967032640162357
    },
    "tasking": {
-    "voi": 3.0985859630988273,
-    "p_real_ramp": 0.333679995223611,
+    "voi": 3.0722237936859362,
+    "p_real_ramp": 0.3373341455253105,
     "rank": 11,
     "recommend": false
    },
@@ -5778,8 +5778,8 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     728227265.6182194,
-     2197917149.2630386
+     732084901.9441969,
+     2209560169.837513
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -5788,7 +5788,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 158,
@@ -5842,7 +5842,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 0.9647646362778549,
+     "z": 0.9651925886373767,
      "passed": false,
      "false_pass_rate": 0.041666666666666664,
      "independence": "same data, different estimator"
@@ -5850,7 +5850,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 0.5740060049045002,
-     "z_late": 0.9689570276649394,
+     "z_late": 0.9693417153067901,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.0,
@@ -5858,7 +5858,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": 0.6415830497334193,
+     "z": 0.6430259136340359,
      "passed": false,
      "false_pass_rate": 0.041666666666666664,
      "independence": "independent species, same overpasses"
@@ -5883,16 +5883,16 @@
     "organisation": null
    },
    "status": "not detected",
-   "z": 0.8775515326230574,
-   "p": 0.19938066190800505,
+   "z": 0.8776944821010081,
+   "p": 0.1993428521923784,
    "q": 1.0,
    "rate_gamma1_kg_h": 9821.276582834198,
-   "null_floor_1sigma_kg_h": 12015.60916063788,
+   "null_floor_1sigma_kg_h": 12015.502043681934,
    "rate_t_h": {
-    "p16": -1.9797654395874786,
-    "p50": 12.811080047167065,
-    "p84": 27.843500261323513,
-    "upper_limit_p84": 27.843500261323513
+    "p16": -1.977812891655404,
+    "p50": 12.813222044873543,
+    "p84": 27.84511672431565,
+    "upper_limit_p84": 27.84511672431565
    },
    "gamma": {
     "value": 1.190028607937231,
@@ -5918,13 +5918,13 @@
    "priority": {
     "avoidable_tco2e20_per_yr": [
      0.0,
-     5390118.312790105,
-     12725287.029589271
+     5390867.451472009,
+     12725979.404539816
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     524492812.6314489,
-     2698366039.7973394
+     527409467.91877663,
+     2712843241.902983
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -5933,7 +5933,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 389,
@@ -5973,8 +5973,8 @@
     "mean_wind10_ms": 3.844042879947019
    },
    "tasking": {
-    "voi": 2.506215246527661,
-    "p_real_ramp": 0.2668235095461467,
+    "voi": 2.506915026059363,
+    "p_real_ramp": 0.26687049679070884,
     "rank": 20,
     "recommend": false
    },
@@ -5997,7 +5997,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 1.2055469437843518,
+     "z": 1.2084715482746127,
      "passed": false,
      "false_pass_rate": 0.0,
      "independence": "same data, different estimator"
@@ -6005,7 +6005,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 0.4345009744987734,
-     "z_late": 1.9548714449373292,
+     "z_late": 1.9655983425516321,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.0,
@@ -6013,7 +6013,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": 1.5390767252764088,
+     "z": 1.5402510319501648,
      "passed": false,
      "false_pass_rate": 0.041666666666666664,
      "independence": "independent species, same overpasses"
@@ -6038,16 +6038,16 @@
     "organisation": null
    },
    "status": "not detected",
-   "z": 1.5681056996274818,
-   "p": 0.06903917985017032,
-   "q": 0.5421397562108564,
+   "z": 1.5733674222568086,
+   "p": 0.06841163229251356,
+   "q": 0.541078348556003,
    "rate_gamma1_kg_h": 6720.518543303537,
-   "null_floor_1sigma_kg_h": 6051.847563096604,
+   "null_floor_1sigma_kg_h": 6039.810773055193,
    "rate_t_h": {
-    "p16": 3.766522872535102,
-    "p50": 12.588369965717796,
-    "p84": 22.012547718281514,
-    "upper_limit_p84": 22.012547718281514
+    "p16": 3.796270740638698,
+    "p50": 12.604195926830041,
+    "p84": 22.01506033670996,
+    "upper_limit_p84": 22.01506033670996
    },
    "gamma": {
     "value": 1.3261473428546835,
@@ -6072,14 +6072,14 @@
    "chemistry": null,
    "priority": {
     "avoidable_tco2e20_per_yr": [
-     1555021.3004303218,
-     5328444.750489983,
-     9872240.875408908
+     1564666.0283383918,
+     5333757.600876824,
+     9873469.752058333
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     722295808.7231802,
-     2401058747.344239
+     728423087.0854475,
+     2415010970.9697905
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -6088,7 +6088,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 114,
@@ -6125,8 +6125,8 @@
     "mean_wind10_ms": 3.3051895025824307
    },
    "tasking": {
-    "voi": 3.137813831035907,
-    "p_real_ramp": 0.5271492533762588,
+    "voi": 3.1402703696596492,
+    "p_real_ramp": 0.5292431295098237,
     "rank": 10,
     "recommend": false
    },
@@ -6149,7 +6149,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 0.47758273987998384,
+     "z": 0.4777353178392409,
      "passed": false,
      "false_pass_rate": 0.08333333333333333,
      "independence": "same data, different estimator"
@@ -6157,7 +6157,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 0.130949615927526,
-     "z_late": 1.6661561934879683,
+     "z_late": 1.6668399980831483,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.0,
@@ -6165,7 +6165,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": -0.6113446517169403,
+     "z": -0.6105712670374823,
      "passed": false,
      "false_pass_rate": 0.041666666666666664,
      "independence": "independent species, same overpasses"
@@ -6190,16 +6190,16 @@
     "organisation": null
    },
    "status": "not detected",
-   "z": 1.0250363264849502,
-   "p": 0.16283561075214842,
-   "q": 0.9925076294408587,
+   "z": 1.0252371223898231,
+   "p": 0.16278922816020547,
+   "q": 0.9922249205409812,
    "rate_gamma1_kg_h": 11478.518400566483,
-   "null_floor_1sigma_kg_h": 10276.423550093788,
+   "null_floor_1sigma_kg_h": 10276.615572743665,
    "rate_t_h": {
-    "p16": -0.05364997529651545,
-    "p50": 12.142507723334429,
-    "p84": 25.17637441406435,
-    "upper_limit_p84": 25.17637441406435
+    "p16": -0.05124655907637833,
+    "p50": 12.145149525989467,
+    "p84": 25.179229517245926,
+    "upper_limit_p84": 25.179229517245926
    },
    "gamma": {
     "value": 1.181594835816319,
@@ -6225,13 +6225,13 @@
    "priority": {
     "avoidable_tco2e20_per_yr": [
      0.0,
-     5134976.585016737,
-     11347198.78475098
+     5135868.15754565,
+     11348364.143879715
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     537123675.7247254,
-     2606228739.4122133
+     540103298.0890996,
+     2620521735.0914664
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -6240,7 +6240,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 417,
@@ -6280,8 +6280,8 @@
     "mean_wind10_ms": 3.7401341985776053
    },
    "tasking": {
-    "voi": 2.630790735723274,
-    "p_real_ramp": 0.3174064328719872,
+    "voi": 2.6316804532078173,
+    "p_real_ramp": 0.3174779976405585,
     "rank": 19,
     "recommend": false
    },
@@ -6304,7 +6304,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 0.992489464470436,
+     "z": 0.9921294312641687,
      "passed": false,
      "false_pass_rate": 0.0,
      "independence": "same data, different estimator"
@@ -6312,7 +6312,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 1.5104512962819705,
-     "z_late": 1.4837849825172789,
+     "z_late": 1.4732192807429731,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.0,
@@ -6320,7 +6320,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": -0.11501854353352843,
+     "z": -0.11408561851568036,
      "passed": false,
      "false_pass_rate": 0.0,
      "independence": "independent species, same overpasses"
@@ -6345,16 +6345,16 @@
     "organisation": null
    },
    "status": "not detected",
-   "z": 1.434260059819228,
-   "p": 0.08713028182257053,
-   "q": 0.594295104481234,
+   "z": 1.434900507219531,
+   "p": 0.08703814697804206,
+   "q": 0.5936666744347557,
    "rate_gamma1_kg_h": 8009.514260724092,
-   "null_floor_1sigma_kg_h": 6814.626513470952,
+   "null_floor_1sigma_kg_h": 6820.684657380171,
    "rate_t_h": {
-    "p16": 3.639565832815388,
-    "p50": 12.182025629108477,
-    "p84": 20.625786499618496,
-    "upper_limit_p84": 20.625786499618496
+    "p16": 3.6473872329814867,
+    "p50": 12.197820430723198,
+    "p84": 20.65078878695689,
+    "upper_limit_p84": 20.65078878695689
    },
    "gamma": {
     "value": 1.2137502239836417,
@@ -6379,14 +6379,14 @@
    "chemistry": null,
    "priority": {
     "avoidable_tco2e20_per_yr": [
-     1538260.816513814,
-     5115813.960465688,
-     9355161.630856086
+     1542384.4413679964,
+     5122610.152566677,
+     9365696.229495687
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     691181550.1410671,
-     2311785489.210787
+     696177622.5967804,
+     2326511542.4248314
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -6395,7 +6395,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 164,
@@ -6436,8 +6436,8 @@
     "mean_wind10_ms": 2.545751175917326
    },
    "tasking": {
-    "voi": 3.0371393489987404,
-    "p_real_ramp": 0.4737924367535579,
+    "voi": 3.0412394138755285,
+    "p_real_ramp": 0.4740473921401273,
     "rank": 13,
     "recommend": false
    },
@@ -6541,8 +6541,8 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     620098613.965383,
-     2302214279.512305
+     623383460.6771997,
+     2314409792.9929647
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -6551,7 +6551,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 277,
@@ -6617,7 +6617,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 2.5486835142912976,
+     "z": 2.547545873325766,
      "passed": true,
      "false_pass_rate": 0.0,
      "independence": "same data, different estimator"
@@ -6625,7 +6625,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 1.0014045039696866,
-     "z_late": 2.0164574449137547,
+     "z_late": 2.013038757824303,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.0,
@@ -6633,7 +6633,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": 2.5814670982501555,
+     "z": 2.5304744973134827,
      "passed": true,
      "false_pass_rate": 0.041666666666666664,
      "independence": "independent species, same overpasses"
@@ -6658,16 +6658,16 @@
     "organisation": null
    },
    "status": "not detected",
-   "z": 1.8522432754119962,
-   "p": 0.041308048680896,
-   "q": 0.39445344179430347,
+   "z": 1.8520641299924099,
+   "p": 0.04132195250271767,
+   "q": 0.39458621035991687,
    "rate_gamma1_kg_h": 8876.66963484914,
-   "null_floor_1sigma_kg_h": 5049.726987495509,
+   "null_floor_1sigma_kg_h": 5050.537158902059,
    "rate_t_h": {
-    "p16": 5.365085001446507,
-    "p50": 11.831526091628355,
-    "p84": 18.453951400626078,
-    "upper_limit_p84": 18.453951400626078
+    "p16": 5.364970020242898,
+    "p50": 11.832221797730952,
+    "p84": 18.455575110476943,
+    "upper_limit_p84": 18.455575110476943
    },
    "gamma": {
     "value": 1.2456938372576116,
@@ -6709,14 +6709,14 @@
    "chemistry": null,
    "priority": {
     "avoidable_tco2e20_per_yr": [
-     2164946.7859165,
-     4936076.621570351,
-     8182761.075159001
+     2164870.231387422,
+     4936295.293777643,
+     8183714.095976331
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     1071777764.7299607,
-     2984991742.989108
+     1077532546.4631112,
+     3001009357.6288576
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -6725,7 +6725,7 @@
     ],
     "p_real": 0.0,
     "sector": "coal",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 181,
@@ -6763,8 +6763,8 @@
     "mean_wind10_ms": 2.967227256262838
    },
    "tasking": {
-    "voi": 2.7336314663303485,
-    "p_real_ramp": 0.6376720875449924,
+    "voi": 2.7340109945146107,
+    "p_real_ramp": 0.637604915764485,
     "rank": 15,
     "recommend": false
    },
@@ -6868,8 +6868,8 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     542893287.2658037,
-     2039459816.8723996
+     545769154.4091576,
+     2050263441.8482642
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -6878,7 +6878,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 143,
@@ -6925,154 +6925,6 @@
    "priority_rank": 40
   },
   {
-   "slug": "c22",
-   "name": "49 km from Taungoo",
-   "lat": 19.0,
-   "lon": 96.0,
-   "kind": "screen_candidate",
-   "source_reference": null,
-   "in_india": false,
-   "screen": {
-    "rank": 22,
-    "z": 3.4006781080286177,
-    "hits": [],
-    "nearest_km": 0.0
-   },
-   "corroboration": {
-    "second_method": {
-     "check": "cross-sectional flux agrees (z > 2)",
-     "z": 1.9401300687382261,
-     "passed": false,
-     "false_pass_rate": 0.0,
-     "independence": "same data, different estimator"
-    },
-    "temporal": {
-     "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
-     "z_early": 1.9513140819008246,
-     "z_late": 1.5745326330386076,
-     "passed": false,
-     "status": "evaluated",
-     "false_pass_rate": 0.0,
-     "independence": "independent data"
-    },
-    "co": {
-     "check": "co-emitted CO detected (z > 2)",
-     "z": 1.935186486476393,
-     "passed": false,
-     "false_pass_rate": 0.0,
-     "independence": "independent species, same overpasses"
-    },
-    "blind_screen": {
-     "check": "found by the national screen with no site list (<= 25 km)",
-     "km": 0.0,
-     "passed": true,
-     "false_pass_rate": null,
-     "independence": "independent algorithm, daily grids"
-    },
-    "not_used": {
-     "wind_invariance": "not used: the wind-direction test failed validation on real data (R5: 21% false rejects, 8% power)"
-    },
-    "n_passed": 1,
-    "confirming": false
-   },
-   "review": {
-    "state": "machine_candidate",
-    "label": "Machine candidate: awaiting analyst review",
-    "date": null,
-    "organisation": null
-   },
-   "status": "not detected",
-   "z": 1.9175017854399394,
-   "p": 0.037358963762548374,
-   "q": 0.3822250222566646,
-   "rate_gamma1_kg_h": 7122.588383809211,
-   "null_floor_1sigma_kg_h": 3459.0300209005873,
-   "rate_t_h": {
-    "p16": 3.847085331722466,
-    "p50": 9.746188240122958,
-    "p84": 15.761613366233396,
-    "upper_limit_p84": 15.761613366233396
-   },
-   "gamma": {
-    "value": 1.414662766543728,
-    "sd": 0.1,
-    "source": "site ERA5"
-   },
-   "obc_slope": 0.991822814958306,
-   "sector": "unattributed",
-   "sector_basis": "EFA: no sector reaches posterior 0.6 from mapped facilities",
-   "attribution": {
-    "posterior": {
-     "landfill": 0.3333333333333333,
-     "coal": 0.3333333333333333,
-     "oil_gas": 0.3333333333333333
-    },
-    "top": "landfill",
-    "attributed": null,
-    "agriculture_signal": 0.0,
-    "voters": [],
-    "n_facilities": 0
-   },
-   "chemistry": null,
-   "priority": {
-    "avoidable_tco2e20_per_yr": [
-     1584566.2835828513,
-     4186728.5576846963,
-     7178120.055927975
-    ],
-    "abatement_cost_inr_per_yr": [
-     0.0,
-     551071446.1487666,
-     1838399143.100023
-    ],
-    "wrpi_tco2e20_per_lakh_inr": [
-     0.0,
-     0.0,
-     0.0
-    ],
-    "p_real": 0.0,
-    "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
-   },
-   "evidence": {
-    "n_overpasses": 125,
-    "first_overpass": "2023-01-05",
-    "last_overpass": "2026-11-28",
-    "overpasses_per_month": {
-     "2023-01": 6,
-     "2023-02": 8,
-     "2023-03": 4,
-     "2023-04": 2,
-     "2023-11": 1,
-     "2024-01": 9,
-     "2024-02": 16,
-     "2024-03": 10,
-     "2024-04": 2,
-     "2024-11": 2,
-     "2024-12": 5,
-     "2025-01": 8,
-     "2025-02": 9,
-     "2025-03": 9,
-     "2025-04": 1,
-     "2025-11": 8,
-     "2025-12": 9,
-     "2026-01": 1,
-     "2026-02": 9,
-     "2026-03": 2,
-     "2026-04": 3,
-     "2026-11": 1
-    },
-    "mean_wind10_ms": 1.9861992910634818
-   },
-   "tasking": {
-    "voi": 2.181259552982017,
-    "p_real_ramp": 0.6618442906844566,
-    "rank": 27,
-    "recommend": false
-   },
-   "priority_rank": 41
-  },
-  {
    "slug": "c12",
    "name": "187 km from Bhuj",
    "lat": 24.25,
@@ -7089,7 +6941,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 0.09036653859198876,
+     "z": 0.08938828117209252,
      "passed": false,
      "false_pass_rate": 0.041666666666666664,
      "independence": "same data, different estimator"
@@ -7097,7 +6949,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 1.785580514942516,
-     "z_late": 2.6327452086871337,
+     "z_late": 2.63863373595141,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.0,
@@ -7105,7 +6957,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": 0.06064369713416824,
+     "z": 0.06295302454092717,
      "passed": false,
      "false_pass_rate": 0.0,
      "independence": "independent species, same overpasses"
@@ -7130,16 +6982,16 @@
     "organisation": null
    },
    "status": "not detected",
-   "z": 1.7949471910080705,
-   "p": 0.04596583431143829,
-   "q": 0.41149777694864653,
+   "z": 1.7956619405593166,
+   "p": 0.045905064495180455,
+   "q": 0.410953750180281,
    "rate_gamma1_kg_h": 9421.680392083865,
-   "null_floor_1sigma_kg_h": 4775.115428934633,
+   "null_floor_1sigma_kg_h": 4768.94630692672,
    "rate_t_h": {
-    "p16": 2.285153719933808,
-    "p50": 9.815563104192133,
-    "p84": 17.414980032233473,
-    "upper_limit_p84": 17.414980032233473
+    "p16": 2.2793455343479825,
+    "p50": 9.805520770417978,
+    "p84": 17.401006435017567,
+    "upper_limit_p84": 17.401006435017567
    },
    "gamma": {
     "value": 1.1959915667476575,
@@ -7164,14 +7016,14 @@
    "chemistry": null,
    "priority": {
     "avoidable_tco2e20_per_yr": [
-     964880.8233729888,
-     4129268.3765416797,
-     7882437.026341125
+     963537.1911259613,
+     4126239.875769656,
+     7875168.1988663245
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     517713081.53137064,
-     1884862224.7620845
+     519345855.70155054,
+     1893336208.2760272
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -7180,7 +7032,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 337,
@@ -7220,9 +7072,157 @@
     "mean_wind10_ms": 3.104192005673411
    },
    "tasking": {
-    "voi": 2.3218515207085018,
-    "p_real_ramp": 0.6159828893016958,
+    "voi": 2.3188543955203014,
+    "p_real_ramp": 0.6162558673157751,
     "rank": 24,
+    "recommend": false
+   },
+   "priority_rank": 41
+  },
+  {
+   "slug": "c22",
+   "name": "49 km from Taungoo",
+   "lat": 19.0,
+   "lon": 96.0,
+   "kind": "screen_candidate",
+   "source_reference": null,
+   "in_india": false,
+   "screen": {
+    "rank": 22,
+    "z": 3.4006781080286177,
+    "hits": [],
+    "nearest_km": 0.0
+   },
+   "corroboration": {
+    "second_method": {
+     "check": "cross-sectional flux agrees (z > 2)",
+     "z": 1.9397984843441143,
+     "passed": false,
+     "false_pass_rate": 0.0,
+     "independence": "same data, different estimator"
+    },
+    "temporal": {
+     "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
+     "z_early": 1.9513140819008246,
+     "z_late": 1.5166426276623597,
+     "passed": false,
+     "status": "evaluated",
+     "false_pass_rate": 0.0,
+     "independence": "independent data"
+    },
+    "co": {
+     "check": "co-emitted CO detected (z > 2)",
+     "z": 1.9416768122326187,
+     "passed": false,
+     "false_pass_rate": 0.0,
+     "independence": "independent species, same overpasses"
+    },
+    "blind_screen": {
+     "check": "found by the national screen with no site list (<= 25 km)",
+     "km": 0.0,
+     "passed": true,
+     "false_pass_rate": null,
+     "independence": "independent algorithm, daily grids"
+    },
+    "not_used": {
+     "wind_invariance": "not used: the wind-direction test failed validation on real data (R5: 21% false rejects, 8% power)"
+    },
+    "n_passed": 1,
+    "confirming": false
+   },
+   "review": {
+    "state": "machine_candidate",
+    "label": "Machine candidate: awaiting analyst review",
+    "date": null,
+    "organisation": null
+   },
+   "status": "not detected",
+   "z": 1.9009448537378115,
+   "p": 0.03853729837362737,
+   "q": 0.3942807360020488,
+   "rate_gamma1_kg_h": 7061.414070873776,
+   "null_floor_1sigma_kg_h": 3456.661191103481,
+   "rate_t_h": {
+    "p16": 3.818292108420655,
+    "p50": 9.477272835436189,
+    "p84": 15.559108374767147,
+    "upper_limit_p84": 15.559108374767147
+   },
+   "gamma": {
+    "value": 1.414662766543728,
+    "sd": 0.1,
+    "source": "site ERA5"
+   },
+   "obc_slope": 0.991822814958306,
+   "sector": "unattributed",
+   "sector_basis": "EFA: no sector reaches posterior 0.6 from mapped facilities",
+   "attribution": {
+    "posterior": {
+     "landfill": 0.3333333333333333,
+     "coal": 0.3333333333333333,
+     "oil_gas": 0.3333333333333333
+    },
+    "top": "landfill",
+    "attributed": null,
+    "agriculture_signal": 0.0,
+    "voters": [],
+    "n_facilities": 0
+   },
+   "chemistry": null,
+   "priority": {
+    "avoidable_tco2e20_per_yr": [
+     1605016.1995461064,
+     4082076.338529356,
+     7102381.888949645
+    ],
+    "abatement_cost_inr_per_yr": [
+     0.0,
+     544478238.8991154,
+     1841520515.0294437
+    ],
+    "wrpi_tco2e20_per_lakh_inr": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "p_real": 0.0,
+    "sector": "unattributed",
+    "fx_inr_per_usd": 92.99
+   },
+   "evidence": {
+    "n_overpasses": 126,
+    "first_overpass": "2023-01-05",
+    "last_overpass": "2026-11-29",
+    "overpasses_per_month": {
+     "2023-01": 6,
+     "2023-02": 8,
+     "2023-03": 4,
+     "2023-04": 2,
+     "2023-11": 1,
+     "2024-01": 9,
+     "2024-02": 16,
+     "2024-03": 10,
+     "2024-04": 2,
+     "2024-11": 2,
+     "2024-12": 5,
+     "2025-01": 8,
+     "2025-02": 9,
+     "2025-03": 9,
+     "2025-04": 1,
+     "2025-11": 8,
+     "2025-12": 9,
+     "2026-01": 1,
+     "2026-02": 9,
+     "2026-03": 2,
+     "2026-04": 3,
+     "2026-11": 2
+    },
+    "mean_wind10_ms": 1.9894880890526534
+   },
+   "tasking": {
+    "voi": 2.1393599559792906,
+    "p_real_ramp": 0.6557696372309088,
+    "rank": 28,
     "recommend": false
    },
    "priority_rank": 42
@@ -7244,7 +7244,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 1.2558294441809317,
+     "z": 1.2557016623922552,
      "passed": false,
      "false_pass_rate": 0.125,
      "independence": "same data, different estimator"
@@ -7252,7 +7252,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 2.430154672535087,
-     "z_late": 0.9755437062634102,
+     "z_late": 0.9756387117389591,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.041666666666666664,
@@ -7260,7 +7260,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": 1.149319996950109,
+     "z": 1.1529746374796734,
      "passed": false,
      "false_pass_rate": 0.041666666666666664,
      "independence": "independent species, same overpasses"
@@ -7285,16 +7285,16 @@
     "organisation": null
    },
    "status": "not detected",
-   "z": 1.553655367821329,
-   "p": 0.07078697831704014,
-   "q": 0.5421397562108564,
+   "z": 1.554215777488567,
+   "p": 0.07071852613194797,
+   "q": 0.541078348556003,
    "rate_gamma1_kg_h": 7301.826611649758,
-   "null_floor_1sigma_kg_h": 4565.348885186929,
+   "null_floor_1sigma_kg_h": 4562.151418076656,
    "rate_t_h": {
-    "p16": 3.4497837308006716,
-    "p50": 9.58034397661649,
-    "p84": 16.062503137217327,
-    "upper_limit_p84": 16.062503137217327
+    "p16": 3.450409700858687,
+    "p50": 9.576427340146935,
+    "p84": 16.053278615710905,
+    "upper_limit_p84": 16.053278615710905
    },
    "gamma": {
     "value": 1.3637615391828068,
@@ -7324,14 +7324,14 @@
    "chemistry": null,
    "priority": {
     "avoidable_tco2e20_per_yr": [
-     1436245.115293999,
-     4083756.3597534834,
-     7154465.577710943
+     1436407.007856344,
+     4081967.647708635,
+     7151254.897894633
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     516895953.2404887,
-     1720892063.2684107
+     519600692.0366832,
+     1729579389.320339
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -7340,7 +7340,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 233,
@@ -7380,8 +7380,8 @@
     "mean_wind10_ms": 2.7288326684448405
    },
    "tasking": {
-    "voi": 2.3907005770748655,
-    "p_real_ramp": 0.5213951285683136,
+    "voi": 2.3896312522101657,
+    "p_real_ramp": 0.5216183747230685,
     "rank": 21,
     "recommend": false
    },
@@ -7404,7 +7404,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 0.3570429223522066,
+     "z": 0.35689006820994723,
      "passed": false,
      "false_pass_rate": 0.041666666666666664,
      "independence": "same data, different estimator"
@@ -7412,7 +7412,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 5.283577993397703,
-     "z_late": -0.408992720773889,
+     "z_late": -0.41030835886532613,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.041666666666666664,
@@ -7420,7 +7420,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": 2.9341802675335584,
+     "z": 2.9437122588028015,
      "passed": true,
      "false_pass_rate": 0.041666666666666664,
      "independence": "independent species, same overpasses"
@@ -7445,16 +7445,16 @@
     "organisation": null
    },
    "status": "not detected",
-   "z": 1.54449298606753,
-   "p": 0.07191384809171339,
-   "q": 0.5421397562108564,
+   "z": 1.5456313076138521,
+   "p": 0.07177305430564614,
+   "q": 0.541078348556003,
    "rate_gamma1_kg_h": 8227.244013442214,
-   "null_floor_1sigma_kg_h": 4952.025399934173,
+   "null_floor_1sigma_kg_h": 4947.105115982075,
    "rate_t_h": {
-    "p16": 0.33873164724907556,
-    "p50": 9.350908591555779,
-    "p84": 19.616675428382255,
-    "upper_limit_p84": 19.616675428382255
+    "p16": 0.34206979449521047,
+    "p50": 9.351734028822722,
+    "p84": 19.612950004188686,
+    "upper_limit_p84": 19.612950004188686
    },
    "gamma": {
     "value": 1.1954178939244942,
@@ -7479,14 +7479,14 @@
    "chemistry": null,
    "priority": {
     "avoidable_tco2e20_per_yr": [
-     145986.45742882168,
-     4011762.246711783,
-     8788548.428503314
+     147897.01402677034,
+     4011594.477095628,
+     8784591.130226783
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     441404599.5167441,
-     1989180455.8513813
+     443985606.4297811,
+     1999592410.9704535
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -7495,7 +7495,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 214,
@@ -7535,8 +7535,8 @@
     "mean_wind10_ms": 3.1162114973223582
    },
    "tasking": {
-    "voi": 2.3347829261965756,
-    "p_real_ramp": 0.5177442786252655,
+    "voi": 2.3348365392147152,
+    "p_real_ramp": 0.5181979423562889,
     "rank": 23,
     "recommend": false
    },
@@ -7640,8 +7640,8 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     551057050.7699678,
-     1716460066.214138
+     553976163.7956681,
+     1725552665.4838128
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -7650,7 +7650,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 198,
@@ -7693,167 +7693,10 @@
    "tasking": {
     "voi": 2.168615648704702,
     "p_real_ramp": 0.6249721548473055,
-    "rank": 28,
-    "recommend": false
-   },
-   "priority_rank": 45
-  },
-  {
-   "slug": "c08",
-   "name": "near Dera Ghazi Khan",
-   "lat": 30.25,
-   "lon": 70.75,
-   "kind": "screen_candidate",
-   "source_reference": null,
-   "in_india": false,
-   "screen": {
-    "rank": 8,
-    "z": 4.9968978775409365,
-    "hits": [],
-    "nearest_km": 0.0
-   },
-   "corroboration": {
-    "second_method": {
-     "check": "cross-sectional flux agrees (z > 2)",
-     "z": 0.9961921590123395,
-     "passed": false,
-     "false_pass_rate": 0.0,
-     "independence": "same data, different estimator"
-    },
-    "temporal": {
-     "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
-     "z_early": 2.6912485782876168,
-     "z_late": 0.4272384912641514,
-     "passed": false,
-     "status": "evaluated",
-     "false_pass_rate": 0.041666666666666664,
-     "independence": "independent data"
-    },
-    "co": {
-     "check": "co-emitted CO detected (z > 2)",
-     "z": -0.3528223519700514,
-     "passed": false,
-     "false_pass_rate": 0.0,
-     "independence": "independent species, same overpasses"
-    },
-    "blind_screen": {
-     "check": "found by the national screen with no site list (<= 25 km)",
-     "km": 0.0,
-     "passed": true,
-     "false_pass_rate": null,
-     "independence": "independent algorithm, daily grids"
-    },
-    "not_used": {
-     "wind_invariance": "not used: the wind-direction test failed validation on real data (R5: 21% false rejects, 8% power)"
-    },
-    "n_passed": 1,
-    "confirming": false
-   },
-   "review": {
-    "state": "machine_candidate",
-    "label": "Machine candidate: awaiting analyst review",
-    "date": null,
-    "organisation": null
-   },
-   "status": "not detected",
-   "z": 1.6196408411809096,
-   "p": 0.06462173079766904,
-   "q": 0.528923503326172,
-   "rate_gamma1_kg_h": 6576.690156911833,
-   "null_floor_1sigma_kg_h": 4306.804209650428,
-   "rate_t_h": {
-    "p16": 2.9673757877015476,
-    "p50": 8.835977333912869,
-    "p84": 14.76647292669236,
-    "upper_limit_p84": 14.76647292669236
-   },
-   "gamma": {
-    "value": 1.24313959402018,
-    "sd": 0.1,
-    "source": "site ERA5"
-   },
-   "obc_slope": 0.991822814958306,
-   "sector": "unattributed",
-   "sector_basis": "EFA: no sector reaches posterior 0.6 from mapped facilities",
-   "attribution": {
-    "posterior": {
-     "landfill": 0.3333333333333333,
-     "coal": 0.3333333333333333,
-     "oil_gas": 0.3333333333333333
-    },
-    "top": "landfill",
-    "attributed": null,
-    "agriculture_signal": 0.0,
-    "voters": [],
-    "n_facilities": 0
-   },
-   "chemistry": null,
-   "priority": {
-    "avoidable_tco2e20_per_yr": [
-     1207940.903660725,
-     3738751.420033678,
-     6642831.333415943
-    ],
-    "abatement_cost_inr_per_yr": [
-     0.0,
-     490304072.20047027,
-     1630607799.4634314
-    ],
-    "wrpi_tco2e20_per_lakh_inr": [
-     0.0,
-     0.0,
-     0.0
-    ],
-    "p_real": 0.0,
-    "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
-   },
-   "evidence": {
-    "n_overpasses": 243,
-    "first_overpass": "2023-01-04",
-    "last_overpass": "2026-11-28",
-    "overpasses_per_month": {
-     "2023-01": 11,
-     "2023-02": 8,
-     "2023-03": 4,
-     "2023-04": 1,
-     "2023-05": 4,
-     "2023-10": 12,
-     "2023-11": 7,
-     "2023-12": 11,
-     "2024-01": 4,
-     "2024-02": 9,
-     "2024-03": 4,
-     "2024-04": 5,
-     "2024-05": 3,
-     "2024-10": 14,
-     "2024-11": 18,
-     "2024-12": 15,
-     "2025-01": 10,
-     "2025-02": 7,
-     "2025-03": 7,
-     "2025-04": 4,
-     "2025-05": 3,
-     "2025-10": 14,
-     "2025-11": 10,
-     "2025-12": 7,
-     "2026-01": 12,
-     "2026-02": 8,
-     "2026-03": 3,
-     "2026-04": 3,
-     "2026-05": 5,
-     "2026-10": 8,
-     "2026-11": 12
-    },
-    "mean_wind10_ms": 2.47180694232846
-   },
-   "tasking": {
-    "voi": 2.1889605275098853,
-    "p_real_ramp": 0.547616167256922,
     "rank": 26,
     "recommend": false
    },
-   "priority_rank": 46
+   "priority_rank": 45
   },
   {
    "slug": "c57",
@@ -7872,7 +7715,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 2.7255256309141087,
+     "z": 2.7294956997573516,
      "passed": true,
      "false_pass_rate": 0.041666666666666664,
      "independence": "same data, different estimator"
@@ -7880,7 +7723,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 1.4345619195370556,
-     "z_late": 2.3952475361482075,
+     "z_late": 2.40570657913952,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.041666666666666664,
@@ -7888,7 +7731,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": 1.7228748003333314,
+     "z": 1.7228379693672298,
      "passed": false,
      "false_pass_rate": 0.041666666666666664,
      "independence": "independent species, same overpasses"
@@ -7913,16 +7756,16 @@
     "organisation": null
    },
    "status": "not detected",
-   "z": 1.9500377208403359,
-   "p": 0.03429774334974577,
-   "q": 0.3639017184330548,
+   "z": 1.9567310888527316,
+   "p": 0.033858421410913254,
+   "q": 0.35924047857082114,
    "rate_gamma1_kg_h": 5369.148574387098,
-   "null_floor_1sigma_kg_h": 3455.107190398633,
+   "null_floor_1sigma_kg_h": 3450.9044601593628,
    "rate_t_h": {
-    "p16": 2.8034701134876583,
-    "p50": 8.711828477384636,
-    "p84": 14.555742140461767,
-    "upper_limit_p84": 14.555742140461767
+    "p16": 2.830706386370988,
+    "p50": 8.73351609852384,
+    "p84": 14.573857493313833,
+    "upper_limit_p84": 14.573857493313833
    },
    "gamma": {
     "value": 1.3601011781153962,
@@ -7947,14 +7790,14 @@
    "chemistry": null,
    "priority": {
     "avoidable_tco2e20_per_yr": [
-     1122777.9506933629,
-     3712831.4690864887,
-     6549073.302147632
+     1128004.305532252,
+     3722456.4390275483,
+     6558421.213752315
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     514947314.8396776,
-     1638894617.1272156
+     518972479.27522874,
+     1648902700.2863064
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -7963,7 +7806,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 77,
@@ -7996,9 +7839,166 @@
     "mean_wind10_ms": 2.2346634897133115
    },
    "tasking": {
-    "voi": 1.9152324816799742,
-    "p_real_ramp": 0.6736583789766447,
-    "rank": 29,
+    "voi": 1.9126410704257069,
+    "p_real_ramp": 0.6760678288708838,
+    "rank": 30,
+    "recommend": false
+   },
+   "priority_rank": 46
+  },
+  {
+   "slug": "c08",
+   "name": "near Dera Ghazi Khan",
+   "lat": 30.25,
+   "lon": 70.75,
+   "kind": "screen_candidate",
+   "source_reference": null,
+   "in_india": false,
+   "screen": {
+    "rank": 8,
+    "z": 4.9968978775409365,
+    "hits": [],
+    "nearest_km": 0.0
+   },
+   "corroboration": {
+    "second_method": {
+     "check": "cross-sectional flux agrees (z > 2)",
+     "z": 1.0121044123993796,
+     "passed": false,
+     "false_pass_rate": 0.0,
+     "independence": "same data, different estimator"
+    },
+    "temporal": {
+     "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
+     "z_early": 2.6912485782876168,
+     "z_late": 0.36596133891220445,
+     "passed": false,
+     "status": "evaluated",
+     "false_pass_rate": 0.041666666666666664,
+     "independence": "independent data"
+    },
+    "co": {
+     "check": "co-emitted CO detected (z > 2)",
+     "z": -0.33821419292722965,
+     "passed": false,
+     "false_pass_rate": 0.0,
+     "independence": "independent species, same overpasses"
+    },
+    "blind_screen": {
+     "check": "found by the national screen with no site list (<= 25 km)",
+     "km": 0.0,
+     "passed": true,
+     "false_pass_rate": null,
+     "independence": "independent algorithm, daily grids"
+    },
+    "not_used": {
+     "wind_invariance": "not used: the wind-direction test failed validation on real data (R5: 21% false rejects, 8% power)"
+    },
+    "n_passed": 1,
+    "confirming": false
+   },
+   "review": {
+    "state": "machine_candidate",
+    "label": "Machine candidate: awaiting analyst review",
+    "date": null,
+    "organisation": null
+   },
+   "status": "not detected",
+   "z": 1.580148969476545,
+   "p": 0.06915413776656792,
+   "q": 0.541078348556003,
+   "rate_gamma1_kg_h": 6398.3657458186535,
+   "null_floor_1sigma_kg_h": 4325.123267085848,
+   "rate_t_h": {
+    "p16": 2.9936433150350936,
+    "p50": 8.68061080237978,
+    "p84": 14.293588357881404,
+    "upper_limit_p84": 14.293588357881404
+   },
+   "gamma": {
+    "value": 1.24313959402018,
+    "sd": 0.1,
+    "source": "site ERA5"
+   },
+   "obc_slope": 0.991822814958306,
+   "sector": "unattributed",
+   "sector_basis": "EFA: no sector reaches posterior 0.6 from mapped facilities",
+   "attribution": {
+    "posterior": {
+     "landfill": 0.3333333333333333,
+     "coal": 0.3333333333333333,
+     "oil_gas": 0.3333333333333333
+    },
+    "top": "landfill",
+    "attributed": null,
+    "agriculture_signal": 0.0,
+    "voters": [],
+    "n_facilities": 0
+   },
+   "chemistry": null,
+   "priority": {
+    "avoidable_tco2e20_per_yr": [
+     1209595.386090485,
+     3675537.943511607,
+     6572884.065661222
+    ],
+    "abatement_cost_inr_per_yr": [
+     0.0,
+     489311674.9442057,
+     1622944864.2620947
+    ],
+    "wrpi_tco2e20_per_lakh_inr": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "p_real": 0.0,
+    "sector": "unattributed",
+    "fx_inr_per_usd": 92.99
+   },
+   "evidence": {
+    "n_overpasses": 244,
+    "first_overpass": "2023-01-04",
+    "last_overpass": "2026-11-29",
+    "overpasses_per_month": {
+     "2023-01": 11,
+     "2023-02": 8,
+     "2023-03": 4,
+     "2023-04": 1,
+     "2023-05": 4,
+     "2023-10": 12,
+     "2023-11": 7,
+     "2023-12": 11,
+     "2024-01": 4,
+     "2024-02": 9,
+     "2024-03": 4,
+     "2024-04": 5,
+     "2024-05": 3,
+     "2024-10": 14,
+     "2024-11": 18,
+     "2024-12": 15,
+     "2025-01": 10,
+     "2025-02": 7,
+     "2025-03": 7,
+     "2025-04": 4,
+     "2025-05": 3,
+     "2025-10": 14,
+     "2025-11": 10,
+     "2025-12": 7,
+     "2026-01": 12,
+     "2026-02": 8,
+     "2026-03": 3,
+     "2026-04": 3,
+     "2026-05": 5,
+     "2026-10": 8,
+     "2026-11": 13
+    },
+    "mean_wind10_ms": 2.4718578571281724
+   },
+   "tasking": {
+    "voi": 2.1612967180547464,
+    "p_real_ramp": 0.5319406120106984,
+    "rank": 27,
     "recommend": false
    },
    "priority_rank": 47
@@ -8020,7 +8020,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 1.0413084729774231,
+     "z": 1.0375609047015517,
      "passed": false,
      "false_pass_rate": 0.041666666666666664,
      "independence": "same data, different estimator"
@@ -8028,7 +8028,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 0.8312937752139703,
-     "z_late": 1.197800542456225,
+     "z_late": 1.198162143957661,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.0,
@@ -8036,7 +8036,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": -0.6165579281942632,
+     "z": -0.6156776077032583,
      "passed": false,
      "false_pass_rate": 0.041666666666666664,
      "independence": "independent species, same overpasses"
@@ -8061,16 +8061,16 @@
     "organisation": null
    },
    "status": "not detected",
-   "z": 0.843775649996734,
-   "p": 0.20844299038462177,
+   "z": 0.8442140749877164,
+   "p": 0.20832372023774415,
    "q": 1.0,
    "rate_gamma1_kg_h": 6014.653548552656,
-   "null_floor_1sigma_kg_h": 6943.513938966185,
+   "null_floor_1sigma_kg_h": 6947.515973608717,
    "rate_t_h": {
-    "p16": -1.4806247829014516,
-    "p50": 7.506512235610137,
-    "p84": 16.902650582040938,
-    "upper_limit_p84": 16.902650582040938
+    "p16": -1.477049982561788,
+    "p50": 7.516318096906529,
+    "p84": 16.916906504072585,
+    "upper_limit_p84": 16.916906504072585
    },
    "gamma": {
     "value": 1.2876549069424137,
@@ -8096,13 +8096,13 @@
    "priority": {
     "avoidable_tco2e20_per_yr": [
      0.0,
-     3193926.4993386096,
-     7484443.299277752
+     3197324.3206181787,
+     7490390.031788449
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     314084293.38040173,
-     1672959879.6996431
+     316278293.03146505,
+     1683194030.152737
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -8111,7 +8111,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 143,
@@ -8148,8 +8148,8 @@
     "mean_wind10_ms": 2.125922214313599
    },
    "tasking": {
-    "voi": 1.4291336495876026,
-    "p_real_ramp": 0.2558398919097433,
+    "voi": 1.431518084482194,
+    "p_real_ramp": 0.25598093688754353,
     "rank": 34,
     "recommend": false
    },
@@ -8253,8 +8253,8 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     139666739.88571447,
-     1650861909.1660254
+     140406596.1294334,
+     1659607015.4956615
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -8263,7 +8263,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 291,
@@ -8327,7 +8327,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 1.8505584975564446,
+     "z": 1.839216342565589,
      "passed": false,
      "false_pass_rate": 0.08333333333333333,
      "independence": "same data, different estimator"
@@ -8335,7 +8335,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 1.1079467443423558,
-     "z_late": 0.7114123732115811,
+     "z_late": 0.7101972075877254,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.041666666666666664,
@@ -8343,7 +8343,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": -1.3036553785152813,
+     "z": -1.280882102541505,
      "passed": false,
      "false_pass_rate": 0.08333333333333333,
      "independence": "independent species, same overpasses"
@@ -8368,16 +8368,16 @@
     "organisation": null
    },
    "status": "not detected",
-   "z": 1.17791905939703,
-   "p": 0.13015133257740621,
-   "q": 0.8285494430050521,
+   "z": 1.1833266200761299,
+   "p": 0.12909056837745858,
+   "q": 0.8217965687192387,
    "rate_gamma1_kg_h": 5184.239817191466,
-   "null_floor_1sigma_kg_h": 4344.545983051644,
+   "null_floor_1sigma_kg_h": 4317.637255045638,
    "rate_t_h": {
-    "p16": 0.6500347456234072,
-    "p50": 6.41844303157608,
-    "p84": 12.182497299949706,
-    "upper_limit_p84": 12.182497299949706
+    "p16": 0.6612901942977348,
+    "p50": 6.399416958206924,
+    "p84": 12.148557877778698,
+    "upper_limit_p84": 12.148557877778698
    },
    "gamma": {
     "value": 1.2419988431456377,
@@ -8402,14 +8402,14 @@
    "chemistry": null,
    "priority": {
     "avoidable_tco2e20_per_yr": [
-     269316.6343802382,
-     2722986.005520686,
-     5456699.404772504
+     285551.4297417237,
+     2721811.684261338,
+     5440521.555980502
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     303499264.4539441,
-     1230899090.3658571
+     304625852.7162943,
+     1232186466.3035448
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -8418,7 +8418,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 172,
@@ -8454,8 +8454,8 @@
     "mean_wind10_ms": 2.9064568034924716
    },
    "tasking": {
-    "voi": 1.5022187538399154,
-    "p_real_ramp": 0.3736956883871049,
+    "voi": 1.5010528419164244,
+    "p_real_ramp": 0.3757457248658236,
     "rank": 33,
     "recommend": false
    },
@@ -8478,7 +8478,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 0.33923221502881573,
+     "z": 0.33706937544457743,
      "passed": false,
      "false_pass_rate": 0.08695652173913043,
      "independence": "same data, different estimator"
@@ -8486,7 +8486,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 0.5669049360321124,
-     "z_late": 0.3586011502228762,
+     "z_late": 0.35326942921065224,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.041666666666666664,
@@ -8494,7 +8494,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": 0.3929769433268237,
+     "z": 0.3910815092311541,
      "passed": false,
      "false_pass_rate": 0.043478260869565216,
      "independence": "independent species, same overpasses"
@@ -8519,16 +8519,16 @@
     "organisation": null
    },
    "status": "not detected",
-   "z": 0.6667088853687259,
-   "p": 0.2603652750735088,
+   "z": 0.6624312547681306,
+   "p": 0.2616919519023831,
    "q": 1.0,
    "rate_gamma1_kg_h": 7295.343271215223,
-   "null_floor_1sigma_kg_h": 7282.043776998459,
+   "null_floor_1sigma_kg_h": 7313.915406864239,
    "rate_t_h": {
-    "p16": -2.949727635341685,
-    "p50": 6.410684307873829,
-    "p84": 15.371733388124193,
-    "upper_limit_p84": 15.371733388124193
+    "p16": -3.010172680719515,
+    "p50": 6.392974915644549,
+    "p84": 15.404849120275639,
+    "upper_limit_p84": 15.404849120275639
    },
    "gamma": {
     "value": 1.2803429887011806,
@@ -8554,13 +8554,13 @@
    "priority": {
     "avoidable_tco2e20_per_yr": [
      0.0,
-     2691617.6307386477,
-     6875538.940095689
+     2684041.1204492697,
+     6884007.468022474
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     213558162.65704286,
-     1465173101.1218379
+     214864310.20076823,
+     1472340231.9655025
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -8569,7 +8569,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 426,
@@ -8611,8 +8611,8 @@
     "mean_wind10_ms": 3.3850762506798895
    },
    "tasking": {
-    "voi": 1.034676068210907,
-    "p_real_ramp": 0.2023402831264856,
+    "voi": 1.0272270080698054,
+    "p_real_ramp": 0.20113647627592174,
     "rank": 37,
     "recommend": false
    },
@@ -8635,7 +8635,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 0.6261152408576045,
+     "z": 0.6239218872421218,
      "passed": false,
      "false_pass_rate": 0.08695652173913043,
      "independence": "same data, different estimator"
@@ -8643,7 +8643,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 0.4354929901761837,
-     "z_late": 0.19661574220040479,
+     "z_late": 0.19599534834041288,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.041666666666666664,
@@ -8651,7 +8651,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": 0.4900628274366393,
+     "z": 0.489117790906485,
      "passed": false,
      "false_pass_rate": 0.043478260869565216,
      "independence": "independent species, same overpasses"
@@ -8676,16 +8676,16 @@
     "organisation": null
    },
    "status": "not detected",
-   "z": 0.47214030700059384,
-   "p": 0.32423837080008966,
+   "z": 0.471148164961255,
+   "p": 0.3245812539852553,
    "q": 1.0,
    "rate_gamma1_kg_h": 7426.214143988673,
-   "null_floor_1sigma_kg_h": 9828.62062222435,
+   "null_floor_1sigma_kg_h": 9841.70364701503,
    "rate_t_h": {
-    "p16": -6.59242511187045,
-    "p50": 6.191268716149993,
-    "p84": 18.411661589063165,
-    "upper_limit_p84": 18.411661589063165
+    "p16": -6.612590907937909,
+    "p50": 6.186745771320086,
+    "p84": 18.42492364725778,
+    "upper_limit_p84": 18.42492364725778
    },
    "gamma": {
     "value": 1.2763474510525827,
@@ -8711,13 +8711,13 @@
    "priority": {
     "avoidable_tco2e20_per_yr": [
      0.0,
-     2571767.929435837,
-     8150277.969685
+     2570840.280732806,
+     8153604.783892735
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     127774198.35832086,
-     1682225366.3828933
+     127542598.5302825,
+     1691792031.880474
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -8726,7 +8726,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 436,
@@ -8768,8 +8768,8 @@
     "mean_wind10_ms": 3.425096915170299
    },
    "tasking": {
-    "voi": 0.7980638832957642,
-    "p_real_ramp": 0.1520079160531399,
+    "voi": 0.7964761270299415,
+    "p_real_ramp": 0.15177465226238956,
     "rank": 41,
     "recommend": false
    },
@@ -8873,8 +8873,8 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     236356453.4240393,
-     1314201350.6392689
+     237608503.82596123,
+     1321163065.9021146
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -8883,7 +8883,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 198,
@@ -9034,7 +9034,7 @@
     "abatement_cost_inr_per_yr": [
      0.0,
      0.0,
-     1099596882.992033
+     1105421774.5884233
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -9043,7 +9043,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 97,
@@ -9103,7 +9103,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 0.1203386771840165,
+     "z": 0.10961187912951202,
      "passed": false,
      "false_pass_rate": 0.08333333333333333,
      "independence": "same data, different estimator"
@@ -9111,7 +9111,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 0.5713863099484975,
-     "z_late": -0.3168551515104059,
+     "z_late": -0.3199293608276649,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.041666666666666664,
@@ -9119,7 +9119,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": -0.09855717547920172,
+     "z": -0.09556255815862488,
      "passed": false,
      "false_pass_rate": 0.08333333333333333,
      "independence": "independent species, same overpasses"
@@ -9144,16 +9144,16 @@
     "organisation": null
    },
    "status": "not detected",
-   "z": 0.197851439283876,
-   "p": 0.4239960388223585,
+   "z": 0.19041919866392362,
+   "p": 0.4268160681612681,
    "q": 1.0,
-   "rate_gamma1_kg_h": 662.066399192293,
-   "null_floor_1sigma_kg_h": 5100.193554504327,
+   "rate_gamma1_kg_h": 639.3257978806996,
+   "null_floor_1sigma_kg_h": 5067.903642386315,
    "rate_t_h": {
-    "p16": -5.372383253986412,
-    "p50": 1.4108131146247935,
-    "p84": 8.414944267012357,
-    "upper_limit_p84": 8.414944267012357
+    "p16": -5.496980029041563,
+    "p50": 1.3283270020378906,
+    "p84": 8.180740758029938,
+    "upper_limit_p84": 8.180740758029938
    },
    "gamma": {
     "value": 1.2915514372758647,
@@ -9192,13 +9192,13 @@
    "priority": {
     "avoidable_tco2e20_per_yr": [
      0.0,
-     578053.6667533858,
-     3671222.266751279
+     568937.211611531,
+     3545615.0841230457
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
      0.0,
-     731149371.4910548
+     701614986.8295722
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -9207,12 +9207,12 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
-    "n_overpasses": 352,
+    "n_overpasses": 353,
     "first_overpass": "2023-01-06",
-    "last_overpass": "2026-11-26",
+    "last_overpass": "2026-11-29",
     "overpasses_per_month": {
      "2023-01": 9,
      "2023-02": 17,
@@ -9244,13 +9244,13 @@
      "2026-04": 12,
      "2026-05": 9,
      "2026-10": 12,
-     "2026-11": 17
+     "2026-11": 18
     },
-    "mean_wind10_ms": 2.752054102067251
+    "mean_wind10_ms": 2.7476030994334746
    },
    "tasking": {
-    "voi": 0.12292910896316007,
-    "p_real_ramp": 0.0964328027742391,
+    "voi": 0.11438454228155971,
+    "p_real_ramp": 0.09516884336195308,
     "rank": 45,
     "recommend": false
    },
@@ -9273,7 +9273,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": -0.9436108245525864,
+     "z": -0.9647443192552254,
      "passed": false,
      "false_pass_rate": 0.041666666666666664,
      "independence": "same data, different estimator"
@@ -9281,7 +9281,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 1.2741837785696501,
-     "z_late": -0.006199765883720499,
+     "z_late": 0.002598905261357091,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.0,
@@ -9289,7 +9289,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": -1.293686939876039,
+     "z": -1.336406672825337,
      "passed": false,
      "false_pass_rate": 0.041666666666666664,
      "independence": "independent species, same overpasses"
@@ -9314,16 +9314,16 @@
     "organisation": null
    },
    "status": "not detected",
-   "z": 0.29649588729176246,
-   "p": 0.3870164382347364,
+   "z": 0.30122324927533173,
+   "p": 0.3852683936160221,
    "q": 1.0,
-   "rate_gamma1_kg_h": 704.1671748847967,
-   "null_floor_1sigma_kg_h": 2388.6997776456533,
+   "rate_gamma1_kg_h": 701.8763733769516,
+   "null_floor_1sigma_kg_h": 2381.170845470033,
    "rate_t_h": {
-    "p16": -2.357709789999173,
-    "p50": 0.8845470775393209,
-    "p84": 4.28074213616339,
-    "upper_limit_p84": 4.28074213616339
+    "p16": -2.1927414708911033,
+    "p50": 0.9393582039363253,
+    "p84": 4.268354509709186,
+    "upper_limit_p84": 4.268354509709186
    },
    "gamma": {
     "value": 1.2603488824372207,
@@ -9362,13 +9362,13 @@
    "priority": {
     "avoidable_tco2e20_per_yr": [
      0.0,
-     367881.0177987403,
-     1795891.172264527
+     401541.0982692374,
+     1838678.735312726
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
      0.0,
-     274342670.7521936
+     300454066.1063875
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -9377,12 +9377,12 @@
     ],
     "p_real": 0.0,
     "sector": "oil_gas",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
-    "n_overpasses": 163,
+    "n_overpasses": 164,
     "first_overpass": "2023-01-25",
-    "last_overpass": "2026-11-06",
+    "last_overpass": "2026-11-29",
     "overpasses_per_month": {
      "2023-01": 1,
      "2023-03": 1,
@@ -9409,13 +9409,13 @@
      "2026-04": 2,
      "2026-05": 1,
      "2026-10": 1,
-     "2026-11": 1
+     "2026-11": 2
     },
-    "mean_wind10_ms": 2.3259348328112788
+    "mean_wind10_ms": 2.333201825170312
    },
    "tasking": {
-    "voi": 0.0896094216090902,
-    "p_real_ramp": 0.1143906504074137,
+    "voi": 0.0958254240302599,
+    "p_real_ramp": 0.11530738253965339,
     "rank": 46,
     "recommend": false
    },
@@ -9438,7 +9438,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": -1.4855089832265767,
+     "z": -1.48540751897971,
      "passed": false,
      "false_pass_rate": 0.041666666666666664,
      "independence": "same data, different estimator"
@@ -9446,7 +9446,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": -0.822624497199705,
-     "z_late": -1.9768701743557116,
+     "z_late": -1.9765216762560431,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.041666666666666664,
@@ -9454,7 +9454,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": 0.07356830271007923,
+     "z": 0.07389622538533787,
      "passed": false,
      "false_pass_rate": 0.041666666666666664,
      "independence": "independent species, same overpasses"
@@ -9479,16 +9479,16 @@
     "organisation": null
    },
    "status": "not detected",
-   "z": -1.5236250498043276,
-   "p": 0.925464869608302,
+   "z": -1.5235358651969737,
+   "p": 0.9254535021175149,
    "q": 1.0,
    "rate_gamma1_kg_h": -5404.474123835477,
-   "null_floor_1sigma_kg_h": 3673.7137944970013,
+   "null_floor_1sigma_kg_h": 3673.3984921091414,
    "rate_t_h": {
-    "p16": -12.544575257371125,
-    "p50": -7.36027600833961,
-    "p84": -2.544595273678277,
-    "upper_limit_p84": -2.544595273678277
+    "p16": -12.543057445730579,
+    "p50": -7.359087228074454,
+    "p84": -2.543802021530487,
+    "upper_limit_p84": -2.543802021530487
    },
    "gamma": {
     "value": 1.3115482803119565,
@@ -9562,7 +9562,7 @@
     ],
     "p_real": 0.0,
     "sector": "coal",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 205,
@@ -9605,7 +9605,7 @@
    },
    "tasking": {
     "voi": 0.0,
-    "p_real_ramp": 0.0012488289083907866
+    "p_real_ramp": 0.0012491970640436157
    },
    "priority_rank": 57
   },
@@ -9626,15 +9626,15 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": -1.3335529141275833,
+     "z": -1.335839829498745,
      "passed": false,
-     "false_pass_rate": 0.10526315789473684,
+     "false_pass_rate": 0.05263157894736842,
      "independence": "same data, different estimator"
     },
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": -0.20287407868250848,
-     "z_late": -0.7381394046792423,
+     "z_late": -0.7274540677492342,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.041666666666666664,
@@ -9642,7 +9642,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": -0.10733111353897642,
+     "z": -0.10242232979675649,
      "passed": false,
      "false_pass_rate": 0.0,
      "independence": "independent species, same overpasses"
@@ -9667,16 +9667,16 @@
     "organisation": null
    },
    "status": "not detected",
-   "z": -0.4733531557436993,
-   "p": 0.6749693177518568,
+   "z": -0.4712838970694096,
+   "p": 0.6742593072791232,
    "q": 1.0,
    "rate_gamma1_kg_h": -627.4036526927276,
-   "null_floor_1sigma_kg_h": 4182.951070875247,
+   "null_floor_1sigma_kg_h": 4208.3412913070015,
    "rate_t_h": {
-    "p16": -7.7470458455335,
-    "p50": -2.174170667172019,
-    "p84": 3.247867255762347,
-    "upper_limit_p84": 3.247867255762347
+    "p16": -7.786376378550814,
+    "p50": -2.1721728470231056,
+    "p84": 3.2857633382471056,
+    "upper_limit_p84": 3.2857633382471056
    },
    "gamma": {
     "value": 1.2696863442345696,
@@ -9708,12 +9708,12 @@
     "avoidable_tco2e20_per_yr": [
      0.0,
      0.0,
-     1356218.209115825
+     1367287.7369883736
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
      0.0,
-     191428884.31333357
+     194052008.5599438
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -9722,7 +9722,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 155,
@@ -9756,7 +9756,7 @@
    },
    "tasking": {
     "voi": 0.0,
-    "p_real_ramp": 0.024227670353841105
+    "p_real_ramp": 0.024345706097546767
    },
    "priority_rank": 58
   },
@@ -9777,7 +9777,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": -0.5844355685428216,
+     "z": -0.5790680540920299,
      "passed": false,
      "false_pass_rate": 0.0,
      "independence": "same data, different estimator"
@@ -9785,7 +9785,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": -0.46670228282073867,
-     "z_late": -1.2106850855548745,
+     "z_late": -1.2098654850631192,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.0,
@@ -9793,7 +9793,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": 1.4294796742801166,
+     "z": 1.432898457211493,
      "passed": false,
      "false_pass_rate": 0.05263157894736842,
      "independence": "independent species, same overpasses"
@@ -9818,16 +9818,16 @@
     "organisation": null
    },
    "status": "not detected",
-   "z": -0.7870817815585656,
-   "p": 0.7735316839799695,
+   "z": -0.786024846703392,
+   "p": 0.7732329881882832,
    "q": 1.0,
-   "rate_gamma1_kg_h": -5254.556681221228,
-   "null_floor_1sigma_kg_h": 3927.5436059720882,
+   "rate_gamma1_kg_h": -5254.081592837185,
+   "null_floor_1sigma_kg_h": 3917.0581500280605,
    "rate_t_h": {
-    "p16": -9.167709025332858,
-    "p50": -3.7932204553648967,
-    "p84": 1.4205956445887573,
-    "upper_limit_p84": 1.4205956445887573
+    "p16": -9.176458630590005,
+    "p50": -4.022975599372685,
+    "p84": 1.296512961945619,
+    "upper_limit_p84": 1.296512961945619
    },
    "gamma": {
     "value": 1.2157819877459426,
@@ -9854,12 +9854,12 @@
     "avoidable_tco2e20_per_yr": [
      0.0,
      0.0,
-     639492.3678858846
+     556791.6735401414
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
      0.0,
-     36181507.4687199
+     19976420.6917892
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -9868,12 +9868,12 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
-    "n_overpasses": 125,
+    "n_overpasses": 126,
     "first_overpass": "2023-01-03",
-    "last_overpass": "2026-11-24",
+    "last_overpass": "2026-11-29",
     "overpasses_per_month": {
      "2023-01": 5,
      "2023-02": 5,
@@ -9902,13 +9902,13 @@
      "2026-04": 1,
      "2026-05": 1,
      "2026-10": 2,
-     "2026-11": 10
+     "2026-11": 11
     },
-    "mean_wind10_ms": 2.696760668681235
+    "mean_wind10_ms": 2.689192328803203
    },
    "tasking": {
     "voi": 0.0,
-    "p_real_ramp": 0.01109552502967519
+    "p_real_ramp": 0.01112640250569122
    },
    "priority_rank": 59
   },
@@ -9929,7 +9929,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": -1.6074634499373526,
+     "z": -1.589482997121903,
      "passed": false,
      "false_pass_rate": 0.047619047619047616,
      "independence": "same data, different estimator"
@@ -9937,7 +9937,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": -0.6504265278452106,
-     "z_late": -0.7125423529159038,
+     "z_late": -0.7069766800266191,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.0,
@@ -9945,7 +9945,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": -2.4164350789993243,
+     "z": -2.3940390659662967,
      "passed": false,
      "false_pass_rate": 0.047619047619047616,
      "independence": "independent species, same overpasses"
@@ -9970,16 +9970,16 @@
     "organisation": null
    },
    "status": "not detected",
-   "z": -0.9054924901944941,
-   "p": 0.8065775529189154,
+   "z": -0.8982466314393008,
+   "p": 0.804707736029683,
    "q": 1.0,
-   "rate_gamma1_kg_h": -7244.3748486945615,
-   "null_floor_1sigma_kg_h": 6608.938374792716,
+   "rate_gamma1_kg_h": -7212.903961168193,
+   "null_floor_1sigma_kg_h": 6619.0088744447985,
    "rate_t_h": {
-    "p16": -16.027478356323865,
-    "p50": -7.5816265280011,
-    "p84": 0.4022899509604362,
-    "upper_limit_p84": 0.4022899509604362
+    "p16": -16.043989844826978,
+    "p50": -7.837792014118685,
+    "p84": 0.23494784955992634,
+    "upper_limit_p84": 0.23494784955992634
    },
    "gamma": {
     "value": 1.2111568001588575,
@@ -10006,7 +10006,7 @@
     "avoidable_tco2e20_per_yr": [
      0.0,
      0.0,
-     166643.17948717487
+     99029.08456316311
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
@@ -10020,12 +10020,12 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
-    "n_overpasses": 112,
+    "n_overpasses": 113,
     "first_overpass": "2023-01-03",
-    "last_overpass": "2026-11-28",
+    "last_overpass": "2026-11-29",
     "overpasses_per_month": {
      "2023-01": 2,
      "2023-02": 2,
@@ -10053,13 +10053,13 @@
      "2026-02": 6,
      "2026-03": 4,
      "2026-10": 1,
-     "2026-11": 11
+     "2026-11": 12
     },
-    "mean_wind10_ms": 2.651919717007997
+    "mean_wind10_ms": 2.637893317998021
    },
    "tasking": {
     "voi": 0.0,
-    "p_real_ramp": 0.008075341951391925
+    "p_real_ramp": 0.008236884502813043
    },
    "priority_rank": 60
   },
@@ -10171,7 +10171,7 @@
     "abatement_cost_inr_per_yr": [
      0.0,
      0.0,
-     316866464.04104
+     318544999.9046087
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -10180,7 +10180,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.5
+    "fx_inr_per_usd": 92.99
    },
    "evidence": {
     "n_overpasses": 101,
