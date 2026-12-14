@@ -1,15 +1,15 @@
 {
- "generated_utc": "2026-12-13T20:21:07.193752+00:00",
- "code_version": "fe4be1c",
- "runtime_s": 814.4,
+ "generated_utc": "2026-12-14T23:10:36.621155+00:00",
+ "code_version": "81e486a",
+ "runtime_s": 632.9,
  "data_span": {
   "first": "2023-01-01",
-  "last": "2026-12-10"
+  "last": "2026-12-11"
  },
- "n_pixels": 21139184,
+ "n_pixels": 21158660,
  "n_tested": 62,
  "n_confirmed": 10,
- "n_detected": 13,
+ "n_detected": 14,
  "tiers": {
   "confirmed": "BY-FDR q <= 0.05 across the whole tested family AND an independent corroboration (re-detected in disjoint years, or a second estimator agrees)",
   "detected": "BY-FDR q <= 0.05 without corroboration yet, or z >= 3 against the site's own 24 pseudo-site null",
@@ -26,8 +26,8 @@
   "n_reviewed": 0
  },
  "fx": {
-  "inr_per_usd": 92.42,
-  "source": "ECB reference rate via frankfurter.dev, 2026-12-11"
+  "inr_per_usd": 92.19,
+  "source": "ECB reference rate via frankfurter.dev, 2026-12-14"
  },
  "method": {
   "stack": "wind-rotated, footprint-drizzled, plane background, monsoon (Jun-Sep) excluded, noise-weighted, albedo/AOT bias removed (ABD)",
@@ -222,18 +222,18 @@
      18452901.99727257
     ],
     "abatement_cost_inr_per_yr": [
-     1373343728.3621273,
-     2062604079.4493542,
-     2996833054.4101934
+     1369925971.8427234,
+     2057471002.8612416,
+     2989375019.325641
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     462.965866354808,
-     655.9998422236315,
-     1004.4609405598849
+     464.1208956341398,
+     657.6364618538672,
+     1006.9669175240758
     ],
     "p_real": 0.9999993235984493,
     "sector": "landfill",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 308,
@@ -781,18 +781,18 @@
      22609143.573145617
     ],
     "abatement_cost_inr_per_yr": [
-     1675611915.4170804,
-     2565323188.615658,
-     3749400661.3266945
+     1671441922.5524848,
+     2558939025.735528,
+     3740069757.278814
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     453.26135225052235,
-     654.4071514075195,
-     999.0658644670316
+     454.3921702461576,
+     656.0397975168994,
+     1001.558381538595
     ],
     "p_real": 0.9999973518768842,
     "sector": "landfill",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 271,
@@ -1302,18 +1302,18 @@
      46438686.52296477
     ],
     "abatement_cost_inr_per_yr": [
-     3528163658.6501637,
-     5468440218.257785,
-     7695245161.251039
+     3519383333.596176,
+     5454831245.630655,
+     7676094475.39205
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     464.9525078838842,
-     653.4759395839428,
-     1001.7046557860439
+     466.1124935310617,
+     655.1062624617421,
+     1004.2037562397894
     ],
     "p_real": 0.9999999996671977,
     "sector": "landfill",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 165,
@@ -1720,18 +1720,18 @@
      39694308.671736114
     ],
     "abatement_cost_inr_per_yr": [
-     2828510636.526235,
-     4371505446.422795,
-     6501545623.170474
+     2821471495.1455708,
+     4360626348.254896,
+     6485365624.32467
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     456.12443818742935,
-     648.0529756678791,
-     977.284155505064
+     457.26239914613535,
+     649.6697690771816,
+     979.7223305323573
     ],
     "p_real": 0.9992079849765563,
     "sector": "landfill",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 334,
@@ -2149,7 +2149,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 4.388204037189753,
+     "z": 4.391346773934271,
      "passed": true,
      "false_pass_rate": 0.0,
      "independence": "same data, different estimator"
@@ -2157,7 +2157,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 4.069910287324197,
-     "z_late": 4.565777150164772,
+     "z_late": 4.569753084440551,
      "passed": true,
      "status": "evaluated",
      "false_pass_rate": 0.041666666666666664,
@@ -2165,7 +2165,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": 8.998325176280296,
+     "z": 9.01142819641579,
      "passed": true,
      "false_pass_rate": 0.041666666666666664,
      "independence": "independent species, same overpasses"
@@ -2189,15 +2189,15 @@
     "history": []
    },
    "status": "confirmed",
-   "z": 4.717491472714368,
-   "p": 5.9678812016965834e-05,
-   "q": 0.0024908943681127955,
+   "z": 4.719554607395924,
+   "p": 5.937885457581822e-05,
+   "q": 0.0024783746433465633,
    "rate_gamma1_kg_h": 9739.638157306956,
-   "null_floor_1sigma_kg_h": 2290.9744843553963,
+   "null_floor_1sigma_kg_h": 2289.511260708402,
    "rate_t_h": {
-    "p16": 10.719638136469836,
-    "p50": 14.10095055615773,
-    "p84": 17.6873866322369,
+    "p16": 10.71814288245271,
+    "p50": 14.09903884047483,
+    "p84": 17.68180926411468,
     "upper_limit_p84": null
    },
    "gamma": {
@@ -2305,23 +2305,23 @@
    },
    "priority": {
     "avoidable_tco2e20_per_yr": [
-     4349305.003253393,
-     6406783.401695635,
-     8963922.880981836
+     4348960.912888906,
+     6405496.668540686,
+     8961244.71904
     ],
     "abatement_cost_inr_per_yr": [
-     611301541.8662591,
-     965454082.4592054,
-     1454926590.78023
+     609634175.8754681,
+     962941662.136935,
+     1450994216.267659
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     460.1493568527303,
-     645.7554840195985,
-     975.3024492468621
+     461.3031491076975,
+     647.3746706270956,
+     977.7479517678006
     ],
-    "p_real": 0.9975091056318872,
+    "p_real": 0.9975216253566535,
     "sector": "landfill",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 426,
@@ -2806,7 +2806,7 @@
    },
    "tasking": {
     "voi": 0.0,
-    "p_real_ramp": 0.9993534156450294
+    "p_real_ramp": 0.9993580504755918
    },
    "priority_rank": 5
   },
@@ -2988,18 +2988,18 @@
      48175117.29364085
     ],
     "abatement_cost_inr_per_yr": [
-     3650135752.470142,
-     5564625080.299484,
-     7856330682.894897
+     3641051882.9281793,
+     5550776738.290515,
+     7836779113.35296
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     457.68949158075,
-     645.0628024562454,
-     999.6169534169145
+     458.83135710915406,
+     646.6721358390953,
+     1002.1108453714202
     ],
     "p_real": 0.9999999208079888,
     "sector": "landfill",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 161,
@@ -3243,7 +3243,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 2.4442947663459873,
+     "z": 2.46139839407256,
      "passed": true,
      "false_pass_rate": 0.041666666666666664,
      "independence": "same data, different estimator"
@@ -3251,7 +3251,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 3.557059257443163,
-     "z_late": 3.538928860900663,
+     "z_late": 3.530702152017817,
      "passed": true,
      "status": "evaluated",
      "false_pass_rate": 0.0,
@@ -3259,7 +3259,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": 3.061932040490521,
+     "z": 2.998112785821918,
      "passed": true,
      "false_pass_rate": 0.0,
      "independence": "independent species, same overpasses"
@@ -3283,15 +3283,15 @@
     "history": []
    },
    "status": "confirmed",
-   "z": 3.9846288123664935,
-   "p": 0.00035678692083650145,
-   "q": 0.011582427687749329,
-   "rate_gamma1_kg_h": 12521.078656283196,
-   "null_floor_1sigma_kg_h": 3308.8914683776893,
+   "z": 3.9561491040061227,
+   "p": 0.00038231443172798564,
+   "q": 0.012411131128603151,
+   "rate_gamma1_kg_h": 12425.257565886484,
+   "null_floor_1sigma_kg_h": 3307.097817366821,
    "rate_t_h": {
-    "p16": 11.992612784117531,
-    "p50": 16.87341883642251,
-    "p84": 21.729219754019166,
+    "p16": 11.84573439606851,
+    "p50": 16.526741352499513,
+    "p84": 21.468210779273956,
     "upper_limit_p84": null
    },
    "gamma": {
@@ -3389,38 +3389,38 @@
    },
    "chemistry": {
     "status": "classified",
-    "ratio": 0.7173319963112145,
+    "ratio": 0.732175341944255,
     "ci68": [
-     0.6094758786264173,
-     0.8578576341924518
+     0.6144400933090058,
+     0.84876241666542
     ],
     "process": "non-combustion: anaerobic decay, coal seam or gas release (CO/CH4 < 1)",
-    "n_overpasses": 150
+    "n_overpasses": 151
    },
    "priority": {
     "avoidable_tco2e20_per_yr": [
-     4870658.137548507,
-     7659389.727008138,
-     10965957.58368226
+     4872504.488786296,
+     7626358.305951691,
+     10774910.576510869
     ],
     "abatement_cost_inr_per_yr": [
-     683023673.5695162,
-     1122723180.7662983,
-     1770232800.1189218
+     677397302.626612,
+     1108301241.3468053,
+     1753755660.3380718
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     457.9623276943016,
-     643.4744395622431,
-     993.8952076821813
+     458.7199538093086,
+     644.5389660751691,
+     995.5394498378877
     ],
-    "p_real": 0.9884175723122507,
+    "p_real": 0.9875888688713969,
     "sector": "landfill",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
-    "n_overpasses": 150,
+    "n_overpasses": 151,
     "first_overpass": "2023-01-07",
-    "last_overpass": "2026-12-10",
+    "last_overpass": "2026-12-11",
     "orbits": [
      "27125",
      "27168",
@@ -3571,7 +3571,8 @@
      "47286",
      "47300",
      "47442",
-     "47456"
+     "47456",
+     "47470"
     ],
     "overpasses_per_month": {
      "2023-01": 13,
@@ -3601,12 +3602,12 @@
      "2026-05": 1,
      "2026-10": 1,
      "2026-11": 9,
-     "2026-12": 2
+     "2026-12": 3
     },
-    "mean_wind10_ms": 2.755560153241384,
+    "mean_wind10_ms": 2.750312982594541,
     "stack": {
-     "png_b64": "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",
-     "scale_mol_m_s": 0.012119867897562373,
+     "png_b64": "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",
+     "scale_mol_m_s": 0.012105538225017682,
      "x_km": [
       -49.0,
       89.0
@@ -3620,7 +3621,7 @@
    },
    "tasking": {
     "voi": 0.0,
-    "p_real_ramp": 0.9935156710055447
+    "p_real_ramp": 0.9929782562092521
    },
    "priority_rank": 7
   },
@@ -3641,7 +3642,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 4.1422803640222225,
+     "z": 4.142820942121659,
      "passed": true,
      "false_pass_rate": 0.041666666666666664,
      "independence": "same data, different estimator"
@@ -3649,7 +3650,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 3.9031976103235237,
-     "z_late": 1.3214596340176954,
+     "z_late": 1.3210825134435815,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.0,
@@ -3657,7 +3658,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": 2.7579670047764844,
+     "z": 2.7579839982939456,
      "passed": true,
      "false_pass_rate": 0.041666666666666664,
      "independence": "independent species, same overpasses"
@@ -3681,15 +3682,15 @@
     "history": []
    },
    "status": "confirmed",
-   "z": 3.8264606073798197,
-   "p": 0.0005233083889782388,
-   "q": 0.015289415328258463,
+   "z": 3.8266098858800963,
+   "p": 0.000523119737509289,
+   "q": 0.015283903529247004,
    "rate_gamma1_kg_h": 13654.934523569991,
-   "null_floor_1sigma_kg_h": 4140.279677222685,
+   "null_floor_1sigma_kg_h": 4139.1161028416855,
    "rate_t_h": {
-    "p16": 14.554719554694772,
-    "p50": 20.49750245583599,
-    "p84": 26.351132683147764,
+    "p16": 14.550900436231746,
+    "p50": 20.4919815161513,
+    "p84": 26.345057678636277,
     "upper_limit_p84": null
    },
    "gamma": {
@@ -3797,23 +3798,23 @@
    },
    "priority": {
     "avoidable_tco2e20_per_yr": [
-     6014174.081186419,
-     9201874.494264795,
-     13328549.554907527
+     6012498.059690352,
+     9199448.765416909,
+     13325106.624689132
     ],
     "abatement_cost_inr_per_yr": [
-     842486446.4693811,
-     1365697871.192964,
-     2132926043.8275526
+     840193393.8820102,
+     1361992768.033391,
+     2127103314.1433723
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     453.75438184248196,
-     642.3448718847933,
-     993.2932831618542
+     454.8889760438669,
+     643.951028863312,
+     995.7769722334039
     ],
-    "p_real": 0.9847105846717416,
+    "p_real": 0.984716096470753,
     "sector": "landfill",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 387,
@@ -4259,7 +4260,7 @@
    },
    "tasking": {
     "voi": 0.0,
-    "p_real_ramp": 0.9900030041910229
+    "p_real_ramp": 0.990006981048921
    },
    "priority_rank": 8
   },
@@ -4388,17 +4389,17 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     1389790667.5809042,
-     3567291838.1049514
+     1386331980.570045,
+     3558414137.1445084
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     230.38298661337748,
-     623.1055103720118,
+     230.95775705400098,
+     624.660063657461,
      7206752.181417104
     ],
     "p_real": 0.9999979789273248,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 267,
@@ -4758,7 +4759,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 3.1280873228470254,
+     "z": 3.123142052659622,
      "passed": true,
      "false_pass_rate": 0.0,
      "independence": "same data, different estimator"
@@ -4766,7 +4767,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 5.159438452779098,
-     "z_late": 3.604654497914396,
+     "z_late": 3.5659323662143962,
      "passed": true,
      "status": "evaluated",
      "false_pass_rate": 0.0,
@@ -4774,7 +4775,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": 5.648911644885192,
+     "z": 5.625883572040721,
      "passed": true,
      "false_pass_rate": 0.08333333333333333,
      "independence": "independent species, same overpasses"
@@ -4798,15 +4799,15 @@
     "history": []
    },
    "status": "confirmed",
-   "z": 4.389235025798784,
-   "p": 0.00013310340873496184,
-   "q": 0.004861075564184208,
-   "rate_gamma1_kg_h": 15660.866941466444,
-   "null_floor_1sigma_kg_h": 3663.692822978159,
+   "z": 4.369256416320425,
+   "p": 0.00013976104065139067,
+   "q": 0.005104219238203311,
+   "rate_gamma1_kg_h": 15624.716131247247,
+   "null_floor_1sigma_kg_h": 3671.6657920150706,
    "rate_t_h": {
-    "p16": 16.288630615217944,
-    "p50": 21.34655234914173,
-    "p84": 26.67427966634702,
+    "p16": 16.136418525639638,
+    "p50": 21.304199073307153,
+    "p84": 26.722276048250475,
     "upper_limit_p84": null
    },
    "gamma": {
@@ -4904,38 +4905,38 @@
    },
    "chemistry": {
     "status": "classified",
-    "ratio": 2.2313069324237094,
+    "ratio": 2.2481829013744554,
     "ci68": [
-     2.124161568443662,
-     2.4052074741359704
+     2.1032865465991164,
+     2.4261643994116264
     ],
     "process": "combustion-influenced: fires or burning alongside the methane (CO/CH4 > 1)",
-    "n_overpasses": 219
+    "n_overpasses": 220
    },
    "priority": {
     "avoidable_tco2e20_per_yr": [
-     6177813.379259933,
-     8978076.455138166,
-     12240746.74981947
+     6155710.951313336,
+     8953565.70851076,
+     12251558.463690497
     ],
     "abatement_cost_inr_per_yr": [
-     112693294.38165307,
-     2451751066.611214,
-     5049280399.628129
+     114183682.11973037,
+     2435568677.898697,
+     5029739771.123852
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     179.24633179251248,
-     345.8818372867095,
-     7069.829748392841
+     179.64961930468388,
+     346.6600391292226,
+     7085.736205290407
     ],
-    "p_real": 0.9951389244358158,
+    "p_real": 0.9948957807617966,
     "sector": "coal",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
-    "n_overpasses": 219,
+    "n_overpasses": 220,
     "first_overpass": "2023-01-06",
-    "last_overpass": "2026-12-08",
+    "last_overpass": "2026-12-11",
     "orbits": [
      "27111",
      "27125",
@@ -5155,7 +5156,8 @@
      "47271",
      "47385",
      "47413",
-     "47427"
+     "47427",
+     "47470"
     ],
     "overpasses_per_month": {
      "2023-01": 7,
@@ -5188,12 +5190,12 @@
      "2026-05": 1,
      "2026-10": 4,
      "2026-11": 6,
-     "2026-12": 3
+     "2026-12": 4
     },
-    "mean_wind10_ms": 2.7053722280393075,
+    "mean_wind10_ms": 2.703398815243125,
     "stack": {
-     "png_b64": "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",
-     "scale_mol_m_s": 0.010252622324939956,
+     "png_b64": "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",
+     "scale_mol_m_s": 0.010248023642428149,
      "x_km": [
       -49.0,
       89.0
@@ -5207,7 +5209,7 @@
    },
    "tasking": {
     "voi": 0.0,
-    "p_real_ramp": 0.9980690983979358
+    "p_real_ramp": 0.9979428094908739
    },
    "priority_rank": 10
   },
@@ -5390,17 +5392,17 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     3322800704.320668,
-     9038853769.118166
+     3314531453.487582,
+     9016359326.715038
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     223.72894120863484,
-     611.5613137091368,
+     224.28711082006765,
+     613.0870659832783,
      6921795.338399525
     ],
     "p_real": 0.9473016339395824,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 203,
@@ -5664,6 +5666,423 @@
    "priority_rank": 11
   },
   {
+   "slug": "c52",
+   "name": "near Nawabganj",
+   "lat": 24.65,
+   "lon": 88.35,
+   "kind": "screen_candidate",
+   "source_reference": null,
+   "in_india": false,
+   "screen": {
+    "rank": 37,
+    "z": 3.0918799068128497,
+    "hits": [],
+    "nearest_km": 0.0
+   },
+   "corroboration": {
+    "second_method": {
+     "check": "cross-sectional flux agrees (z > 2)",
+     "z": 2.615849166866431,
+     "passed": true,
+     "false_pass_rate": 0.041666666666666664,
+     "independence": "same data, different estimator"
+    },
+    "temporal": {
+     "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
+     "z_early": 3.5355138578459147,
+     "z_late": 1.897971530738249,
+     "passed": false,
+     "status": "evaluated",
+     "false_pass_rate": 0.0,
+     "independence": "independent data"
+    },
+    "co": {
+     "check": "co-emitted CO detected (z > 2)",
+     "z": -0.08939530273614323,
+     "passed": false,
+     "false_pass_rate": 0.08333333333333333,
+     "independence": "independent species, same overpasses"
+    },
+    "blind_screen": {
+     "check": "found by the national screen with no site list (<= 25 km)",
+     "km": 0.0,
+     "passed": true,
+     "false_pass_rate": null,
+     "independence": "independent algorithm, daily grids"
+    },
+    "not_used": {
+     "wind_invariance": "not used: the wind-direction test failed validation on real data (R5: 21% false rejects, 8% power)"
+    },
+    "n_passed": 2,
+    "confirming": true
+   },
+   "review": {
+    "state": "machine_candidate",
+    "label": "Machine candidate: awaiting analyst review",
+    "history": []
+   },
+   "status": "detected",
+   "z": 3.002803308368829,
+   "p": 0.003658657070883156,
+   "q": 0.07635313090790181,
+   "rate_gamma1_kg_h": 8831.488023134576,
+   "null_floor_1sigma_kg_h": 2774.272025069431,
+   "rate_t_h": {
+    "p16": 7.065861751672484,
+    "p50": 11.11184216661016,
+    "p84": 15.190415852054612,
+    "upper_limit_p84": null
+   },
+   "gamma": {
+    "value": 1.327775143055508,
+    "sd": 0.1,
+    "source": "site ERA5"
+   },
+   "obc_slope": 0.991822814958306,
+   "sector": "unattributed",
+   "sector_basis": "EFA: no sector reaches posterior 0.6 from mapped facilities",
+   "attribution": {
+    "posterior": {
+     "landfill": 0.3333333333333333,
+     "coal": 0.3333333333333333,
+     "oil_gas": 0.3333333333333333
+    },
+    "top": "landfill",
+    "attributed": null,
+    "agriculture_signal": 0.0,
+    "voters": [],
+    "n_facilities": 0
+   },
+   "chemistry": {
+    "status": "classified",
+    "ratio": 0.17296041762959347,
+    "ci68": [
+     0.07245694060079652,
+     0.27047276913029544
+    ],
+    "process": "non-combustion: anaerobic decay, coal seam or gas release (CO/CH4 < 1)",
+    "n_overpasses": 239
+   },
+   "priority": {
+    "avoidable_tco2e20_per_yr": [
+     2869311.4804473384,
+     4766358.449782465,
+     7025664.29527369
+    ],
+    "abatement_cost_inr_per_yr": [
+     0.0,
+     720281650.4870505,
+     1895878869.985545
+    ],
+    "wrpi_tco2e20_per_lakh_inr": [
+     219.01510232272744,
+     590.8172652656331,
+     6944424.165197895
+    ],
+    "p_real": 0.9236468690920981,
+    "sector": "unattributed",
+    "fx_inr_per_usd": 92.19
+   },
+   "evidence": {
+    "n_overpasses": 239,
+    "first_overpass": "2023-01-02",
+    "last_overpass": "2026-12-08",
+    "orbits": [
+     "27054",
+     "27125",
+     "27139",
+     "27153",
+     "27196",
+     "27281",
+     "27295",
+     "27366",
+     "27437",
+     "27451",
+     "27508",
+     "27522",
+     "27536",
+     "27579",
+     "27593",
+     "27607",
+     "27650",
+     "27664",
+     "27806",
+     "27834",
+     "27877",
+     "27905",
+     "27962",
+     "27976",
+     "27990",
+     "28033",
+     "28047",
+     "28189",
+     "28260",
+     "28274",
+     "28359",
+     "28416",
+     "28430",
+     "28444",
+     "28487",
+     "28501",
+     "28572",
+     "28813",
+     "28827",
+     "28941",
+     "28955",
+     "29012",
+     "31083",
+     "31310",
+     "31452",
+     "31509",
+     "31523",
+     "31537",
+     "31750",
+     "31764",
+     "31906",
+     "31920",
+     "31963",
+     "31977",
+     "31991",
+     "32147",
+     "32190",
+     "32204",
+     "32261",
+     "32275",
+     "32303",
+     "32346",
+     "32360",
+     "32516",
+     "32587",
+     "32601",
+     "32672",
+     "32729",
+     "32743",
+     "32800",
+     "32899",
+     "32956",
+     "33041",
+     "33055",
+     "33112",
+     "33126",
+     "33140",
+     "33169",
+     "33183",
+     "33197",
+     "33211",
+     "33254",
+     "33268",
+     "33424",
+     "33495",
+     "33509",
+     "33523",
+     "33708",
+     "33779",
+     "33793",
+     "33963",
+     "36545",
+     "36673",
+     "36730",
+     "36744",
+     "36758",
+     "36872",
+     "36900",
+     "36985",
+     "36999",
+     "37028",
+     "37042",
+     "37056",
+     "37070",
+     "37113",
+     "37127",
+     "37155",
+     "37184",
+     "37212",
+     "37226",
+     "37255",
+     "37283",
+     "37297",
+     "37340",
+     "37354",
+     "37368",
+     "37397",
+     "37411",
+     "37425",
+     "37439",
+     "37453",
+     "37524",
+     "37581",
+     "37595",
+     "37652",
+     "37666",
+     "37680",
+     "37723",
+     "37794",
+     "37808",
+     "37865",
+     "37879",
+     "37893",
+     "37907",
+     "37936",
+     "37950",
+     "37964",
+     "37978",
+     "38021",
+     "38035",
+     "38092",
+     "38120",
+     "38205",
+     "38248",
+     "38262",
+     "38276",
+     "38333",
+     "38347",
+     "38404",
+     "38418",
+     "38432",
+     "38489",
+     "38503",
+     "38617",
+     "38631",
+     "38645",
+     "38716",
+     "39000",
+     "39014",
+     "39028",
+     "41426",
+     "41440",
+     "41454",
+     "41568",
+     "41582",
+     "41667",
+     "41752",
+     "41766",
+     "41809",
+     "41823",
+     "41837",
+     "41866",
+     "41880",
+     "41894",
+     "41908",
+     "41965",
+     "42050",
+     "42064",
+     "42135",
+     "42192",
+     "42206",
+     "42220",
+     "42249",
+     "42263",
+     "42277",
+     "42334",
+     "42348",
+     "42362",
+     "42405",
+     "42447",
+     "42504",
+     "42589",
+     "42660",
+     "42674",
+     "42731",
+     "42745",
+     "42788",
+     "42802",
+     "42816",
+     "42859",
+     "42873",
+     "42887",
+     "42930",
+     "42944",
+     "42958",
+     "43086",
+     "43100",
+     "43114",
+     "43171",
+     "43185",
+     "43199",
+     "43242",
+     "43256",
+     "43270",
+     "43327",
+     "43398",
+     "43412",
+     "43426",
+     "43497",
+     "43554",
+     "43767",
+     "43795",
+     "43866",
+     "43951",
+     "43994",
+     "44008",
+     "44022",
+     "44150",
+     "44164",
+     "46505",
+     "46647",
+     "46732",
+     "46803",
+     "46817",
+     "46831",
+     "46973",
+     "47129",
+     "47413",
+     "47427"
+    ],
+    "overpasses_per_month": {
+     "2023-01": 10,
+     "2023-02": 10,
+     "2023-03": 10,
+     "2023-04": 7,
+     "2023-05": 5,
+     "2023-10": 2,
+     "2023-11": 6,
+     "2023-12": 8,
+     "2024-01": 8,
+     "2024-02": 8,
+     "2024-03": 11,
+     "2024-04": 5,
+     "2024-05": 1,
+     "2024-11": 7,
+     "2024-12": 19,
+     "2025-01": 13,
+     "2025-02": 13,
+     "2025-03": 13,
+     "2025-04": 4,
+     "2025-10": 6,
+     "2025-11": 13,
+     "2025-12": 12,
+     "2026-01": 14,
+     "2026-02": 12,
+     "2026-03": 5,
+     "2026-04": 7,
+     "2026-10": 6,
+     "2026-11": 2,
+     "2026-12": 2
+    },
+    "mean_wind10_ms": 2.39676223976805,
+    "stack": {
+     "png_b64": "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",
+     "scale_mol_m_s": 0.004240013706060009,
+     "x_km": [
+      -49.0,
+      89.0
+     ],
+     "y_km": [
+      -49.0,
+      49.0
+     ],
+     "frame": "wind-rotated: +x downwind"
+    }
+   },
+   "tasking": {
+    "voi": 0.6892671625220004,
+    "p_real_ramp": 0.9335551137215938,
+    "rank": 43,
+    "recommend": false
+   },
+   "priority_rank": 12
+  },
+  {
    "slug": "c30",
    "name": "129 km from Rajkot",
    "lat": 23.45,
@@ -5769,17 +6188,17 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     859491341.8214762,
-     2391815419.2150807
+     857352378.3003883,
+     2385863054.5059323
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     213.06825350190678,
-     587.7287831344233,
+     213.59982632222827,
+     589.1950768769216,
      6674172.764872227
     ],
     "p_real": 0.9323611847483958,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 387,
@@ -6227,7 +6646,7 @@
     "rank": 44,
     "recommend": false
    },
-   "priority_rank": 12
+   "priority_rank": 13
   },
   {
    "slug": "c31",
@@ -6345,17 +6764,17 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     1541801287.191959,
-     4558604528.556601
+     1537964300.6516628,
+     4547259808.349199
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     212.00830121198598,
-     580.4441449567141,
+     212.53722961288366,
+     581.8922646371573,
      6801792.759044474
     ],
     "p_real": 0.9323611847483958,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 164,
@@ -6578,7 +6997,7 @@
     "rank": 34,
     "recommend": false
    },
-   "priority_rank": 13
+   "priority_rank": 14
   },
   {
    "slug": "c03",
@@ -6732,17 +7151,17 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     8325690.56387121,
-     4954066031.558718
+     8304970.927107627,
+     4941737150.502036
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     176.48694119096686,
-     30239.93088450535,
+     176.92724921216137,
+     30315.374903416683,
      7239897.639386379
     ],
     "p_real": 0.8100542416059426,
     "sector": "oil_gas",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 75,
@@ -6871,423 +7290,6 @@
     "rank": 15,
     "recommend": false
    },
-   "priority_rank": 14
-  },
-  {
-   "slug": "c52",
-   "name": "near Nawabganj",
-   "lat": 24.65,
-   "lon": 88.35,
-   "kind": "screen_candidate",
-   "source_reference": null,
-   "in_india": false,
-   "screen": {
-    "rank": 37,
-    "z": 3.0918799068128497,
-    "hits": [],
-    "nearest_km": 0.0
-   },
-   "corroboration": {
-    "second_method": {
-     "check": "cross-sectional flux agrees (z > 2)",
-     "z": 2.615340925655839,
-     "passed": true,
-     "false_pass_rate": 0.041666666666666664,
-     "independence": "same data, different estimator"
-    },
-    "temporal": {
-     "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
-     "z_early": 3.5355138578459147,
-     "z_late": 1.8904763994013773,
-     "passed": false,
-     "status": "evaluated",
-     "false_pass_rate": 0.0,
-     "independence": "independent data"
-    },
-    "co": {
-     "check": "co-emitted CO detected (z > 2)",
-     "z": -0.08937192741984266,
-     "passed": false,
-     "false_pass_rate": 0.08333333333333333,
-     "independence": "independent species, same overpasses"
-    },
-    "blind_screen": {
-     "check": "found by the national screen with no site list (<= 25 km)",
-     "km": 0.0,
-     "passed": true,
-     "false_pass_rate": null,
-     "independence": "independent algorithm, daily grids"
-    },
-    "not_used": {
-     "wind_invariance": "not used: the wind-direction test failed validation on real data (R5: 21% false rejects, 8% power)"
-    },
-    "n_passed": 2,
-    "confirming": true
-   },
-   "review": {
-    "state": "machine_candidate",
-    "label": "Machine candidate: awaiting analyst review",
-    "history": []
-   },
-   "status": "tentative",
-   "z": 2.9977771138961242,
-   "p": 0.0037009423190424644,
-   "q": 0.07723558887694056,
-   "rate_gamma1_kg_h": 8831.488023134576,
-   "null_floor_1sigma_kg_h": 2776.170865091144,
-   "rate_t_h": {
-    "p16": 7.051180110274511,
-    "p50": 11.102100224608328,
-    "p84": 15.184382745858994,
-    "upper_limit_p84": null
-   },
-   "gamma": {
-    "value": 1.327775143055508,
-    "sd": 0.1,
-    "source": "site ERA5"
-   },
-   "obc_slope": 0.991822814958306,
-   "sector": "unattributed",
-   "sector_basis": "EFA: no sector reaches posterior 0.6 from mapped facilities",
-   "attribution": {
-    "posterior": {
-     "landfill": 0.3333333333333333,
-     "coal": 0.3333333333333333,
-     "oil_gas": 0.3333333333333333
-    },
-    "top": "landfill",
-    "attributed": null,
-    "agriculture_signal": 0.0,
-    "voters": [],
-    "n_facilities": 0
-   },
-   "chemistry": {
-    "status": "classified",
-    "ratio": 0.17296041762959347,
-    "ci68": [
-     0.07245694060079652,
-     0.27047276913029544
-    ],
-    "process": "non-combustion: anaerobic decay, coal seam or gas release (CO/CH4 < 1)",
-    "n_overpasses": 239
-   },
-   "priority": {
-    "avoidable_tco2e20_per_yr": [
-     2862510.7815676783,
-     4760996.237198455,
-     7020692.881445541
-    ],
-    "abatement_cost_inr_per_yr": [
-     0.0,
-     721516778.0502633,
-     1898482448.621963
-    ],
-    "wrpi_tco2e20_per_lakh_inr": [
-     218.26132518771576,
-     588.783868751857,
-     6937789.419116865
-    ],
-    "p_real": 0.9227644111230594,
-    "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
-   },
-   "evidence": {
-    "n_overpasses": 239,
-    "first_overpass": "2023-01-02",
-    "last_overpass": "2026-12-08",
-    "orbits": [
-     "27054",
-     "27125",
-     "27139",
-     "27153",
-     "27196",
-     "27281",
-     "27295",
-     "27366",
-     "27437",
-     "27451",
-     "27508",
-     "27522",
-     "27536",
-     "27579",
-     "27593",
-     "27607",
-     "27650",
-     "27664",
-     "27806",
-     "27834",
-     "27877",
-     "27905",
-     "27962",
-     "27976",
-     "27990",
-     "28033",
-     "28047",
-     "28189",
-     "28260",
-     "28274",
-     "28359",
-     "28416",
-     "28430",
-     "28444",
-     "28487",
-     "28501",
-     "28572",
-     "28813",
-     "28827",
-     "28941",
-     "28955",
-     "29012",
-     "31083",
-     "31310",
-     "31452",
-     "31509",
-     "31523",
-     "31537",
-     "31750",
-     "31764",
-     "31906",
-     "31920",
-     "31963",
-     "31977",
-     "31991",
-     "32147",
-     "32190",
-     "32204",
-     "32261",
-     "32275",
-     "32303",
-     "32346",
-     "32360",
-     "32516",
-     "32587",
-     "32601",
-     "32672",
-     "32729",
-     "32743",
-     "32800",
-     "32899",
-     "32956",
-     "33041",
-     "33055",
-     "33112",
-     "33126",
-     "33140",
-     "33169",
-     "33183",
-     "33197",
-     "33211",
-     "33254",
-     "33268",
-     "33424",
-     "33495",
-     "33509",
-     "33523",
-     "33708",
-     "33779",
-     "33793",
-     "33963",
-     "36545",
-     "36673",
-     "36730",
-     "36744",
-     "36758",
-     "36872",
-     "36900",
-     "36985",
-     "36999",
-     "37028",
-     "37042",
-     "37056",
-     "37070",
-     "37113",
-     "37127",
-     "37155",
-     "37184",
-     "37212",
-     "37226",
-     "37255",
-     "37283",
-     "37297",
-     "37340",
-     "37354",
-     "37368",
-     "37397",
-     "37411",
-     "37425",
-     "37439",
-     "37453",
-     "37524",
-     "37581",
-     "37595",
-     "37652",
-     "37666",
-     "37680",
-     "37723",
-     "37794",
-     "37808",
-     "37865",
-     "37879",
-     "37893",
-     "37907",
-     "37936",
-     "37950",
-     "37964",
-     "37978",
-     "38021",
-     "38035",
-     "38092",
-     "38120",
-     "38205",
-     "38248",
-     "38262",
-     "38276",
-     "38333",
-     "38347",
-     "38404",
-     "38418",
-     "38432",
-     "38489",
-     "38503",
-     "38617",
-     "38631",
-     "38645",
-     "38716",
-     "39000",
-     "39014",
-     "39028",
-     "41426",
-     "41440",
-     "41454",
-     "41568",
-     "41582",
-     "41667",
-     "41752",
-     "41766",
-     "41809",
-     "41823",
-     "41837",
-     "41866",
-     "41880",
-     "41894",
-     "41908",
-     "41965",
-     "42050",
-     "42064",
-     "42135",
-     "42192",
-     "42206",
-     "42220",
-     "42249",
-     "42263",
-     "42277",
-     "42334",
-     "42348",
-     "42362",
-     "42405",
-     "42447",
-     "42504",
-     "42589",
-     "42660",
-     "42674",
-     "42731",
-     "42745",
-     "42788",
-     "42802",
-     "42816",
-     "42859",
-     "42873",
-     "42887",
-     "42930",
-     "42944",
-     "42958",
-     "43086",
-     "43100",
-     "43114",
-     "43171",
-     "43185",
-     "43199",
-     "43242",
-     "43256",
-     "43270",
-     "43327",
-     "43398",
-     "43412",
-     "43426",
-     "43497",
-     "43554",
-     "43767",
-     "43795",
-     "43866",
-     "43951",
-     "43994",
-     "44008",
-     "44022",
-     "44150",
-     "44164",
-     "46505",
-     "46647",
-     "46732",
-     "46803",
-     "46817",
-     "46831",
-     "46973",
-     "47129",
-     "47413",
-     "47427"
-    ],
-    "overpasses_per_month": {
-     "2023-01": 10,
-     "2023-02": 10,
-     "2023-03": 10,
-     "2023-04": 7,
-     "2023-05": 5,
-     "2023-10": 2,
-     "2023-11": 6,
-     "2023-12": 8,
-     "2024-01": 8,
-     "2024-02": 8,
-     "2024-03": 11,
-     "2024-04": 5,
-     "2024-05": 1,
-     "2024-11": 7,
-     "2024-12": 19,
-     "2025-01": 13,
-     "2025-02": 13,
-     "2025-03": 13,
-     "2025-04": 4,
-     "2025-10": 6,
-     "2025-11": 13,
-     "2025-12": 12,
-     "2026-01": 14,
-     "2026-02": 12,
-     "2026-03": 5,
-     "2026-04": 7,
-     "2026-10": 6,
-     "2026-11": 2,
-     "2026-12": 2
-    },
-    "mean_wind10_ms": 2.39676223976805,
-    "stack": {
-     "png_b64": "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",
-     "scale_mol_m_s": 0.004240013706060009,
-     "x_km": [
-      -49.0,
-      89.0
-     ],
-     "y_km": [
-      -49.0,
-      49.0
-     ],
-     "frame": "wind-rotated: +x downwind"
-    }
-   },
-   "tasking": {
-    "voi": 0.694922274256919,
-    "p_real_ramp": 0.9329044155898479,
-    "rank": 43,
-    "recommend": false
-   },
    "priority_rank": 15
   },
   {
@@ -7307,7 +7309,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 2.179517995765575,
+     "z": 2.1803602167267377,
      "passed": true,
      "false_pass_rate": 0.041666666666666664,
      "independence": "same data, different estimator"
@@ -7315,7 +7317,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 3.723635831064005,
-     "z_late": 1.9370783681371935,
+     "z_late": 1.9559110724976532,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.041666666666666664,
@@ -7323,7 +7325,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": -0.24478263394756095,
+     "z": -0.2447397290335719,
      "passed": false,
      "false_pass_rate": 0.08333333333333333,
      "independence": "independent species, same overpasses"
@@ -7347,15 +7349,15 @@
     "history": []
    },
    "status": "tentative",
-   "z": 2.9311632822777858,
-   "p": 0.004307338523838359,
-   "q": 0.08389786855759217,
+   "z": 2.942754703314218,
+   "p": 0.0041954229744344575,
+   "q": 0.08171798972952363,
    "rate_gamma1_kg_h": 10997.260211140176,
-   "null_floor_1sigma_kg_h": 3486.1190246043475,
+   "null_floor_1sigma_kg_h": 3475.2441123677604,
    "rate_t_h": {
-    "p16": 8.859413927285077,
-    "p50": 13.776877050567183,
-    "p84": 18.90023050281178,
+    "p16": 8.890208950822593,
+    "p50": 13.78756804286273,
+    "p84": 18.8994009189914,
     "upper_limit_p84": null
    },
    "gamma": {
@@ -7390,23 +7392,23 @@
    },
    "priority": {
     "avoidable_tco2e20_per_yr": [
-     3553756.3285158756,
-     5946293.335297959,
-     8824395.510624703
+     3565362.0952047664,
+     5952203.21521651,
+     8826173.115089308
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     931122195.8538015,
-     2525800477.567091
+     929886184.0968482,
+     2522576007.4302144
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     207.43841734927037,
-     572.987707719095,
-     6481756.0483140955
+     208.4507788905782,
+     575.7840591681145,
+     6497179.484515667
     ],
-    "p_real": 0.9161021314424078,
+    "p_real": 0.9182820102704764,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 254,
@@ -7715,8 +7717,8 @@
     }
    },
    "tasking": {
-    "voi": 0.9697066395541738,
-    "p_real_ramp": 0.9238082879543031,
+    "voi": 0.9511748923759605,
+    "p_real_ramp": 0.9254552083437997,
     "rank": 40,
     "recommend": false
    },
@@ -7739,7 +7741,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 1.858953344789518,
+     "z": 1.8603097798645312,
      "passed": false,
      "false_pass_rate": 0.041666666666666664,
      "independence": "same data, different estimator"
@@ -7747,7 +7749,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 2.6730469404579025,
-     "z_late": 1.9970785317953788,
+     "z_late": 1.9995411131441865,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.041666666666666664,
@@ -7755,7 +7757,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": 2.200493638602824,
+     "z": 2.200653843150296,
      "passed": true,
      "false_pass_rate": 0.041666666666666664,
      "independence": "independent species, same overpasses"
@@ -7779,15 +7781,15 @@
     "history": []
    },
    "status": "tentative",
-   "z": 2.5648455267375216,
-   "p": 0.009713659875954983,
-   "q": 0.177376504142822,
+   "z": 2.567098074164351,
+   "p": 0.009666386405877215,
+   "q": 0.1765132658816336,
    "rate_gamma1_kg_h": 10836.01979241537,
-   "null_floor_1sigma_kg_h": 4197.696106937529,
+   "null_floor_1sigma_kg_h": 4194.257722236722,
    "rate_t_h": {
-    "p16": 7.936137104179144,
-    "p50": 13.643577027357203,
-    "p84": 19.668150978737405,
+    "p16": 7.940970567906425,
+    "p50": 13.64716492204968,
+    "p84": 19.666860916724644,
     "upper_limit_p84": null
    },
    "gamma": {
@@ -7895,23 +7897,23 @@
    },
    "priority": {
     "avoidable_tco2e20_per_yr": [
-     3320221.933407731,
-     6125469.338240645,
-     9738241.271770496
+     3322638.805075311,
+     6125653.929003786,
+     9737253.02821106
     ],
     "abatement_cost_inr_per_yr": [
-     470954020.0793732,
-     912222025.371428,
-     1531487961.7147632
+     470351355.8978195,
+     909955935.1969194,
+     1527822937.6308298
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     376.2700846619423,
-     534.5820838871031,
-     824.1635371318621
+     377.6046536445495,
+     536.478159862567,
+     827.0867115698201
     ],
-    "p_real": 0.822623495857178,
+    "p_real": 0.8234867341183664,
     "sector": "landfill",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 332,
@@ -8301,8 +8303,8 @@
     }
    },
    "tasking": {
-    "voi": 1.6766379092945112,
-    "p_real_ramp": 0.8565270804474914,
+    "voi": 1.6721207181018172,
+    "p_real_ramp": 0.8570362243029899,
     "rank": 31,
     "recommend": false
    },
@@ -8325,7 +8327,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 0.2650921286240667,
+     "z": 0.2601309285896783,
      "passed": false,
      "false_pass_rate": 0.0,
      "independence": "same data, different estimator"
@@ -8333,7 +8335,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 2.7727925614318525,
-     "z_late": 1.7452344934824473,
+     "z_late": 1.7682172778275367,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.0,
@@ -8341,7 +8343,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": 0.8160252251111344,
+     "z": 0.8000316671270142,
      "passed": false,
      "false_pass_rate": 0.0,
      "independence": "independent species, same overpasses"
@@ -8365,15 +8367,15 @@
     "history": []
    },
    "status": "tentative",
-   "z": 2.5338569638939856,
-   "p": 0.010386224757223778,
-   "q": 0.1785015437645397,
-   "rate_gamma1_kg_h": 5328.173643064956,
-   "null_floor_1sigma_kg_h": 2435.280091239368,
+   "z": 2.5376547215931753,
+   "p": 0.010301532927226178,
+   "q": 0.17704599829424733,
+   "rate_gamma1_kg_h": 5338.821451696764,
+   "null_floor_1sigma_kg_h": 2435.0678012607805,
    "rate_t_h": {
-    "p16": 4.091246373094735,
-    "p50": 7.452603371930307,
-    "p84": 11.0726909321746,
+    "p16": 3.9543675455754217,
+    "p50": 7.334689393776919,
+    "p84": 11.031688815575372,
     "upper_limit_p84": null
    },
    "gamma": {
@@ -8435,38 +8437,38 @@
    },
    "chemistry": {
     "status": "classified",
-    "ratio": 0.08797439889720707,
+    "ratio": 0.10713277852523768,
     "ci68": [
-     -0.08178770929187351,
-     0.3351813537521657
+     -0.08450321556113559,
+     0.31654778730476557
     ],
     "process": "non-combustion: anaerobic decay, coal seam or gas release (CO/CH4 < 1)",
-    "n_overpasses": 144
+    "n_overpasses": 145
    },
    "priority": {
     "avoidable_tco2e20_per_yr": [
-     1710544.1136867313,
-     3301832.0507814125,
-     5473659.408581523
+     1650295.6633199286,
+     3283793.587181029,
+     5412768.602317354
     ],
     "abatement_cost_inr_per_yr": [
-     244886441.42546898,
-     501246427.17060053,
-     862214311.1238767
+     238609202.78852224,
+     486738266.08573216,
+     852553774.7692
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     374.315095054236,
-     528.2792015038515,
-     812.7960109732799
+     375.9138268927074,
+     530.5355272310417,
+     816.2675323682085
     ],
-    "p_real": 0.8214984562354604,
+    "p_real": 0.8229540017057526,
     "sector": "landfill",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
-    "n_overpasses": 144,
+    "n_overpasses": 145,
     "first_overpass": "2023-01-01",
-    "last_overpass": "2026-11-30",
+    "last_overpass": "2026-12-11",
     "orbits": [
      "27040",
      "27111",
@@ -8611,7 +8613,8 @@
      "47229",
      "47243",
      "47286",
-     "47314"
+     "47314",
+     "47470"
     ],
     "overpasses_per_month": {
      "2023-01": 12,
@@ -8634,12 +8637,13 @@
      "2026-03": 4,
      "2026-04": 2,
      "2026-05": 3,
-     "2026-11": 11
+     "2026-11": 11,
+     "2026-12": 1
     },
-    "mean_wind10_ms": 2.2596581390059494,
+    "mean_wind10_ms": 2.2563730399654798,
     "stack": {
-     "png_b64": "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",
-     "scale_mol_m_s": 0.009776756790687574,
+     "png_b64": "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",
+     "scale_mol_m_s": 0.009702052001241478,
      "x_km": [
       -49.0,
       89.0
@@ -8652,8 +8656,8 @@
     }
    },
    "tasking": {
-    "voi": 0.9533422476631144,
-    "p_real_ramp": 0.8493984816698266,
+    "voi": 0.9337111686507994,
+    "p_real_ramp": 0.8502845840702618,
     "rank": 41,
     "recommend": false
    },
@@ -8765,17 +8769,17 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     1358416928.3223314,
-     3866255064.29506
+     1355036319.2170067,
+     3856633351.843341
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     179.2827063529149,
-     499.18441574990766,
+     179.72998938210648,
+     500.4298047901776,
      5721230.640711614
     ],
     "p_real": 0.7893360413870687,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 275,
@@ -9227,17 +9231,17 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     1729091056.9017973,
-     4829381451.990283
+     1724787973.7694943,
+     4817362865.818915
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     177.9514895912612,
-     486.6026166062737,
+     178.3954514375134,
+     487.8166159751796,
      5526021.854653517
     ],
     "p_real": 0.7699012248043203,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 431,
@@ -9836,17 +9840,17 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     591808349.6940129,
-     1698231391.7130072
+     590335552.4593275,
+     1694005107.1415508
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     174.22563698200216,
-     474.4234976384555,
+     174.66030339382405,
+     475.60711196166676,
      5484495.20858344
     ],
     "p_real": 0.7699012248043203,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 176,
@@ -10187,17 +10191,17 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     755194543.9991311,
-     2511501825.6624923
+     753315137.538194,
+     2505251604.715702
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     173.02174658337645,
-     470.667096088726,
+     173.4534094721299,
+     471.84133876255623,
      5378877.8246853165
     ],
     "p_real": 0.7699012248043203,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 233,
@@ -10510,7 +10514,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 2.304629003886807,
+     "z": 2.3039296211473363,
      "passed": true,
      "false_pass_rate": 0.041666666666666664,
      "independence": "same data, different estimator"
@@ -10518,7 +10522,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 2.0787430920955616,
-     "z_late": 1.785405081281555,
+     "z_late": 1.7838344617088728,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.041666666666666664,
@@ -10526,7 +10530,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": 1.3800486955187266,
+     "z": 1.382337295463774,
      "passed": false,
      "false_pass_rate": 0.0,
      "independence": "independent species, same overpasses"
@@ -10550,15 +10554,15 @@
     "history": []
    },
    "status": "tentative",
-   "z": 2.0856343393046086,
-   "p": 0.026311024070092028,
-   "q": 0.313048676328023,
-   "rate_gamma1_kg_h": 6873.086413453847,
-   "null_floor_1sigma_kg_h": 4352.343085417878,
+   "z": 2.0862617544588784,
+   "p": 0.026278277024284195,
+   "q": 0.31397839125792276,
+   "rate_gamma1_kg_h": 6882.385326784417,
+   "null_floor_1sigma_kg_h": 4354.526383823804,
    "rate_t_h": {
-    "p16": 5.594574796965965,
-    "p50": 11.715124325803178,
-    "p84": 17.832251714002215,
+    "p16": 5.5848947060762315,
+    "p50": 11.738839161767602,
+    "p84": 17.890545628409953,
     "upper_limit_p84": null
    },
    "gamma": {
@@ -10583,38 +10587,38 @@
    },
    "chemistry": {
     "status": "classified",
-    "ratio": 0.6165028256515779,
+    "ratio": 0.633866580903758,
     "ci68": [
-     0.46009950294531515,
-     0.8113572544336467
+     0.476266141511238,
+     0.7995937711521226
     ],
     "process": "non-combustion: anaerobic decay, coal seam or gas release (CO/CH4 < 1)",
-    "n_overpasses": 261
+    "n_overpasses": 262
    },
    "priority": {
     "avoidable_tco2e20_per_yr": [
-     2282221.298907197,
-     4928723.563561508,
-     8193703.214459175
+     2291702.1430517593,
+     4929743.964849569,
+     8140892.141419879
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     692555299.6157162,
-     1977673059.4998512
+     694640968.5710557,
+     2039221313.927569
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     160.93597566658528,
-     440.93082203893846,
-     4873136.297628129
+     161.11913341703064,
+     441.43263586354897,
+     4866541.030372331
     ],
-    "p_real": 0.686951323671977,
+    "p_real": 0.6860216087420772,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
-    "n_overpasses": 261,
+    "n_overpasses": 262,
     "first_overpass": "2023-01-07",
-    "last_overpass": "2026-12-08",
+    "last_overpass": "2026-12-11",
     "orbits": [
      "27125",
      "27139",
@@ -10876,7 +10880,8 @@
      "47257",
      "47328",
      "47413",
-     "47427"
+     "47427",
+     "47470"
     ],
     "overpasses_per_month": {
      "2023-01": 12,
@@ -10910,12 +10915,12 @@
      "2026-05": 3,
      "2026-10": 1,
      "2026-11": 5,
-     "2026-12": 3
+     "2026-12": 4
     },
-    "mean_wind10_ms": 2.9619420466400888,
+    "mean_wind10_ms": 2.9556970084742633,
     "stack": {
-     "png_b64": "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",
-     "scale_mol_m_s": 0.009438657189848635,
+     "png_b64": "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",
+     "scale_mol_m_s": 0.009435480505448518,
      "x_km": [
       -49.0,
       89.0
@@ -10928,8 +10933,8 @@
     }
    },
    "tasking": {
-    "voi": 2.3569166166419815,
-    "p_real_ramp": 0.7209393664915901,
+    "voi": 2.360593632061884,
+    "p_real_ramp": 0.7211501859982551,
     "rank": 23,
     "recommend": false
    },
@@ -11051,17 +11056,17 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     1387524615.2307615,
-     3987844838.597851
+     1384071567.605755,
+     3977920533.1133504
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     160.2838951802482,
-     431.5409265645169,
+     160.68377907103311,
+     432.617555408316,
      5042040.799267614
     ],
     "p_real": 0.7007004362726135,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 177,
@@ -11317,7 +11322,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 0.2915392696031653,
+     "z": 0.2956796043547417,
      "passed": false,
      "false_pass_rate": 0.0,
      "independence": "same data, different estimator"
@@ -11325,7 +11330,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 2.620990799257309,
-     "z_late": 1.250015118812484,
+     "z_late": 1.254305331156313,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.0,
@@ -11333,7 +11338,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": 7.935751177487173,
+     "z": 7.943193332806438,
      "passed": true,
      "false_pass_rate": 0.041666666666666664,
      "independence": "independent species, same overpasses"
@@ -11357,15 +11362,15 @@
     "history": []
    },
    "status": "tentative",
-   "z": 2.076598807660982,
-   "p": 0.026786668254443948,
-   "q": 0.313048676328023,
-   "rate_gamma1_kg_h": 10603.194173002901,
-   "null_floor_1sigma_kg_h": 4763.335363793861,
+   "z": 2.075101547779068,
+   "p": 0.02686622126738284,
+   "q": 0.31397839125792276,
+   "rate_gamma1_kg_h": 10601.453088577298,
+   "null_floor_1sigma_kg_h": 4764.325770739129,
    "rate_t_h": {
-    "p16": 6.357396904495468,
-    "p50": 13.309149613450437,
-    "p84": 20.332813924640323,
+    "p16": 6.218225740151902,
+    "p50": 13.285681081358629,
+    "p84": 20.498856874462046,
     "upper_limit_p84": null
    },
    "gamma": {
@@ -11400,38 +11405,38 @@
    },
    "chemistry": {
     "status": "classified",
-    "ratio": 1.5303660583646352,
+    "ratio": 1.5280284853524204,
     "ci68": [
-     1.2805016245453396,
-     1.865410771616315
+     1.3122850605679293,
+     1.87108690092922
     ],
     "process": "combustion-influenced: fires or burning alongside the methane (CO/CH4 > 1)",
-    "n_overpasses": 240
+    "n_overpasses": 241
    },
    "priority": {
     "avoidable_tco2e20_per_yr": [
-     2594178.557944198,
-     5642380.041128743,
-     9339379.349069826
+     2544512.3315584147,
+     5603572.348071006,
+     9380601.157950342
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     831532237.6236722,
-     2412933884.3594494
+     807588071.5071434,
+     2412663525.972624
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     154.79004423410348,
-     425.06167521328905,
-     4990047.579163572
+     154.96620743301423,
+     425.5454287053851,
+     4983294.085028849
     ],
-    "p_real": 0.686951323671977,
+    "p_real": 0.6860216087420772,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
-    "n_overpasses": 240,
+    "n_overpasses": 241,
     "first_overpass": "2023-01-03",
-    "last_overpass": "2026-12-08",
+    "last_overpass": "2026-12-11",
     "orbits": [
      "27068",
      "27111",
@@ -11672,7 +11677,8 @@
      "47342",
      "47356",
      "47413",
-     "47427"
+     "47427",
+     "47470"
     ],
     "overpasses_per_month": {
      "2023-01": 17,
@@ -11705,12 +11711,12 @@
      "2026-05": 1,
      "2026-10": 4,
      "2026-11": 2,
-     "2026-12": 4
+     "2026-12": 5
     },
-    "mean_wind10_ms": 2.9711940521280606,
+    "mean_wind10_ms": 2.967093633545026,
     "stack": {
-     "png_b64": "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",
-     "scale_mol_m_s": 0.01332905905777617,
+     "png_b64": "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",
+     "scale_mol_m_s": 0.013292370405940916,
      "x_km": [
       -49.0,
       89.0
@@ -11723,8 +11729,8 @@
     }
    },
    "tasking": {
-    "voi": 2.695393987332683,
-    "p_real_ramp": 0.7178947475748194,
+    "voi": 2.6935676493125866,
+    "p_real_ramp": 0.7173886893851931,
     "rank": 16,
     "recommend": false
    },
@@ -11846,17 +11852,17 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     342288035.5719137,
-     1195530215.0661616
+     341436204.2780212,
+     1192554972.1591585
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     142.12928711832743,
-     387.526820154726,
+     142.48387802880816,
+     388.493640510899,
      4451315.099391302
     ],
     "p_real": 0.6146977528646921,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 178,
@@ -12113,7 +12119,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 1.0148864191718856,
+     "z": 1.0168527409308037,
      "passed": false,
      "false_pass_rate": 0.0,
      "independence": "same data, different estimator"
@@ -12121,7 +12127,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 1.6636336771239788,
-     "z_late": 1.981957609786367,
+     "z_late": 1.9700200735413225,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.0,
@@ -12129,7 +12135,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": 0.7720519119142869,
+     "z": 0.7724377931837831,
      "passed": false,
      "false_pass_rate": 0.041666666666666664,
      "independence": "independent species, same overpasses"
@@ -12152,17 +12158,17 @@
     "label": "Machine candidate: awaiting analyst review",
     "history": []
    },
-   "status": "tentative",
-   "z": 2.003271442899285,
-   "p": 0.030937985261815203,
-   "q": 0.3476577071585559,
-   "rate_gamma1_kg_h": 13167.078120533988,
-   "null_floor_1sigma_kg_h": 6928.922234324051,
+   "status": "not detected",
+   "z": 1.9985773243816471,
+   "p": 0.031222127700312644,
+   "q": 0.35085068523513363,
+   "rate_gamma1_kg_h": 13197.2018515907,
+   "null_floor_1sigma_kg_h": 6956.889321046172,
    "rate_t_h": {
-    "p16": 9.025294483374275,
-    "p50": 18.20617961010864,
-    "p84": 27.814545892805157,
-    "upper_limit_p84": null
+    "p16": 9.13207678534029,
+    "p50": 18.422346657281714,
+    "p84": 27.951836244568053,
+    "upper_limit_p84": 27.951836244568053
    },
    "gamma": {
     "value": 1.337892035886252,
@@ -12257,40 +12263,31 @@
     ],
     "n_facilities": 13
    },
-   "chemistry": {
-    "status": "classified",
-    "ratio": 0.4518925338367915,
-    "ci68": [
-     0.39762883803208193,
-     0.5164847480757538
-    ],
-    "process": "non-combustion: anaerobic decay, coal seam or gas release (CO/CH4 < 1)",
-    "n_overpasses": 253
-   },
+   "chemistry": null,
    "priority": {
     "avoidable_tco2e20_per_yr": [
-     3555073.227138931,
-     7545739.439758138,
-     12348358.711703245
+     3602416.267557553,
+     7641292.8530767895,
+     12508796.701364003
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     1734277662.3482926,
-     4652489766.621148
+     1747387025.203041,
+     4690784072.799945
     ],
     "wrpi_tco2e20_per_lakh_inr": [
-     117.1620831911402,
-     227.4162004092246,
-     10926.79144229812
+     0.0,
+     0.0,
+     0.0
     ],
-    "p_real": 0.6523422928414442,
+    "p_real": 0.0,
     "sector": "coal",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
-    "n_overpasses": 253,
+    "n_overpasses": 254,
     "first_overpass": "2023-01-01",
-    "last_overpass": "2026-12-10",
+    "last_overpass": "2026-12-11",
     "orbits": [
      "27040",
      "27111",
@@ -12544,7 +12541,8 @@
      "47385",
      "47413",
      "47427",
-     "47456"
+     "47456",
+     "47470"
     ],
     "overpasses_per_month": {
      "2023-01": 12,
@@ -12577,12 +12575,12 @@
      "2026-05": 1,
      "2026-10": 5,
      "2026-11": 8,
-     "2026-12": 4
+     "2026-12": 5
     },
-    "mean_wind10_ms": 3.246517282812799,
+    "mean_wind10_ms": 3.2450355930988324,
     "stack": {
-     "png_b64": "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",
-     "scale_mol_m_s": 0.009928054881969529,
+     "png_b64": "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",
+     "scale_mol_m_s": 0.009850949521861713,
      "x_km": [
       -49.0,
       89.0
@@ -12595,8 +12593,8 @@
     }
    },
    "tasking": {
-    "voi": 3.8760979076825537,
-    "p_real_ramp": 0.6926132793682469,
+    "voi": 3.9337925898567723,
+    "p_real_ramp": 0.6909614084987864,
     "rank": 5,
     "recommend": true
    },
@@ -12699,8 +12697,8 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     970123734.1597888,
-     2952896856.9604
+     967709446.5720724,
+     2945548163.2025456
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -12709,7 +12707,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 182,
@@ -13008,7 +13006,7 @@
    "status": "not detected",
    "z": 1.4062395718981124,
    "p": 0.09444947083548953,
-   "q": 0.6411875599036206,
+   "q": 0.6366713751594313,
    "rate_gamma1_kg_h": 10873.338584437786,
    "null_floor_1sigma_kg_h": 8971.515032035388,
    "rate_t_h": {
@@ -13046,8 +13044,8 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     862181678.55127,
-     3135114987.9161634
+     860036019.7537501,
+     3127312819.043401
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -13056,7 +13054,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 249,
@@ -13466,8 +13464,8 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     817403329.8774076,
-     2771377633.176004
+     815369108.2168167,
+     2764480675.2055373
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -13476,7 +13474,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 206,
@@ -13841,8 +13839,8 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     916485929.3557005,
-     2754088354.7230926
+     914205126.8913875,
+     2747234423.522202
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -13851,7 +13849,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 130,
@@ -14054,7 +14052,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 1.6732841719485558,
+     "z": 1.6732137825028084,
      "passed": false,
      "false_pass_rate": 0.041666666666666664,
      "independence": "same data, different estimator"
@@ -14062,7 +14060,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 1.2036913560401143,
-     "z_late": 1.440366285655306,
+     "z_late": 1.4405160937631896,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.041666666666666664,
@@ -14070,7 +14068,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": 0.9006246184531452,
+     "z": 0.9006821307528171,
      "passed": false,
      "false_pass_rate": 0.0,
      "independence": "independent species, same overpasses"
@@ -14094,16 +14092,16 @@
     "history": []
    },
    "status": "not detected",
-   "z": 1.4313394929701597,
-   "p": 0.08707178102624612,
-   "q": 0.6204785215028976,
+   "z": 1.4312646344110207,
+   "p": 0.08708259467879731,
+   "q": 0.6205555802131703,
    "rate_gamma1_kg_h": 8760.93519895986,
-   "null_floor_1sigma_kg_h": 7768.850934039263,
+   "null_floor_1sigma_kg_h": 7768.263791459298,
    "rate_t_h": {
-    "p16": 4.296897111236928,
-    "p50": 14.379651965903085,
-    "p84": 24.813879554606523,
-    "upper_limit_p84": 24.813879554606523
+    "p16": 4.295765112204071,
+    "p50": 14.377676964460708,
+    "p84": 24.811463208313686,
+    "upper_limit_p84": 24.811463208313686
    },
    "gamma": {
     "value": 1.2925090547732057,
@@ -14128,14 +14126,14 @@
    "chemistry": null,
    "priority": {
     "avoidable_tco2e20_per_yr": [
-     1748574.7960465173,
-     6068719.696895721,
-     11347225.654585345
+     1748105.0478643589,
+     6067913.530805827,
+     11345934.212885639
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     794680800.3279809,
-     2672213500.511995
+     792566048.0201364,
+     2665267374.4635944
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -14144,7 +14142,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 250,
@@ -14451,8 +14449,8 @@
     }
    },
    "tasking": {
-    "voi": 3.584140894027884,
-    "p_real_ramp": 0.47262992740315685,
+    "voi": 3.5836251615779653,
+    "p_real_ramp": 0.47260013354654723,
     "rank": 7,
     "recommend": false
    },
@@ -14555,8 +14553,8 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     594965190.640862,
-     2584424963.7774987
+     593484537.169239,
+     2577993263.4781175
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -14565,7 +14563,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 200,
@@ -14926,8 +14924,8 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     585478779.5849925,
-     2731075153.3347235
+     584021734.3642118,
+     2724278493.6802435
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -14936,7 +14934,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 390,
@@ -15496,8 +15494,8 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     728932976.0441512,
-     2197798221.6892467
+     727118925.1407735,
+     2192328695.7101455
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -15506,7 +15504,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 158,
@@ -15775,7 +15773,7 @@
    "status": "not detected",
    "z": 1.580844834100998,
    "p": 0.06752790571159664,
-   "q": 0.5398315278793648,
+   "q": 0.5365536043612007,
    "rate_gamma1_kg_h": 6720.518543303537,
    "null_floor_1sigma_kg_h": 5992.807529628972,
    "rate_t_h": {
@@ -15813,8 +15811,8 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     722999869.8046205,
-     2391024216.201704
+     721200584.2597703,
+     2385073820.5110917
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -15823,7 +15821,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 114,
@@ -16093,8 +16091,8 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     550442065.0900723,
-     2526332694.3937426
+     549072213.5972059,
+     2520045564.7712517
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -16103,7 +16101,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 418,
@@ -16681,8 +16679,8 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     611260319.3013586,
-     2301241584.7102203
+     609739113.139929,
+     2295514625.5619473
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -16691,7 +16689,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 278,
@@ -17131,8 +17129,8 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     662290443.4872508,
-     2259201341.4782343
+     660642241.7776417,
+     2253579005.311387
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -17141,7 +17139,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 165,
@@ -17504,8 +17502,8 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     1073992825.8541753,
-     2993429091.8750167
+     1071320045.6123829,
+     2985979528.0237803
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -17514,7 +17512,7 @@
     ],
     "p_real": 0.0,
     "sector": "coal",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 184,
@@ -17776,7 +17774,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 1.258908610607492,
+     "z": 1.260165471878846,
      "passed": false,
      "false_pass_rate": 0.041666666666666664,
      "independence": "same data, different estimator"
@@ -17784,7 +17782,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 1.7957061115349398,
-     "z_late": 1.3650124739150848,
+     "z_late": 1.3811997905054698,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.0,
@@ -17792,7 +17790,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": 1.772451868519637,
+     "z": 1.7667584006554513,
      "passed": false,
      "false_pass_rate": 0.041666666666666664,
      "independence": "independent species, same overpasses"
@@ -17816,16 +17814,16 @@
     "history": []
    },
    "status": "not detected",
-   "z": 1.368305602675274,
-   "p": 0.09656162880852248,
-   "q": 0.6411875599036206,
+   "z": 1.3726567094843265,
+   "p": 0.09588149996297116,
+   "q": 0.6366713751594313,
    "rate_gamma1_kg_h": 6718.527002898652,
-   "null_floor_1sigma_kg_h": 5831.113662624129,
+   "null_floor_1sigma_kg_h": 5814.386830567823,
    "rate_t_h": {
-    "p16": 2.760563152823417,
-    "p50": 10.846543614085807,
-    "p84": 18.905680930635153,
-    "upper_limit_p84": 18.905680930635153
+    "p16": 2.7861846023655583,
+    "p50": 10.84714222657885,
+    "p84": 18.88851925207783,
+    "upper_limit_p84": 18.88851925207783
    },
    "gamma": {
     "value": 1.3348066869879753,
@@ -17850,14 +17848,14 @@
    "chemistry": null,
    "priority": {
     "avoidable_tco2e20_per_yr": [
-     1149814.5136113674,
-     4583808.394296819,
-     8628262.496580921
+     1160304.8578001128,
+     4585844.693034609,
+     8618896.723426336
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     545072677.9677012,
-     2028717256.4805896
+     544632680.8468657,
+     2025064061.8556252
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -17866,7 +17864,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 145,
@@ -18066,8 +18064,8 @@
     }
    },
    "tasking": {
-    "voi": 2.681868683203079,
-    "p_real_ramp": 0.4476130086036423,
+    "voi": 2.683940853867268,
+    "p_real_ramp": 0.449334349154554,
     "rank": 17,
     "recommend": false
    },
@@ -18090,7 +18088,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 0.0839115927317217,
+     "z": 0.08372378199659511,
      "passed": false,
      "false_pass_rate": 0.041666666666666664,
      "independence": "same data, different estimator"
@@ -18098,7 +18096,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 1.785580514942516,
-     "z_late": 2.688651819677617,
+     "z_late": 2.686360118781923,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.0,
@@ -18106,7 +18104,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": 0.0687668917859552,
+     "z": 0.06909603524956061,
      "passed": false,
      "false_pass_rate": 0.0,
      "independence": "independent species, same overpasses"
@@ -18130,16 +18128,16 @@
     "history": []
    },
    "status": "not detected",
-   "z": 1.7967789599929878,
-   "p": 0.04581023048000445,
-   "q": 0.4055848444498495,
+   "z": 1.796700178416217,
+   "p": 0.045816913464913324,
+   "q": 0.405644012835739,
    "rate_gamma1_kg_h": 9405.055327278715,
-   "null_floor_1sigma_kg_h": 4742.956820976389,
+   "null_floor_1sigma_kg_h": 4743.1327850412845,
    "rate_t_h": {
-    "p16": 2.8850847504208286,
-    "p50": 10.227167087917891,
-    "p84": 17.896510519417728,
-    "upper_limit_p84": 17.896510519417728
+    "p16": 2.8849091984840816,
+    "p50": 10.227201863530558,
+    "p84": 17.896743172539388,
+    "upper_limit_p84": 17.896743172539388
    },
    "gamma": {
     "value": 1.196474780923632,
@@ -18164,14 +18162,14 @@
    "chemistry": null,
    "priority": {
     "avoidable_tco2e20_per_yr": [
-     1171758.9595803742,
-     4280108.330926362,
-     8042304.821971988
+     1171671.8387412403,
+     4280051.777729074,
+     8042256.2674543355
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     564219454.6189415,
-     1964240811.21726
+     562802232.7069237,
+     1959333452.4655359
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -18180,7 +18178,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 338,
@@ -18574,9 +18572,9 @@
     }
    },
    "tasking": {
-    "voi": 2.417551199919905,
-    "p_real_ramp": 0.616682365171282,
-    "rank": 22,
+    "voi": 2.417631191533823,
+    "p_real_ramp": 0.6166522895941091,
+    "rank": 21,
     "recommend": false
    },
    "priority_rank": 42
@@ -18598,7 +18596,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 1.2475722886991867,
+     "z": 1.2447505152376317,
      "passed": false,
      "false_pass_rate": 0.125,
      "independence": "same data, different estimator"
@@ -18606,7 +18604,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 2.430154672535087,
-     "z_late": 0.9732381504729438,
+     "z_late": 0.9838988844689452,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.041666666666666664,
@@ -18614,7 +18612,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": 1.1502187066806993,
+     "z": 1.1416478307881683,
      "passed": false,
      "false_pass_rate": 0.041666666666666664,
      "independence": "independent species, same overpasses"
@@ -18638,16 +18636,16 @@
     "history": []
    },
    "status": "not detected",
-   "z": 1.5433194077586998,
-   "p": 0.07205923891302385,
-   "q": 0.5398315278793648,
-   "rate_gamma1_kg_h": 7296.078135965284,
-   "null_floor_1sigma_kg_h": 4609.29949990646,
+   "z": 1.5468571601790502,
+   "p": 0.07162168634016487,
+   "q": 0.5365536043612007,
+   "rate_gamma1_kg_h": 7298.120456122017,
+   "null_floor_1sigma_kg_h": 4601.851522437271,
    "rate_t_h": {
-    "p16": 3.484794574472409,
-    "p50": 9.71869442620308,
-    "p84": 16.2107547942978,
-    "upper_limit_p84": 16.2107547942978
+    "p16": 3.492280919982998,
+    "p50": 9.6597849297634,
+    "p84": 16.109184527868372,
+    "upper_limit_p84": 16.109184527868372
    },
    "gamma": {
     "value": 1.3634631396302204,
@@ -18682,14 +18680,14 @@
    "chemistry": null,
    "priority": {
     "avoidable_tco2e20_per_yr": [
-     1391392.6744721842,
-     4073839.5920650777,
-     7294276.339142406
+     1397963.599810459,
+     4087255.9830289157,
+     7265180.94355386
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     522847904.6522629,
-     1709794292.634342
+     522026516.602679,
+     1707128113.8340034
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -18698,12 +18696,12 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
-    "n_overpasses": 236,
+    "n_overpasses": 237,
     "first_overpass": "2023-01-01",
-    "last_overpass": "2026-12-10",
+    "last_overpass": "2026-12-11",
     "orbits": [
      "27040",
      "27111",
@@ -18940,7 +18938,8 @@
      "47229",
      "47385",
      "47413",
-     "47456"
+     "47456",
+     "47470"
     ],
     "overpasses_per_month": {
      "2023-01": 10,
@@ -18972,12 +18971,12 @@
      "2026-04": 8,
      "2026-10": 10,
      "2026-11": 9,
-     "2026-12": 3
+     "2026-12": 4
     },
-    "mean_wind10_ms": 2.7239936290608986,
+    "mean_wind10_ms": 2.7225546752307435,
     "stack": {
-     "png_b64": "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",
-     "scale_mol_m_s": 0.004973218393286628,
+     "png_b64": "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",
+     "scale_mol_m_s": 0.0049717926958170846,
      "x_km": [
       -49.0,
       89.0
@@ -18990,9 +18989,9 @@
     }
    },
    "tasking": {
-    "voi": 2.4267727820657217,
-    "p_real_ramp": 0.5172765397054923,
-    "rank": 21,
+    "voi": 2.4115731906722466,
+    "p_real_ramp": 0.5186864641051555,
+    "rank": 22,
     "recommend": false
    },
    "priority_rank": 43
@@ -19014,7 +19013,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 1.4869260465043839,
+     "z": 1.4943976823739735,
      "passed": false,
      "false_pass_rate": 0.041666666666666664,
      "independence": "same data, different estimator"
@@ -19022,7 +19021,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 1.7123189663517095,
-     "z_late": 1.7454695155682651,
+     "z_late": 1.7696460514053154,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.041666666666666664,
@@ -19030,7 +19029,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": 0.9109074223058929,
+     "z": 0.9158309549444357,
      "passed": false,
      "false_pass_rate": 0.041666666666666664,
      "independence": "independent species, same overpasses"
@@ -19054,16 +19053,16 @@
     "history": []
    },
    "status": "not detected",
-   "z": 1.8665641155059185,
-   "p": 0.040209582463809436,
+   "z": 1.8761551926092035,
+   "p": 0.039488127243290295,
    "q": 0.3853022471353079,
-   "rate_gamma1_kg_h": 7734.260293344528,
-   "null_floor_1sigma_kg_h": 3861.7259946544737,
+   "rate_gamma1_kg_h": 7786.236438073101,
+   "null_floor_1sigma_kg_h": 3857.392283188471,
    "rate_t_h": {
-    "p16": 4.174353471872916,
-    "p50": 9.466484810335619,
-    "p84": 14.947872545626566,
-    "upper_limit_p84": 14.947872545626566
+    "p16": 4.2365174839516255,
+    "p50": 9.526027702471652,
+    "p84": 14.946468969667523,
+    "upper_limit_p84": 14.946468969667523
    },
    "gamma": {
     "value": 1.3097815471601133,
@@ -19088,14 +19087,14 @@
    "chemistry": null,
    "priority": {
     "avoidable_tco2e20_per_yr": [
-     1716787.3631762995,
-     4027752.4739078647,
-     6842837.639913348
+     1724765.0806536882,
+     4071844.0603279057,
+     6874761.017155634
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     570063224.1820681,
-     1750955077.1210277
+     558691565.0372759,
+     1747728463.5402002
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -19104,12 +19103,12 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
-    "n_overpasses": 201,
+    "n_overpasses": 202,
     "first_overpass": "2023-01-06",
-    "last_overpass": "2026-12-08",
+    "last_overpass": "2026-12-11",
     "orbits": [
      "27111",
      "27125",
@@ -19311,7 +19310,8 @@
      "47271",
      "47385",
      "47413",
-     "47427"
+     "47427",
+     "47470"
     ],
     "overpasses_per_month": {
      "2023-01": 6,
@@ -19344,12 +19344,12 @@
      "2026-05": 2,
      "2026-10": 5,
      "2026-11": 6,
-     "2026-12": 3
+     "2026-12": 4
     },
-    "mean_wind10_ms": 2.5346798061868125,
+    "mean_wind10_ms": 2.530525774307351,
     "stack": {
-     "png_b64": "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",
-     "scale_mol_m_s": 0.004503637123134628,
+     "png_b64": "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",
+     "scale_mol_m_s": 0.004475276094048824,
      "x_km": [
       -49.0,
       89.0
@@ -19362,8 +19362,8 @@
     }
    },
    "tasking": {
-    "voi": 2.1729654824475664,
-    "p_real_ramp": 0.643027910344414,
+    "voi": 2.1767798585210216,
+    "p_real_ramp": 0.646599237803759,
     "rank": 26,
     "recommend": false
    },
@@ -19466,8 +19466,8 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     529481498.423982,
-     1759305425.9812195
+     528163810.211068,
+     1754927150.1970203
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -19476,7 +19476,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 128,
@@ -19677,7 +19677,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 0.3602379625502864,
+     "z": 0.36002071752973364,
      "passed": false,
      "false_pass_rate": 0.041666666666666664,
      "independence": "same data, different estimator"
@@ -19685,7 +19685,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 5.283577993397703,
-     "z_late": -0.40622950274630276,
+     "z_late": -0.40621418609334536,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.041666666666666664,
@@ -19693,7 +19693,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": 2.9384759571643664,
+     "z": 2.9393099330476,
      "passed": true,
      "false_pass_rate": 0.041666666666666664,
      "independence": "independent species, same overpasses"
@@ -19717,16 +19717,16 @@
     "history": []
    },
    "status": "not detected",
-   "z": 1.5484835273521238,
-   "p": 0.07142126602375931,
-   "q": 0.5398315278793648,
+   "z": 1.5483332943297154,
+   "p": 0.07143976026926023,
+   "q": 0.5365536043612007,
    "rate_gamma1_kg_h": 8227.241096594402,
-   "null_floor_1sigma_kg_h": 4950.673351825283,
+   "null_floor_1sigma_kg_h": 4950.958570892044,
    "rate_t_h": {
-    "p16": -0.31560068967266636,
-    "p50": 9.218188754849763,
-    "p84": 20.02628762102889,
-    "upper_limit_p84": 20.02628762102889
+    "p16": -0.31652024430675313,
+    "p50": 9.218001690454795,
+    "p84": 20.026502694286812,
+    "upper_limit_p84": 20.026502694286812
    },
    "gamma": {
     "value": 1.1958670451354727,
@@ -19752,13 +19752,13 @@
    "priority": {
     "avoidable_tco2e20_per_yr": [
      0.0,
-     3921222.4105515215,
-     8996241.827562504
+     3920943.2346612364,
+     8996179.449581176
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     404597686.5144001,
-     2009383614.6603043
+     403567166.3302672,
+     2004365562.8986723
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -19767,7 +19767,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 215,
@@ -20038,8 +20038,8 @@
     }
    },
    "tasking": {
-    "voi": 2.3011011995487562,
-    "p_real_ramp": 0.519334553864529,
+    "voi": 2.3010758090245114,
+    "p_real_ramp": 0.5192746897431623,
     "rank": 24,
     "recommend": false
    },
@@ -20062,7 +20062,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 1.011880795854845,
+     "z": 1.0119955766114117,
      "passed": false,
      "false_pass_rate": 0.0,
      "independence": "same data, different estimator"
@@ -20070,7 +20070,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 2.6912485782876168,
-     "z_late": 0.36301365948021674,
+     "z_late": 0.36324538781082233,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.041666666666666664,
@@ -20078,7 +20078,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": -0.340033346962697,
+     "z": -0.3394515627576403,
      "passed": false,
      "false_pass_rate": 0.0,
      "independence": "independent species, same overpasses"
@@ -20102,16 +20102,16 @@
     "history": []
    },
    "status": "not detected",
-   "z": 1.577963694752593,
-   "p": 0.06941245629056961,
-   "q": 0.5398315278793648,
+   "z": 1.5779781696924777,
+   "p": 0.06941074259893186,
+   "q": 0.5365536043612007,
    "rate_gamma1_kg_h": 6398.3657458186535,
-   "null_floor_1sigma_kg_h": 4325.856527075983,
+   "null_floor_1sigma_kg_h": 4326.061621478265,
    "rate_t_h": {
-    "p16": 2.9809228481415277,
-    "p50": 8.6714451217306,
-    "p84": 14.286763258682717,
-    "upper_limit_p84": 14.286763258682717
+    "p16": 2.981249043905998,
+    "p50": 8.671890953601636,
+    "p84": 14.287411719776548,
+    "upper_limit_p84": 14.287411719776548
    },
    "gamma": {
     "value": 1.2432776548713789,
@@ -20136,14 +20136,14 @@
    "chemistry": null,
    "priority": {
     "avoidable_tco2e20_per_yr": [
-     1205745.793386676,
-     3671250.8527992424,
-     6570106.246551881
+     1205843.7062436359,
+     3671465.642250522,
+     6570386.539122317
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     485682924.0496806,
-     1611508987.766291
+     484502121.9359312,
+     1607580936.8206434
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -20152,7 +20152,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 244,
@@ -20453,8 +20453,8 @@
     }
    },
    "tasking": {
-    "voi": 2.1594895186225163,
-    "p_real_ramp": 0.5310715337768549,
+    "voi": 2.159597443368827,
+    "p_real_ramp": 0.5310772909155909,
     "rank": 28,
     "recommend": false
    },
@@ -20477,7 +20477,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 2.577993464941411,
+     "z": 2.5453237164784857,
      "passed": true,
      "false_pass_rate": 0.041666666666666664,
      "independence": "same data, different estimator"
@@ -20485,7 +20485,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 1.4345619195370556,
-     "z_late": 2.5031640083883366,
+     "z_late": 2.466235881334451,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.041666666666666664,
@@ -20493,7 +20493,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": 1.8597582304745655,
+     "z": 1.87127975624274,
      "passed": false,
      "false_pass_rate": 0.041666666666666664,
      "independence": "independent species, same overpasses"
@@ -20517,16 +20517,16 @@
     "history": []
    },
    "status": "not detected",
-   "z": 1.9149212985120507,
-   "p": 0.03668533555175975,
+   "z": 1.897361062662308,
+   "p": 0.037932733377671925,
    "q": 0.3853022471353079,
-   "rate_gamma1_kg_h": 5094.039644830857,
-   "null_floor_1sigma_kg_h": 3373.4107450185056,
+   "rate_gamma1_kg_h": 5089.762362770838,
+   "null_floor_1sigma_kg_h": 3403.3450728195853,
    "rate_t_h": {
-    "p16": 2.8470349851344032,
-    "p50": 8.587133280134838,
-    "p84": 14.024728806915755,
-    "upper_limit_p84": 14.024728806915755
+    "p16": 2.513365838772475,
+    "p50": 8.478295012315147,
+    "p84": 14.133239973315714,
+    "upper_limit_p84": 14.133239973315714
    },
    "gamma": {
     "value": 1.359974101538229,
@@ -20551,14 +20551,14 @@
    "chemistry": null,
    "priority": {
     "avoidable_tco2e20_per_yr": [
-     1193685.3243084913,
-     3600002.530560088,
-     6394884.6191983875
+     1052162.0408656797,
+     3587261.82947,
+     6361396.219506709
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     502687788.11262023,
-     1603369812.5742002
+     493748394.5108156,
+     1599163040.3609247
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -20567,12 +20567,12 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
-    "n_overpasses": 79,
+    "n_overpasses": 80,
     "first_overpass": "2023-01-06",
-    "last_overpass": "2026-12-07",
+    "last_overpass": "2026-12-11",
     "orbits": [
      "27111",
      "27125",
@@ -20652,7 +20652,8 @@
      "47002",
      "47087",
      "47385",
-     "47413"
+     "47413",
+     "47470"
     ],
     "overpasses_per_month": {
      "2023-01": 5,
@@ -20677,12 +20678,12 @@
      "2026-04": 1,
      "2026-10": 4,
      "2026-11": 2,
-     "2026-12": 2
+     "2026-12": 3
     },
-    "mean_wind10_ms": 2.2091613839456654,
+    "mean_wind10_ms": 2.2023444783909647,
     "stack": {
-     "png_b64": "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",
-     "scale_mol_m_s": 0.006393603823548337,
+     "png_b64": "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",
+     "scale_mol_m_s": 0.006376855473378241,
      "x_km": [
       -49.0,
       89.0
@@ -20695,8 +20696,8 @@
     }
    },
    "tasking": {
-    "voi": 1.9244719916355566,
-    "p_real_ramp": 0.6609002411804877,
+    "voi": 1.9173273033145004,
+    "p_real_ramp": 0.654449387809136,
     "rank": 29,
     "recommend": false
    },
@@ -20799,8 +20800,8 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     293557705.06444544,
-     1657478663.1309545
+     292827145.96290004,
+     1653353797.3819811
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -20809,7 +20810,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 146,
@@ -21032,7 +21033,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 0.14192377949369211,
+     "z": 0.14176088043791835,
      "passed": false,
      "false_pass_rate": 0.047619047619047616,
      "independence": "same data, different estimator"
@@ -21040,7 +21041,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 0.35516228407969663,
-     "z_late": 0.9509396277054663,
+     "z_late": 0.9506549308503351,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.0,
@@ -21048,7 +21049,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": -1.3797852553849497,
+     "z": -1.3797128729966284,
      "passed": false,
      "false_pass_rate": 0.0,
      "independence": "independent species, same overpasses"
@@ -21072,16 +21073,16 @@
     "history": []
    },
    "status": "not detected",
-   "z": 0.6135373939620761,
-   "p": 0.27780792858897185,
+   "z": 0.613497327492989,
+   "p": 0.27782072150089643,
    "q": 1.0,
    "rate_gamma1_kg_h": 6006.297071980041,
-   "null_floor_1sigma_kg_h": 8723.845201850785,
+   "null_floor_1sigma_kg_h": 8723.894044503373,
    "rate_t_h": {
-    "p16": -5.145264538204426,
-    "p50": 6.547354064434234,
-    "p84": 17.828696953586245,
-    "upper_limit_p84": 17.828696953586245
+    "p16": -5.145642872131482,
+    "p50": 6.5469468449621555,
+    "p84": 17.828418920925593,
+    "upper_limit_p84": 17.828418920925593
    },
    "gamma": {
     "value": 1.2617761196827955,
@@ -21107,13 +21108,13 @@
    "priority": {
     "avoidable_tco2e20_per_yr": [
      0.0,
-     2813461.403947599,
-     7959857.342578467
+     2813270.0103832185,
+     7959694.27685787
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     140758000.55049288,
-     1650968808.608731
+     140362816.0581658,
+     1646785295.3907814
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -21122,7 +21123,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 291,
@@ -21468,8 +21469,8 @@
     }
    },
    "tasking": {
-    "voi": 0.9982017998293403,
-    "p_real_ramp": 0.18768414793935578,
+    "voi": 0.998095587455463,
+    "p_real_ramp": 0.18767335733774482,
     "rank": 39,
     "recommend": false
    },
@@ -21492,7 +21493,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": 1.1684077961938815,
+     "z": 1.1693255719913276,
      "passed": false,
      "false_pass_rate": 0.041666666666666664,
      "independence": "same data, different estimator"
@@ -21500,7 +21501,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": 0.6246153995548878,
-     "z_late": 0.8790622130899478,
+     "z_late": 0.8789386187353828,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.041666666666666664,
@@ -21508,7 +21509,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": 0.3576844917170048,
+     "z": 0.3589922397583167,
      "passed": false,
      "false_pass_rate": 0.08333333333333333,
      "independence": "independent species, same overpasses"
@@ -21532,16 +21533,16 @@
     "history": []
    },
    "status": "not detected",
-   "z": 0.8807826151158036,
-   "p": 0.1985271743372421,
+   "z": 0.8779493279232634,
+   "p": 0.1992754576432629,
    "q": 1.0,
    "rate_gamma1_kg_h": 5577.708838444827,
-   "null_floor_1sigma_kg_h": 5597.83237516322,
+   "null_floor_1sigma_kg_h": 5596.87649380737,
    "rate_t_h": {
-    "p16": -0.8003100588241142,
-    "p50": 6.601271988060514,
-    "p84": 14.043876567475397,
-    "upper_limit_p84": 14.043876567475397
+    "p16": -0.8213371817340221,
+    "p50": 6.577111220165305,
+    "p84": 14.022165390949581,
+    "upper_limit_p84": 14.022165390949581
    },
    "gamma": {
     "value": 1.3268126528184117,
@@ -21567,13 +21568,13 @@
    "priority": {
     "avoidable_tco2e20_per_yr": [
      0.0,
-     2770873.576079294,
-     6476631.340598997
+     2762458.4891896388,
+     6467022.811112865
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     286119156.3754251,
-     1397137581.6862428
+     282625742.38878036,
+     1391043345.3516054
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -21582,7 +21583,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 201,
@@ -21839,8 +21840,8 @@
     }
    },
    "tasking": {
-    "voi": 1.2946636451772149,
-    "p_real_ramp": 0.2678865802987833,
+    "voi": 1.2870728547406374,
+    "p_real_ramp": 0.26695427453725595,
     "rank": 37,
     "recommend": false
    },
@@ -21943,8 +21944,8 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     199961189.714279,
-     1442768825.5684955
+     199463558.53450966,
+     1439178295.0569098
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -21953,7 +21954,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 427,
@@ -22542,8 +22543,8 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     105210888.20641866,
-     1649507918.6137435
+     104949056.3054505,
+     1645402889.169022
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -22552,7 +22553,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 437,
@@ -23151,8 +23152,8 @@
     ],
     "abatement_cost_inr_per_yr": [
      0.0,
-     251310419.52507126,
-     1109263797.3195813
+     250684998.65847564,
+     1106503240.3688831
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -23161,7 +23162,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 174,
@@ -23502,7 +23503,7 @@
     "abatement_cost_inr_per_yr": [
      0.0,
      0.0,
-     1031760489.8321308
+     1029192810.6213388
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -23511,7 +23512,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 98,
@@ -23794,7 +23795,7 @@
     "abatement_cost_inr_per_yr": [
      0.0,
      0.0,
-     733658641.3390552
+     731832829.9615613
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -23803,7 +23804,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 354,
@@ -24348,7 +24349,7 @@
     "abatement_cost_inr_per_yr": [
      0.0,
      0.0,
-     253243032.14731976
+     252612801.70592305
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -24357,7 +24358,7 @@
     ],
     "p_real": 0.0,
     "sector": "oil_gas",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 166,
@@ -24600,7 +24601,7 @@
    "corroboration": {
     "second_method": {
      "check": "cross-sectional flux agrees (z > 2)",
-     "z": -1.517087642598564,
+     "z": -1.5354467619526448,
      "passed": false,
      "false_pass_rate": 0.041666666666666664,
      "independence": "same data, different estimator"
@@ -24608,7 +24609,7 @@
     "temporal": {
      "check": "re-detected in disjoint years (z > 2 before and after 2025-01-01)",
      "z_early": -0.822624497199705,
-     "z_late": -2.012839467503142,
+     "z_late": -2.051496927314168,
      "passed": false,
      "status": "evaluated",
      "false_pass_rate": 0.041666666666666664,
@@ -24616,7 +24617,7 @@
     },
     "co": {
      "check": "co-emitted CO detected (z > 2)",
-     "z": 0.07089946640390715,
+     "z": 0.041468550403776845,
      "passed": false,
      "false_pass_rate": 0.041666666666666664,
      "independence": "independent species, same overpasses"
@@ -24640,16 +24641,16 @@
     "history": []
    },
    "status": "not detected",
-   "z": -1.5776236461082536,
-   "p": 0.9320925538338186,
+   "z": -1.6214278869510563,
+   "p": 0.9371057288759785,
    "q": 1.0,
-   "rate_gamma1_kg_h": -5549.740818559973,
-   "null_floor_1sigma_kg_h": 3657.6562497654727,
+   "rate_gamma1_kg_h": -5683.21931126896,
+   "null_floor_1sigma_kg_h": 3646.750322183137,
    "rate_t_h": {
-    "p16": -12.640066049369109,
-    "p50": -7.6677652916050265,
-    "p84": -2.6472447641180303,
-    "upper_limit_p84": -2.6472447641180303
+    "p16": -12.892927133011295,
+    "p50": -7.814628969430645,
+    "p84": -2.837653777228247,
+    "upper_limit_p84": -2.837653777228247
    },
    "gamma": {
     "value": 1.3119144764068535,
@@ -24763,12 +24764,12 @@
     ],
     "p_real": 0.0,
     "sector": "coal",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
-    "n_overpasses": 209,
+    "n_overpasses": 210,
     "first_overpass": "2023-01-06",
-    "last_overpass": "2026-12-10",
+    "last_overpass": "2026-12-11",
     "orbits": [
      "27111",
      "27125",
@@ -24978,7 +24979,8 @@
      "47328",
      "47385",
      "47413",
-     "47456"
+     "47456",
+     "47470"
     ],
     "overpasses_per_month": {
      "2023-01": 12,
@@ -25012,12 +25014,12 @@
      "2026-05": 1,
      "2026-10": 6,
      "2026-11": 5,
-     "2026-12": 4
+     "2026-12": 5
     },
-    "mean_wind10_ms": 2.239315698624618,
+    "mean_wind10_ms": 2.2361391216589914,
     "stack": {
-     "png_b64": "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",
-     "scale_mol_m_s": 0.004189654316459182,
+     "png_b64": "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",
+     "scale_mol_m_s": 0.004214521991731934,
      "x_km": [
       -49.0,
       89.0
@@ -25031,7 +25033,7 @@
    },
    "tasking": {
     "voi": 0.0,
-    "p_real_ramp": 0.0010432912754073794
+    "p_real_ramp": 0.000899881604388716
    },
    "priority_rank": 58
   },
@@ -25143,7 +25145,7 @@
     "abatement_cost_inr_per_yr": [
      0.0,
      0.0,
-     211142222.3545353
+     210616765.62285876
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -25152,7 +25154,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 156,
@@ -25460,7 +25462,7 @@
     "abatement_cost_inr_per_yr": [
      0.0,
      0.0,
-     17667816.883564547
+     17623848.068554595
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -25469,7 +25471,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 126,
@@ -25761,7 +25763,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 113,
@@ -26049,7 +26051,7 @@
     "abatement_cost_inr_per_yr": [
      0.0,
      0.0,
-     317100004.2063519
+     316310856.82518476
     ],
     "wrpi_tco2e20_per_lakh_inr": [
      0.0,
@@ -26058,7 +26060,7 @@
     ],
     "p_real": 0.0,
     "sector": "unattributed",
-    "fx_inr_per_usd": 92.42
+    "fx_inr_per_usd": 92.19
    },
    "evidence": {
     "n_overpasses": 101,
