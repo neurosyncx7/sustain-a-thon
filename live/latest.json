@@ -1,469 +1,74 @@
 {
  "stream": "NRTI",
- "day": "2026-12-15",
- "granules": 53,
- "orbits": [
-  "47526",
-  "47527"
- ],
- "pixels": 4499,
- "sensing_start": "2026-12-15 06:49:27",
- "sensing_end": "2026-12-15 08:36:07",
- "mean_xch4_ppb": 1950.93359375,
- "observed_cells": 2068,
- "method_steps": [
-  "qa >= 0.5",
-  "Copernicus checksum",
-  "plane background (60-140 km)",
-  "ABD albedo/aerosol correction",
-  "wind rotation",
-  "footprint drizzle",
-  "noise weight",
-  "KPW phase weight",
-  "flux divergence (20 km)"
- ],
- "texture": {
-  "file": "latest.png",
-  "lo": 1907.7020983886719,
-  "hi": 1980.4614111328126,
-  "nodata": 0,
-  "lat_edges": [
-   6.5,
-   37.5
-  ],
-  "lon_edges": [
-   68.0,
-   97.5
-  ]
- },
- "sites": {
-  "jawaharnagar": {
-   "name": "Jawaharnagar landfill, Hyderabad",
-   "pixels": 51,
-   "method": {
-    "rate_kg_h_gamma1": -3367.1476880164582,
-    "single_pass_sigma_kg_h": 40638.298340586196,
-    "z_single": -0.08285651283419089,
-    "wind_ms": 1.9771770331832705,
-    "orbits": [
-     "47527"
-    ]
-   },
-   "xch4_ppb": 1960.6824951171875,
-   "enhancement_ppb": 0.853271484375,
-   "wind_ms": 1.9771770238876343,
-   "wind_to_deg": 254.55352783203125,
-   "time_utc": "2026-12-15T08:30:28"
-  },
-  "c11": {
-   "name": "55 km from Hosapete",
-   "pixels": 67,
-   "method": {
-    "rate_kg_h_gamma1": -24945.1460788445,
-    "single_pass_sigma_kg_h": 57259.96275995644,
-    "z_single": -0.43564726340145943,
-    "wind_ms": 2.328587178226881,
-    "orbits": [
-     "47527"
-    ]
-   },
-   "xch4_ppb": 1960.2828369140625,
-   "enhancement_ppb": 8.59228515625,
-   "wind_ms": 2.328587293624878,
-   "wind_to_deg": 262.9150695800781,
-   "time_utc": "2026-12-15T08:30:05"
-  },
-  "c14": {
-   "name": "59 km from Proddatur",
-   "pixels": 1,
-   "method": null,
-   "xch4_ppb": 1932.046630859375,
-   "enhancement_ppb": null,
-   "wind_ms": 2.7587881088256836,
-   "wind_to_deg": 266.7969665527344,
-   "time_utc": "2026-12-15T08:29:36"
-  },
-  "c16": {
-   "name": "30 km from Davangere",
-   "pixels": 1,
-   "method": null,
-   "xch4_ppb": 1935.9534912109375,
-   "enhancement_ppb": -16.38525390625,
-   "wind_ms": 2.5565872192382812,
-   "wind_to_deg": 273.04052734375,
-   "time_utc": "2026-12-15T08:29:57"
-  },
-  "c22": {
-   "name": "49 km from Taungoo",
-   "pixels": 13,
-   "method": null,
-   "xch4_ppb": 1914.3135986328125,
-   "enhancement_ppb": -23.741943359375,
-   "wind_ms": 1.0565561056137085,
-   "wind_to_deg": 134.16477966308594,
-   "time_utc": "2026-12-15T06:49:58"
-  },
-  "c26": {
-   "name": "26 km from Shwebo",
-   "pixels": 1,
-   "method": null,
-   "xch4_ppb": 1937.7906494140625,
-   "enhancement_ppb": -8.648681640625,
-   "wind_ms": 2.274683952331543,
-   "wind_to_deg": 165.47364807128906,
-   "time_utc": "2026-12-15T06:50:51"
-  },
-  "c28": {
-   "name": "near Hyderabad",
-   "pixels": 49,
-   "method": {
-    "rate_kg_h_gamma1": -1987.576428782944,
-    "single_pass_sigma_kg_h": null,
-    "z_single": null,
-    "wind_ms": 2.0400460659501767,
-    "orbits": [
-     "47527"
-    ]
-   },
-   "xch4_ppb": 1961.1024169921875,
-   "enhancement_ppb": 1.6419677734375,
-   "wind_ms": 2.040045976638794,
-   "wind_to_deg": 254.89639282226562,
-   "time_utc": "2026-12-15T08:30:28"
-  },
-  "c35": {
-   "name": "105 km from Pune",
-   "pixels": 8,
-   "method": null,
-   "xch4_ppb": 1949.47412109375,
-   "enhancement_ppb": -0.989013671875,
-   "wind_ms": 1.7738240957260132,
-   "wind_to_deg": 93.79883575439453,
-   "time_utc": "2026-12-15T08:30:53"
-  },
-  "c36": {
-   "name": "58 km from Panaji",
-   "pixels": 1,
-   "method": null,
-   "xch4_ppb": 1945.852294921875,
-   "enhancement_ppb": -2.9329833984375,
-   "wind_ms": 3.009140968322754,
-   "wind_to_deg": 80.39291381835938,
-   "time_utc": "2026-12-15T08:30:22"
-  },
-  "c47": {
-   "name": "93 km from Kolhapur",
-   "pixels": 2,
-   "method": null,
-   "xch4_ppb": 1964.06494140625,
-   "enhancement_ppb": 15.1513671875,
-   "wind_ms": 2.3992278575897217,
-   "wind_to_deg": 97.451171875,
-   "time_utc": "2026-12-15T08:30:37"
-  },
-  "c48": {
-   "name": "near Hosapete",
-   "pixels": 49,
-   "method": {
-    "rate_kg_h_gamma1": 42197.039755891696,
-    "single_pass_sigma_kg_h": 67104.8331845647,
-    "z_single": 0.6288226608034808,
-    "wind_ms": 2.5275779770533338,
-    "orbits": [
-     "47527"
-    ]
-   },
-   "xch4_ppb": 1968.9844970703125,
-   "enhancement_ppb": 18.8106689453125,
-   "wind_ms": 2.5275778770446777,
-   "wind_to_deg": 264.76171875,
-   "time_utc": "2026-12-15T08:29:58"
-  },
-  "c55": {
-   "name": "near Myingyan",
-   "pixels": 17,
-   "method": null,
-   "xch4_ppb": 1950.3065185546875,
-   "enhancement_ppb": 3.300048828125,
-   "wind_ms": 2.0350029468536377,
-   "wind_to_deg": 172.4749298095703,
-   "time_utc": "2026-12-15T06:50:36"
-  }
- },
+ "day": "2026-12-16",
+ "granules": 11,
+ "pixels": 0,
+ "orbits": [],
+ "note": "no qa>=0.5 pixels over India (cloud/monsoon)",
  "log": [
   {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T031052_20261215T031552_47524_03_030000_20261215T040036.nc",
+   "key": "NRTI/L2__CH4___/2026/12/16/S5P_NRTI_L2__CH4____20261216T030310_20261216T030810_47538_03_030000_20261216T034453.nc",
    "pixels": 0,
    "integrity": "verified"
   },
   {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T031552_20261215T032052_47524_03_030000_20261215T040244.nc",
+   "key": "NRTI/L2__CH4___/2026/12/16/S5P_NRTI_L2__CH4____20261216T030810_20261216T031310_47538_03_030000_20261216T040314.nc",
    "pixels": 0,
    "integrity": "verified"
   },
   {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T032052_20261215T032552_47524_03_030000_20261215T040312.nc",
+   "key": "NRTI/L2__CH4___/2026/12/16/S5P_NRTI_L2__CH4____20261216T031310_20261216T031810_47538_03_030000_20261216T040636.nc",
    "pixels": 0,
    "integrity": "verified"
   },
   {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T034052_20261215T034552_47524_03_030000_20261215T052941.nc",
+   "key": "NRTI/L2__CH4___/2026/12/16/S5P_NRTI_L2__CH4____20261216T031810_20261216T032310_47538_03_030000_20261216T051245.nc",
    "pixels": 0,
    "integrity": "verified"
   },
   {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T042552_20261215T043052_47525_03_030000_20261215T053251.nc",
+   "key": "NRTI/L2__CH4___/2026/12/16/S5P_NRTI_L2__CH4____20261216T032310_20261216T032810_47538_03_030000_20261216T050914.nc",
    "pixels": 0,
    "integrity": "verified"
   },
   {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T043052_20261215T043552_47525_03_030000_20261215T053713.nc",
+   "key": "NRTI/L2__CH4___/2026/12/16/S5P_NRTI_L2__CH4____20261216T040810_20261216T041310_47539_03_030000_20261216T051424.nc",
    "pixels": 0,
    "integrity": "verified"
   },
   {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T043552_20261215T044052_47525_03_030000_20261215T053948.nc",
+   "key": "NRTI/L2__CH4___/2026/12/16/S5P_NRTI_L2__CH4____20261216T041310_20261216T041810_47539_03_030000_20261216T051829.nc",
    "pixels": 0,
    "integrity": "verified"
   },
   {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T044052_20261215T044552_47525_03_030000_20261215T054238.nc",
+   "key": "NRTI/L2__CH4___/2026/12/16/S5P_NRTI_L2__CH4____20261216T042310_20261216T042810_47539_03_030000_20261216T052329.nc",
    "pixels": 0,
    "integrity": "verified"
   },
   {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T044552_20261215T045052_47525_03_030000_20261215T054245.nc",
+   "key": "NRTI/L2__CH4___/2026/12/16/S5P_NRTI_L2__CH4____20261216T042810_20261216T043310_47539_03_030000_20261216T052251.nc",
    "pixels": 0,
    "integrity": "verified"
   },
   {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T045052_20261215T045552_47525_03_030000_20261215T054114.nc",
+   "key": "NRTI/L2__CH4___/2026/12/16/S5P_NRTI_L2__CH4____20261216T043810_20261216T044310_47539_03_030000_20261216T052401.nc",
    "pixels": 0,
    "integrity": "verified"
   },
   {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T050552_20261215T051052_47525_03_030000_20261215T055709.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T051052_20261215T051552_47525_03_030000_20261215T060415.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T052052_20261215T052552_47525_03_030000_20261215T071051.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T060552_20261215T061052_47526_03_030000_20261215T071219.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T061052_20261215T061552_47526_03_030000_20261215T071551.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T061552_20261215T062052_47526_03_030000_20261215T072007.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T062552_20261215T063052_47526_03_030000_20261215T072219.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T063052_20261215T063552_47526_03_030000_20261215T072213.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T063552_20261215T064052_47526_03_030000_20261215T072254.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T064052_20261215T064552_47526_03_030000_20261215T072328.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T064552_20261215T065052_47526_03_030000_20261215T072445.nc",
-   "pixels": 546,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T065552_20261215T070052_47526_03_030000_20261215T074654.nc",
-   "pixels": 22,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T070052_20261215T070552_47526_03_030000_20261215T085143.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T070552_20261215T071052_47526_03_030000_20261215T084806.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T074552_20261215T075052_47527_03_030000_20261215T085104.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T075052_20261215T075552_47527_03_030000_20261215T085427.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T075552_20261215T080052_47527_03_030000_20261215T085839.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T080052_20261215T080552_47527_03_030000_20261215T090218.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T080552_20261215T081052_47527_03_030000_20261215T090052.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T081052_20261215T081552_47527_03_030000_20261215T090005.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T081552_20261215T082052_47527_03_030000_20261215T090037.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T082052_20261215T082552_47527_03_030000_20261215T090137.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T082552_20261215T083052_47527_03_030000_20261215T090315.nc",
-   "pixels": 3900,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T083552_20261215T084052_47527_03_030000_20261215T092606.nc",
-   "pixels": 31,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T084052_20261215T084552_47527_03_030000_20261215T103355.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T084552_20261215T085052_47527_03_030000_20261215T102950.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T093052_20261215T093552_47528_03_030000_20261215T103348.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T094052_20261215T094552_47528_03_030000_20261215T104352.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T094552_20261215T095052_47528_03_030000_20261215T104242.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T095552_20261215T100052_47528_03_030000_20261215T104305.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T100052_20261215T100552_47528_03_030000_20261215T104544.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T100552_20261215T101052_47528_03_030000_20261215T105545.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T101052_20261215T101552_47528_03_030000_20261215T110526.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T102052_20261215T102552_47528_03_030000_20261215T122422.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T111052_20261215T111552_47529_03_030000_20261215T122302.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T111552_20261215T112052_47529_03_030000_20261215T122609.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T112052_20261215T112552_47529_03_030000_20261215T123401.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T112552_20261215T113052_47529_03_030000_20261215T123225.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T113052_20261215T113552_47529_03_030000_20261215T123150.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T113552_20261215T114052_47529_03_030000_20261215T123355.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T114052_20261215T114552_47529_03_030000_20261215T123604.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T114552_20261215T115052_47529_03_030000_20261215T123659.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/15/S5P_NRTI_L2__CH4____20261215T115052_20261215T115552_47529_03_030000_20261215T125214.nc",
+   "key": "NRTI/L2__CH4___/2026/12/16/S5P_NRTI_L2__CH4____20261216T044310_20261216T044810_47539_03_030000_20261216T052500.nc",
    "pixels": 0,
    "integrity": "verified"
   }
  ],
  "integrity": {
-  "verified": 53,
+  "verified": 11,
   "unverifiable": 0,
   "mismatch": 0,
   "download_failed": 0,
   "policy": "each granule's MD5 is checked against the Copernicus Data Space catalogue; mismatches are rejected, unverifiable granules are accepted only when the mirror ETag matches"
  },
- "processed_utc": "2026-12-15T22:07:14",
+ "processed_utc": "2026-12-16T05:57:27",
  "source": "Copernicus Sentinel-5P TROPOMI NRTI L2 CH4, s3://meeo-s5p (public mirror)"
 }
