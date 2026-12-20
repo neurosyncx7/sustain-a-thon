@@ -1,10 +1,239 @@
 {
  "stream": "NRTI",
  "day": "2026-12-20",
- "granules": 26,
- "pixels": 0,
- "orbits": [],
- "note": "no qa>=0.5 pixels over India (cloud/monsoon)",
+ "granules": 48,
+ "orbits": [
+  "47597",
+  "47598"
+ ],
+ "pixels": 7689,
+ "sensing_start": "2026-12-20 06:58:07",
+ "sensing_end": "2026-12-20 08:41:51",
+ "mean_xch4_ppb": 1941.83544921875,
+ "observed_cells": 3998,
+ "method_steps": [
+  "qa >= 0.5",
+  "Copernicus checksum",
+  "plane background (60-140 km)",
+  "ABD albedo/aerosol correction",
+  "wind rotation",
+  "footprint drizzle",
+  "noise weight",
+  "KPW phase weight",
+  "flux divergence (20 km)"
+ ],
+ "texture": {
+  "file": "latest.png",
+  "lo": 1887.8367883300782,
+  "hi": 1984.2661840820313,
+  "nodata": 0,
+  "lat_edges": [
+   6.5,
+   37.5
+  ],
+  "lon_edges": [
+   68.0,
+   97.5
+  ]
+ },
+ "sites": {
+  "korba": {
+   "name": "Korba coalfield, Chhattisgarh",
+   "pixels": 5,
+   "method": null,
+   "xch4_ppb": 1950.798583984375,
+   "enhancement_ppb": 0.4083251953125,
+   "wind_ms": 3.401390552520752,
+   "wind_to_deg": 161.2228240966797,
+   "time_utc": "2026-12-20T08:38:16"
+  },
+  "ghazipur": {
+   "name": "Ghazipur landfill, Delhi",
+   "pixels": 5,
+   "method": null,
+   "xch4_ppb": 1949.0758056640625,
+   "enhancement_ppb": -1.7713623046875,
+   "wind_ms": 1.469703197479248,
+   "wind_to_deg": 136.95529174804688,
+   "time_utc": "2026-12-20T08:40:06"
+  },
+  "c01": {
+   "name": "near Dhaka",
+   "pixels": 2,
+   "method": null,
+   "xch4_ppb": 2048.033203125,
+   "enhancement_ppb": null,
+   "wind_ms": 1.655187726020813,
+   "wind_to_deg": 135.0178680419922,
+   "time_utc": "2026-12-20T06:58:09"
+  },
+  "c02": {
+   "name": "near Lahore",
+   "pixels": 5,
+   "method": null,
+   "xch4_ppb": 1977.778076171875,
+   "enhancement_ppb": 26.1239013671875,
+   "wind_ms": 0.1733798235654831,
+   "wind_to_deg": 115.83658599853516,
+   "time_utc": "2026-12-20T08:41:01"
+  },
+  "c03": {
+   "name": "38 km from Dibrugarh",
+   "pixels": 53,
+   "method": null,
+   "xch4_ppb": 1943.2088623046875,
+   "enhancement_ppb": 12.122802734375,
+   "wind_ms": 0.8308414220809937,
+   "wind_to_deg": 174.3983917236328,
+   "time_utc": "2026-12-20T06:58:34"
+  },
+  "c04": {
+   "name": "near Ghaziabad",
+   "pixels": 6,
+   "method": null,
+   "xch4_ppb": 1949.00390625,
+   "enhancement_ppb": -1.6273193359375,
+   "wind_ms": 1.513299584388733,
+   "wind_to_deg": 135.00640869140625,
+   "time_utc": "2026-12-20T08:40:06"
+  },
+  "c08": {
+   "name": "near Dera Ghazi Khan",
+   "pixels": 51,
+   "method": {
+    "rate_kg_h_gamma1": -12635.936536599502,
+    "single_pass_sigma_kg_h": 66327.55435207876,
+    "z_single": -0.1905081027038272,
+    "wind_ms": 2.7491962743679585,
+    "orbits": [
+     "47598"
+    ]
+   },
+   "xch4_ppb": 1953.017333984375,
+   "enhancement_ppb": 5.053955078125,
+   "wind_ms": 2.7491962909698486,
+   "wind_to_deg": 334.5487365722656,
+   "time_utc": "2026-12-20T08:40:47"
+  },
+  "c10": {
+   "name": "near Lucknow",
+   "pixels": 8,
+   "method": null,
+   "xch4_ppb": 1974.69482421875,
+   "enhancement_ppb": null,
+   "wind_ms": 2.1328961849212646,
+   "wind_to_deg": 149.75340270996094,
+   "time_utc": "2026-12-20T08:39:36"
+  },
+  "c17": {
+   "name": "43 km from Guwahati",
+   "pixels": 20,
+   "method": null,
+   "xch4_ppb": 1929.768310546875,
+   "enhancement_ppb": -4.673095703125,
+   "wind_ms": 2.4782652854919434,
+   "wind_to_deg": 248.01748657226562,
+   "time_utc": "2026-12-20T06:58:37"
+  },
+  "c20": {
+   "name": "48 km from Sadiqabad",
+   "pixels": 61,
+   "method": {
+    "rate_kg_h_gamma1": 3406.854314973672,
+    "single_pass_sigma_kg_h": 28678.788522084822,
+    "z_single": 0.11879352268838476,
+    "wind_ms": 1.664865774614691,
+    "orbits": [
+     "47598"
+    ]
+   },
+   "xch4_ppb": 1950.7703857421875,
+   "enhancement_ppb": 3.4132080078125,
+   "wind_ms": 1.6668504476547241,
+   "wind_to_deg": 359.63726806640625,
+   "time_utc": "2026-12-20T08:40:14"
+  },
+  "c21": {
+   "name": "81 km from Nawabganj",
+   "pixels": 1,
+   "method": null,
+   "xch4_ppb": 1963.3919677734375,
+   "enhancement_ppb": null,
+   "wind_ms": 3.065861463546753,
+   "wind_to_deg": 160.58905029296875,
+   "time_utc": "2026-12-20T06:58:37"
+  },
+  "c32": {
+   "name": "near Dhaka",
+   "pixels": 2,
+   "method": null,
+   "xch4_ppb": 2048.033203125,
+   "enhancement_ppb": null,
+   "wind_ms": 1.655187726020813,
+   "wind_to_deg": 135.0178680419922,
+   "time_utc": "2026-12-20T06:58:09"
+  },
+  "c38": {
+   "name": "59 km from Zhob",
+   "pixels": 1,
+   "method": null,
+   "xch4_ppb": 1929.0643310546875,
+   "enhancement_ppb": -25.4283447265625,
+   "wind_ms": 6.274374485015869,
+   "wind_to_deg": 31.89881134033203,
+   "time_utc": "2026-12-20T08:41:04"
+  },
+  "c46": {
+   "name": "133 km from Dera Ghazi Khan",
+   "pixels": 4,
+   "method": null,
+   "xch4_ppb": 1935.71533203125,
+   "enhancement_ppb": -15.6708984375,
+   "wind_ms": 4.0024871826171875,
+   "wind_to_deg": 30.041587829589844,
+   "time_utc": "2026-12-20T08:40:40"
+  },
+  "c51": {
+   "name": "120 km from Raurkela",
+   "pixels": 3,
+   "method": null,
+   "xch4_ppb": 1933.8148193359375,
+   "enhancement_ppb": -19.0579833984375,
+   "wind_ms": 3.2373697757720947,
+   "wind_to_deg": 161.82186889648438,
+   "time_utc": "2026-12-20T08:38:32"
+  },
+  "c53": {
+   "name": "31 km from Hyderabad",
+   "pixels": 25,
+   "method": null,
+   "xch4_ppb": 1983.4151611328125,
+   "enhancement_ppb": 21.850830078125,
+   "wind_ms": 1.2361685037612915,
+   "wind_to_deg": 75.85371398925781,
+   "time_utc": "2026-12-20T08:39:40"
+  },
+  "c54": {
+   "name": "38 km from Hyderabad",
+   "pixels": 17,
+   "method": null,
+   "xch4_ppb": 1985.8609619140625,
+   "enhancement_ppb": 23.6402587890625,
+   "wind_ms": 1.2301907539367676,
+   "wind_to_deg": 77.2310562133789,
+   "time_utc": "2026-12-20T08:39:40"
+  },
+  "c57": {
+   "name": "73 km from Bilaspur",
+   "pixels": 4,
+   "method": null,
+   "xch4_ppb": 1945.2698974609375,
+   "enhancement_ppb": -2.5770263671875,
+   "wind_ms": 0.7411457896232605,
+   "wind_to_deg": 298.78094482421875,
+   "time_utc": "2026-12-20T08:38:20"
+  }
+ },
  "log": [
   {
    "key": "NRTI/L2__CH4___/2026/12/20/S5P_NRTI_L2__CH4____20261220T030310_20261220T030810_47595_03_030000_20261220T040740.nc",
@@ -135,15 +364,125 @@
    "key": "NRTI/L2__CH4___/2026/12/20/S5P_NRTI_L2__CH4____20261220T064810_20261220T065310_47597_03_030000_20261220T073119.nc",
    "pixels": 0,
    "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/20/S5P_NRTI_L2__CH4____20261220T065810_20261220T070310_47597_03_030000_20261220T075403.nc",
+   "pixels": 1451,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/20/S5P_NRTI_L2__CH4____20261220T070310_20261220T070810_47597_03_030000_20261220T075823.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/20/S5P_NRTI_L2__CH4____20261220T070810_20261220T071310_47597_03_030000_20261220T085830.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/20/S5P_NRTI_L2__CH4____20261220T071310_20261220T071810_47597_03_030000_20261220T085512.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/20/S5P_NRTI_L2__CH4____20261220T075310_20261220T075810_47598_03_030000_20261220T085835.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/20/S5P_NRTI_L2__CH4____20261220T080310_20261220T080810_47598_03_030000_20261220T090546.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/20/S5P_NRTI_L2__CH4____20261220T080810_20261220T081310_47598_03_030000_20261220T091015.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/20/S5P_NRTI_L2__CH4____20261220T081310_20261220T081810_47598_03_030000_20261220T090815.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/20/S5P_NRTI_L2__CH4____20261220T081810_20261220T082310_47598_03_030000_20261220T090852.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/20/S5P_NRTI_L2__CH4____20261220T082310_20261220T082810_47598_03_030000_20261220T090921.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/20/S5P_NRTI_L2__CH4____20261220T082810_20261220T083310_47598_03_030000_20261220T091041.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/20/S5P_NRTI_L2__CH4____20261220T083310_20261220T083810_47598_03_030000_20261220T091120.nc",
+   "pixels": 278,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/20/S5P_NRTI_L2__CH4____20261220T083810_20261220T084310_47598_03_030000_20261220T092725.nc",
+   "pixels": 5960,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/20/S5P_NRTI_L2__CH4____20261220T084310_20261220T084810_47598_03_030000_20261220T093017.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/20/S5P_NRTI_L2__CH4____20261220T084810_20261220T085310_47598_03_030000_20261220T103930.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/20/S5P_NRTI_L2__CH4____20261220T093810_20261220T094310_47599_03_030000_20261220T104104.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/20/S5P_NRTI_L2__CH4____20261220T094310_20261220T094810_47599_03_030000_20261220T104433.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/20/S5P_NRTI_L2__CH4____20261220T095310_20261220T095810_47599_03_030000_20261220T104900.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/20/S5P_NRTI_L2__CH4____20261220T095810_20261220T100310_47599_03_030000_20261220T104800.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/20/S5P_NRTI_L2__CH4____20261220T100310_20261220T100810_47599_03_030000_20261220T104813.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/20/S5P_NRTI_L2__CH4____20261220T101310_20261220T101810_47599_03_030000_20261220T110018.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/20/S5P_NRTI_L2__CH4____20261220T102310_20261220T102810_47599_03_030000_20261220T111119.nc",
+   "pixels": 0,
+   "integrity": "verified"
   }
  ],
  "integrity": {
-  "verified": 26,
+  "verified": 48,
   "unverifiable": 0,
   "mismatch": 0,
   "download_failed": 0,
   "policy": "each granule's MD5 is checked against the Copernicus Data Space catalogue; mismatches are rejected, unverifiable granules are accepted only when the mirror ETag matches"
  },
- "processed_utc": "2026-12-20T08:44:12",
+ "processed_utc": "2026-12-20T12:19:31",
  "source": "Copernicus Sentinel-5P TROPOMI NRTI L2 CH4, s3://meeo-s5p (public mirror)"
 }
