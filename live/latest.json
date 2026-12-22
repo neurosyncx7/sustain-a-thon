@@ -1,16 +1,16 @@
 {
  "stream": "NRTI",
  "day": "2026-12-22",
- "granules": 30,
+ "granules": 31,
  "orbits": [
   "47625",
   "47626"
  ],
- "pixels": 5114,
+ "pixels": 5788,
  "sensing_start": "2026-12-22 06:21:34",
- "sensing_end": "2026-12-22 08:03:16",
- "mean_xch4_ppb": 1962.4512939453125,
- "observed_cells": 3089,
+ "sensing_end": "2026-12-22 08:05:30",
+ "mean_xch4_ppb": 1961.345947265625,
+ "observed_cells": 3371,
  "method_steps": [
   "qa >= 0.5",
   "Copernicus checksum",
@@ -24,8 +24,8 @@
  ],
  "texture": {
   "file": "latest.png",
-  "lo": 1906.8212158203125,
-  "hi": 2003.6117822265624,
+  "lo": 1901.5245971679688,
+  "hi": 2003.0350341796877,
   "nodata": 0,
   "lat_edges": [
    6.5,
@@ -109,12 +109,12 @@
   },
   "c20": {
    "name": "48 km from Sadiqabad",
-   "pixels": 1,
+   "pixels": 5,
    "method": null,
-   "xch4_ppb": 1981.4833984375,
-   "enhancement_ppb": 30.6126708984375,
-   "wind_ms": 2.1777257919311523,
-   "wind_to_deg": 203.25955200195312,
+   "xch4_ppb": 1966.655517578125,
+   "enhancement_ppb": 11.7135009765625,
+   "wind_ms": 2.4471616744995117,
+   "wind_to_deg": 197.3817901611328,
    "time_utc": "2026-12-22T08:03:12"
   },
   "c25": {
@@ -136,6 +136,16 @@
    "wind_ms": 0.501954972743988,
    "wind_to_deg": 318.98388671875,
    "time_utc": "2026-12-22T08:02:23"
+  },
+  "c38": {
+   "name": "59 km from Zhob",
+   "pixels": 4,
+   "method": null,
+   "xch4_ppb": 1951.2353515625,
+   "enhancement_ppb": null,
+   "wind_ms": 0.6049416065216064,
+   "wind_to_deg": 286.20855712890625,
+   "time_utc": "2026-12-22T08:03:58"
   },
   "c39": {
    "name": "187 km from Bhuj",
@@ -336,15 +346,20 @@
    "key": "NRTI/L2__CH4___/2026/12/22/S5P_NRTI_L2__CH4____20261222T075810_20261222T080310_47626_03_030000_20261222T085015.nc",
    "pixels": 5083,
    "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/22/S5P_NRTI_L2__CH4____20261222T080310_20261222T080810_47626_03_030000_20261222T085846.nc",
+   "pixels": 674,
+   "integrity": "verified"
   }
  ],
  "integrity": {
-  "verified": 30,
+  "verified": 31,
   "unverifiable": 0,
   "mismatch": 0,
   "download_failed": 0,
   "policy": "each granule's MD5 is checked against the Copernicus Data Space catalogue; mismatches are rejected, unverifiable granules are accepted only when the mirror ETag matches"
  },
- "processed_utc": "2026-12-22T09:31:43",
+ "processed_utc": "2026-12-22T10:15:12",
  "source": "Copernicus Sentinel-5P TROPOMI NRTI L2 CH4, s3://meeo-s5p (public mirror)"
 }
