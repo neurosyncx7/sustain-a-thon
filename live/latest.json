@@ -1,15 +1,15 @@
 {
  "stream": "NRTI",
  "day": "2026-12-23",
- "granules": 28,
+ "granules": 29,
  "orbits": [
   "47640"
  ],
- "pixels": 2230,
+ "pixels": 4540,
  "sensing_start": "2026-12-23 07:40:40",
- "sensing_end": "2026-12-23 07:43:14",
- "mean_xch4_ppb": 1952.9619140625,
- "observed_cells": 1408,
+ "sensing_end": "2026-12-23 07:46:13",
+ "mean_xch4_ppb": 1958.29296875,
+ "observed_cells": 2854,
  "method_steps": [
   "qa >= 0.5",
   "Copernicus checksum",
@@ -23,8 +23,8 @@
  ],
  "texture": {
   "file": "latest.png",
-  "lo": 1909.9887719726562,
-  "hi": 2008.4871057128908,
+  "lo": 1887.9372412109376,
+  "hi": 2011.8002050781247,
   "nodata": 0,
   "lat_edges": [
    6.5,
@@ -46,6 +46,54 @@
    "wind_to_deg": 287.96563720703125,
    "time_utc": "2026-12-23T07:41:07"
   },
+  "ghazipur": {
+   "name": "Ghazipur landfill, Delhi",
+   "pixels": 32,
+   "method": null,
+   "xch4_ppb": 2000.1298828125,
+   "enhancement_ppb": 23.4124755859375,
+   "wind_ms": 0.8708289265632629,
+   "wind_to_deg": 263.2494812011719,
+   "time_utc": "2026-12-23T07:44:03"
+  },
+  "c02": {
+   "name": "near Lahore",
+   "pixels": 13,
+   "method": null,
+   "xch4_ppb": 1999.702880859375,
+   "enhancement_ppb": 40.3515625,
+   "wind_ms": 0.9731581211090088,
+   "wind_to_deg": 358.26739501953125,
+   "time_utc": "2026-12-23T07:45:08"
+  },
+  "c04": {
+   "name": "near Ghaziabad",
+   "pixels": 32,
+   "method": null,
+   "xch4_ppb": 1997.926025390625,
+   "enhancement_ppb": 22.0126953125,
+   "wind_ms": 0.8688983917236328,
+   "wind_to_deg": 264.18939208984375,
+   "time_utc": "2026-12-23T07:44:03"
+  },
+  "c27": {
+   "name": "near Aligarh",
+   "pixels": 31,
+   "method": {
+    "rate_kg_h_gamma1": -13244.462518391454,
+    "single_pass_sigma_kg_h": 96338.99863231946,
+    "z_single": -0.13747768511627698,
+    "wind_ms": 1.6871122871374833,
+    "orbits": [
+     "47640"
+    ]
+   },
+   "xch4_ppb": 1977.4637451171875,
+   "enhancement_ppb": -3.203857421875,
+   "wind_ms": 1.6871123313903809,
+   "wind_to_deg": 294.8564147949219,
+   "time_utc": "2026-12-23T07:43:48"
+  },
   "c28": {
    "name": "near Hyderabad",
    "pixels": 1,
@@ -55,6 +103,16 @@
    "wind_ms": 2.1322975158691406,
    "wind_to_deg": 287.96563720703125,
    "time_utc": "2026-12-23T07:41:07"
+  },
+  "c61": {
+   "name": "64 km from Hoshiarpur",
+   "pixels": 3,
+   "method": null,
+   "xch4_ppb": 1919.5670166015625,
+   "enhancement_ppb": -44.6322021484375,
+   "wind_ms": 1.9098024368286133,
+   "wind_to_deg": 21.86079216003418,
+   "time_utc": "2026-12-23T07:44:55"
   }
  },
  "log": [
@@ -197,15 +255,20 @@
    "key": "NRTI/L2__CH4___/2026/12/23/S5P_NRTI_L2__CH4____20261223T073810_20261223T074310_47640_03_030000_20261223T082814.nc",
    "pixels": 2230,
    "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/23/S5P_NRTI_L2__CH4____20261223T074310_20261223T074810_47640_03_030000_20261223T083156.nc",
+   "pixels": 2310,
+   "integrity": "verified"
   }
  ],
  "integrity": {
-  "verified": 28,
+  "verified": 29,
   "unverifiable": 0,
   "mismatch": 0,
   "download_failed": 0,
   "policy": "each granule's MD5 is checked against the Copernicus Data Space catalogue; mismatches are rejected, unverifiable granules are accepted only when the mirror ETag matches"
  },
- "processed_utc": "2026-12-23T09:03:58",
+ "processed_utc": "2026-12-23T10:00:43",
  "source": "Copernicus Sentinel-5P TROPOMI NRTI L2 CH4, s3://meeo-s5p (public mirror)"
 }
