@@ -133,73 +133,73 @@ first/last overpass, wind, the stack image, z/p/q, calibrated t/h (16/50/84%), a
 Tiers: confirmed (q <= 0.05), detected (z >= 3), tentative (2 <= z < 3), not detected (upper limit).
 
 <!-- R6-TABLE -->
-Generated 2026-12-23T12:59 UTC from TROPOMI 2023-01-01..2026-12-20, 21,934,734 pixels, 64 sites tested: 11 confirmed, 14 at z >= 3.
+Generated 2026-12-24T13:04 UTC from TROPOMI 2023-01-01..2026-12-21, 21,955,554 pixels, 64 sites tested: 11 confirmed, 14 at z >= 3.
 
 | # | Site | Tier | t CH4/h [68%] | z | q (BY) | Sector | t CO2e20 per INR lakh |
 |---|---|---|---|---|---|---|---|
-| 1 | Ghazipur landfill, Delhi | confirmed | 30.4 [25.9, 35.3] | 8.7 | 0.000 | landfill | 653 |
-| 2 | near Lahore | confirmed | 37.1 [31.1, 43.5] | 7.8 | 0.000 | landfill | 652 |
-| 3 | near Dhaka | confirmed | 77.5 [68.5, 87.6] | 12.6 | 0.000 | landfill | 651 |
+| 1 | Ghazipur landfill, Delhi | confirmed | 30.5 [26.0, 35.3] | 8.8 | 0.000 | landfill | 653 |
+| 2 | near Lahore | confirmed | 37.1 [31.1, 43.5] | 7.8 | 0.000 | landfill | 651 |
+| 3 | near Dhaka | confirmed | 77.5 [68.5, 87.6] | 12.6 | 0.000 | landfill | 650 |
 | 4 | Deonar/Mumbai landfill | confirmed | 63.6 [50.2, 77.9] | 5.4 | 0.001 | landfill | 645 |
 | 5 | Pirana landfill, Ahmedabad | confirmed | 14.2 [10.8, 17.8] | 4.7 | 0.003 | landfill | 643 |
 | 6 | near Dhaka | confirmed | 82.5 [71.5, 94.3] | 10.4 | 0.000 | landfill | 642 |
-| 7 | Jawaharnagar landfill, Hyderabad | confirmed | 16.7 [12.1, 21.5] | 4.0 | 0.013 | landfill | 640 |
-| 8 | Khajod landfill, Surat | confirmed | 20.7 [14.8, 26.7] | 3.8 | 0.015 | landfill | 640 |
-| 9 | 48 km from Sadiqabad | confirmed | 19.5 [16.2, 23.0] | 8.9 | 0.000 | unattributed | 621 |
+| 7 | Khajod landfill, Surat | confirmed | 20.7 [14.8, 26.7] | 3.8 | 0.015 | landfill | 639 |
+| 8 | Jawaharnagar landfill, Hyderabad | confirmed | 16.7 [11.9, 21.6] | 3.9 | 0.014 | landfill | 639 |
+| 9 | 48 km from Sadiqabad | confirmed | 19.4 [16.2, 23.0] | 9.0 | 0.000 | unattributed | 620 |
 | 10 | near Chattogram | confirmed | 52.8 [36.9, 69.7] | 3.4 | 0.043 | unattributed | 615 |
 | 11 | Jharia coal field, Jharkhand | confirmed | 21.6 [16.3, 26.9] | 4.4 | 0.005 | coal | 344 |
 | 12 | near Nawabganj | detected | 11.0 [7.2, 15.1] | 3.1 | 0.070 | unattributed | 591 |
 | 13 | 129 km from Rajkot | detected | 12.8 [8.3, 17.5] | 3.1 | 0.070 | unattributed | 584 |
 | 14 | 80 km from Panaji | detected | 25.0 [13.0, 38.0] | 3.1 | 0.070 | unattributed | 577 |
-| 15 | 38 km from Dibrugarh | tentative | 26.7 [16.1, 37.7] | 2.7 | 0.215 | oil_gas | 29194 |
-| 16 | near Nawabganj | tentative | 13.8 [9.0, 18.8] | 3.0 | 0.077 | unattributed | 575 |
+| 15 | 38 km from Dibrugarh | tentative | 26.7 [16.1, 37.7] | 2.7 | 0.215 | oil_gas | 29178 |
+| 16 | near Nawabganj | tentative | 13.8 [9.0, 18.8] | 3.0 | 0.077 | unattributed | 574 |
 | 17 | near Lucknow | tentative | 13.7 [7.9, 19.8] | 2.6 | 0.176 | landfill | 533 |
-| 18 | 98 km from Burhanpur | tentative | 7.3 [3.6, 10.9] | 2.4 | 0.217 | landfill | 502 |
+| 18 | 98 km from Burhanpur | tentative | 7.3 [3.6, 10.9] | 2.4 | 0.217 | landfill | 501 |
 | 19 | 58 km from Panaji | tentative | 21.7 [11.2, 31.9] | 2.4 | 0.218 | unattributed | 492 |
 | 20 | 60 km from Bhuj | tentative | 13.4 [4.6, 22.0] | 2.4 | 0.221 | unattributed | 474 |
 | 21 | 133 km from Bhuj | tentative | 27.5 [14.5, 41.4] | 2.3 | 0.247 | unattributed | 474 |
-| 22 | 26 km from Shwebo | tentative | 9.3 [4.7, 14.1] | 2.3 | 0.266 | unattributed | 451 |
-| 23 | 64 km from Bhagalpur | tentative | 11.6 [5.5, 17.6] | 2.1 | 0.325 | unattributed | 432 |
-| 24 | near Shivamogga | tentative | 21.6 [11.3, 32.5] | 2.2 | 0.305 | unattributed | 426 |
-| 25 | 81 km from Nawabganj | tentative | 12.9 [6.0, 20.2] | 2.0 | 0.356 | unattributed | 397 |
-| 26 | 64 km from Hoshiarpur | tentative | 6.3 [2.0, 10.7] | 2.1 | 0.391 | unattributed | 382 |
-| 27 | 65 km from Ranchi | not detected | < 27.9 | 2.0 | 0.365 | coal | - |
-| 28 | 105 km from Pune | not detected | < 29.3 | 1.4 | 0.662 | unattributed | - |
-| 29 | 30 km from Davangere | not detected | < 26.0 | 1.7 | 0.506 | unattributed | - |
-| 30 | 49 km from Tumakuru | not detected | < 23.4 | 1.9 | 0.395 | unattributed | - |
-| 31 | 43 km from Guwahati | not detected | < 24.6 | 1.5 | 0.625 | unattributed | - |
-| 32 | 49 km from Bahraich | not detected | < 24.5 | 1.4 | 0.657 | unattributed | - |
-| 33 | 100 km from Bhuj | not detected | < 28.2 | 0.9 | 1.000 | unattributed | - |
-| 34 | 127 km from Dera Ghazi Khan | not detected | < 26.0 | 1.1 | 0.966 | unattributed | - |
-| 35 | 40 km from Phyarpon | not detected | < 20.5 | 1.7 | 0.453 | unattributed | - |
-| 36 | 59 km from Proddatur | not detected | < 21.9 | 1.6 | 0.567 | unattributed | - |
-| 37 | 37 km from Dhangarhi | not detected | < 21.6 | 1.4 | 0.670 | unattributed | - |
-| 38 | 90 km from Bhuj | not detected | < 25.3 | 1.0 | 1.000 | unattributed | - |
-| 39 | near Hosapete | not detected | < 18.7 | 2.0 | 0.368 | coal | - |
-| 40 | 133 km from Dera Ghazi Khan | not detected | < 20.3 | 1.4 | 0.662 | unattributed | - |
+| 22 | 26 km from Shwebo | tentative | 9.3 [4.7, 14.1] | 2.3 | 0.266 | unattributed | 450 |
+| 23 | 64 km from Bhagalpur | tentative | 11.6 [5.5, 17.6] | 2.1 | 0.325 | unattributed | 431 |
+| 24 | near Shivamogga | tentative | 21.8 [11.5, 32.5] | 2.2 | 0.300 | unattributed | 429 |
+| 25 | 81 km from Nawabganj | tentative | 12.9 [6.0, 20.2] | 2.0 | 0.352 | unattributed | 399 |
+| 26 | 64 km from Hoshiarpur | tentative | 6.2 [1.9, 10.6] | 2.0 | 0.400 | unattributed | 377 |
+| 27 | near Hosapete | tentative | 12.3 [5.9, 19.1] | 2.0 | 0.352 | coal | 232 |
+| 28 | 65 km from Ranchi | not detected | < 27.9 | 2.0 | 0.352 | coal | - |
+| 29 | 105 km from Pune | not detected | < 29.3 | 1.4 | 0.655 | unattributed | - |
+| 30 | 30 km from Davangere | not detected | < 26.0 | 1.6 | 0.529 | unattributed | - |
+| 31 | 49 km from Tumakuru | not detected | < 23.7 | 1.9 | 0.396 | unattributed | - |
+| 32 | 43 km from Guwahati | not detected | < 24.6 | 1.5 | 0.625 | unattributed | - |
+| 33 | 49 km from Bahraich | not detected | < 24.5 | 1.4 | 0.655 | unattributed | - |
+| 34 | 127 km from Dera Ghazi Khan | not detected | < 26.3 | 1.1 | 0.956 | unattributed | - |
+| 35 | 100 km from Bhuj | not detected | < 28.2 | 0.9 | 1.000 | unattributed | - |
+| 36 | 40 km from Phyarpon | not detected | < 20.5 | 1.7 | 0.453 | unattributed | - |
+| 37 | 59 km from Proddatur | not detected | < 22.0 | 1.6 | 0.568 | unattributed | - |
+| 38 | 37 km from Dhangarhi | not detected | < 21.6 | 1.4 | 0.670 | unattributed | - |
+| 39 | 90 km from Bhuj | not detected | < 25.3 | 1.0 | 1.000 | unattributed | - |
+| 40 | 133 km from Dera Ghazi Khan | not detected | < 20.3 | 1.4 | 0.655 | unattributed | - |
 | 41 | 120 km from Raurkela | not detected | < 18.7 | 1.4 | 0.662 | unattributed | - |
 | 42 | 187 km from Bhuj | not detected | < 18.1 | 1.8 | 0.407 | unattributed | - |
-| 43 | 26 km from Ranchi | not detected | < 15.2 | 1.9 | 0.391 | unattributed | - |
-| 44 | 152 km from Bilaspur | not detected | < 16.0 | 1.5 | 0.567 | unattributed | - |
+| 43 | 26 km from Ranchi | not detected | < 15.2 | 1.9 | 0.396 | unattributed | - |
+| 44 | 152 km from Bilaspur | not detected | < 16.0 | 1.5 | 0.582 | unattributed | - |
 | 45 | 49 km from Taungoo | not detected | < 15.2 | 1.8 | 0.407 | unattributed | - |
-| 46 | near Hosapete | not detected | < 16.7 | 1.4 | 0.662 | coal | - |
-| 47 | 187 km from Bhuj | not detected | < 19.8 | 1.6 | 0.567 | unattributed | - |
-| 48 | near Dera Ghazi Khan | not detected | < 14.1 | 1.6 | 0.567 | unattributed | - |
+| 46 | near Hosapete | not detected | < 16.9 | 1.4 | 0.655 | coal | - |
+| 47 | 187 km from Bhuj | not detected | < 19.8 | 1.6 | 0.574 | unattributed | - |
+| 48 | near Dera Ghazi Khan | not detected | < 13.9 | 1.5 | 0.595 | unattributed | - |
 | 49 | 68 km from Dhanbad | not detected | < 17.9 | 0.9 | 1.000 | coal | - |
-| 50 | 73 km from Bilaspur | not detected | < 13.6 | 1.9 | 0.391 | unattributed | - |
+| 50 | 73 km from Bilaspur | not detected | < 13.6 | 1.9 | 0.396 | unattributed | - |
 | 51 | 82 km from Shwebo | not detected | < 16.8 | 0.8 | 1.000 | unattributed | - |
 | 52 | 93 km from Kolhapur | not detected | < 17.8 | 0.6 | 1.000 | unattributed | - |
 | 53 | near Ranchi | not detected | < 14.0 | 0.9 | 1.000 | unattributed | - |
 | 54 | 31 km from Hyderabad | not detected | < 18.3 | 0.5 | 1.000 | unattributed | - |
 | 55 | 38 km from Hyderabad | not detected | < 15.5 | 0.7 | 1.000 | unattributed | - |
-| 56 | 55 km from Hosapete | not detected | < 11.0 | 1.0 | 1.000 | unattributed | - |
-| 57 | 59 km from Mandya | not detected | < 12.4 | 0.3 | 1.000 | unattributed | - |
-| 58 | near Aligarh | not detected | < 8.2 | 0.2 | 1.000 | unattributed | - |
+| 56 | 55 km from Hosapete | not detected | < 11.3 | 1.0 | 1.000 | unattributed | - |
+| 57 | 59 km from Mandya | not detected | < 12.1 | 0.2 | 1.000 | unattributed | - |
+| 58 | near Aligarh | not detected | < 8.1 | 0.2 | 1.000 | unattributed | - |
 | 59 | near Myingyan | not detected | < 4.0 | 0.3 | 1.000 | oil_gas | - |
 | 60 | Korba coalfield, Chhattisgarh | not detected | < -3.4 | -1.7 | 1.000 | coal | - |
 | 61 | near Pyay | not detected | < 3.7 | -0.4 | 1.000 | unattributed | - |
-| 62 | 59 km from Zhob | not detected | < 1.2 | -0.8 | 1.000 | unattributed | - |
-| 63 | 97 km from Dera Ghazi Khan | not detected | < 0.4 | -0.9 | 1.000 | unattributed | - |
+| 62 | 59 km from Zhob | not detected | < 1.1 | -0.8 | 1.000 | unattributed | - |
+| 63 | 97 km from Dera Ghazi Khan | not detected | < 0.7 | -0.9 | 1.000 | unattributed | - |
 | 64 | 50 km from Hetauda | not detected | < 5.3 | -0.5 | 1.000 | unattributed | - |
 <!-- /R6-TABLE -->
 
