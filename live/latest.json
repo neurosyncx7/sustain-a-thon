@@ -1,16 +1,16 @@
 {
  "stream": "NRTI",
  "day": "2026-12-25",
- "granules": 39,
+ "granules": 62,
  "orbits": [
   "47668",
   "47669"
  ],
- "pixels": 2276,
+ "pixels": 14011,
  "sensing_start": "2026-12-25 07:02:02",
  "sensing_end": "2026-12-25 08:48:07",
- "mean_xch4_ppb": 1934.51318359375,
- "observed_cells": 1460,
+ "mean_xch4_ppb": 1956.6031494140625,
+ "observed_cells": 7082,
  "method_steps": [
   "qa >= 0.5",
   "Copernicus checksum",
@@ -24,8 +24,8 @@
  ],
  "texture": {
   "file": "latest.png",
-  "lo": 1867.1645812988281,
-  "hi": 2008.5743457031258,
+  "lo": 1883.5719604492188,
+  "hi": 2010.5917163085937,
   "nodata": 0,
   "lat_edges": [
    6.5,
@@ -37,6 +37,56 @@
   ]
  },
  "sites": {
+  "jawaharnagar": {
+   "name": "Jawaharnagar landfill, Hyderabad",
+   "pixels": 15,
+   "method": null,
+   "xch4_ppb": 1943.498779296875,
+   "enhancement_ppb": -2.1678466796875,
+   "wind_ms": 3.899282455444336,
+   "wind_to_deg": 299.4146423339844,
+   "time_utc": "2026-12-25T08:43:29"
+  },
+  "pirana": {
+   "name": "Pirana landfill, Ahmedabad",
+   "pixels": 22,
+   "method": null,
+   "xch4_ppb": 2020.5811767578125,
+   "enhancement_ppb": 36.3001708984375,
+   "wind_ms": 1.7282379865646362,
+   "wind_to_deg": 112.73249053955078,
+   "time_utc": "2026-12-25T08:45:12"
+  },
+  "khajod": {
+   "name": "Khajod landfill, Surat",
+   "pixels": 3,
+   "method": null,
+   "xch4_ppb": 1953.8314208984375,
+   "enhancement_ppb": -25.0496826171875,
+   "wind_ms": 1.9137860536575317,
+   "wind_to_deg": 146.509521484375,
+   "time_utc": "2026-12-25T08:44:40"
+  },
+  "deonar": {
+   "name": "Deonar/Mumbai landfill",
+   "pixels": 11,
+   "method": null,
+   "xch4_ppb": 2025.9156494140625,
+   "enhancement_ppb": 40.1500244140625,
+   "wind_ms": 1.7393648624420166,
+   "wind_to_deg": 62.60330581665039,
+   "time_utc": "2026-12-25T08:44:07"
+  },
+  "ghazipur": {
+   "name": "Ghazipur landfill, Delhi",
+   "pixels": 13,
+   "method": null,
+   "xch4_ppb": 1955.4329833984375,
+   "enhancement_ppb": 5.91748046875,
+   "wind_ms": 2.01545786857605,
+   "wind_to_deg": 301.32977294921875,
+   "time_utc": "2026-12-25T08:46:39"
+  },
   "c01": {
    "name": "near Dhaka",
    "pixels": 17,
@@ -47,13 +97,23 @@
    "wind_to_deg": 140.97767639160156,
    "time_utc": "2026-12-25T07:04:28"
   },
+  "c02": {
+   "name": "near Lahore",
+   "pixels": 3,
+   "method": null,
+   "xch4_ppb": 2022.1763916015625,
+   "enhancement_ppb": null,
+   "wind_ms": 2.2193336486816406,
+   "wind_to_deg": 290.608642578125,
+   "time_utc": "2026-12-25T08:47:35"
+  },
   "c03": {
    "name": "38 km from Dibrugarh",
    "pixels": 54,
    "method": {
-    "rate_kg_h_gamma1": -3615.7071859807374,
-    "single_pass_sigma_kg_h": 67123.98830558869,
-    "z_single": -0.05386609582136073,
+    "rate_kg_h_gamma1": -3615.707185980936,
+    "single_pass_sigma_kg_h": 67123.98830558914,
+    "z_single": -0.05386609582136333,
     "wind_ms": 1.0686472759694752,
     "orbits": [
      "47668"
@@ -62,8 +122,84 @@
    "xch4_ppb": 1949.4161376953125,
    "enhancement_ppb": 14.1435546875,
    "wind_ms": 1.074122428894043,
-   "wind_to_deg": 224.794189453125,
+   "wind_to_deg": 224.79417419433594,
    "time_utc": "2026-12-25T07:05:01"
+  },
+  "c04": {
+   "name": "near Ghaziabad",
+   "pixels": 14,
+   "method": null,
+   "xch4_ppb": 1954.1849365234375,
+   "enhancement_ppb": 4.598876953125,
+   "wind_ms": 2.0730175971984863,
+   "wind_to_deg": 301.65618896484375,
+   "time_utc": "2026-12-25T08:46:39"
+  },
+  "c05": {
+   "name": "133 km from Bhuj",
+   "pixels": 11,
+   "method": null,
+   "xch4_ppb": 1967.7684326171875,
+   "enhancement_ppb": 9.1575927734375,
+   "wind_ms": 3.9110848903656006,
+   "wind_to_deg": 175.44374084472656,
+   "time_utc": "2026-12-25T08:45:41"
+  },
+  "c08": {
+   "name": "near Dera Ghazi Khan",
+   "pixels": 35,
+   "method": {
+    "rate_kg_h_gamma1": 23768.66120875136,
+    "single_pass_sigma_kg_h": 66873.50875359231,
+    "z_single": 0.35542715870242947,
+    "wind_ms": 2.627206107271923,
+    "orbits": [
+     "47669"
+    ]
+   },
+   "xch4_ppb": 1940.6522216796875,
+   "enhancement_ppb": -12.1339111328125,
+   "wind_ms": 2.6272060871124268,
+   "wind_to_deg": 207.450439453125,
+   "time_utc": "2026-12-25T08:47:16"
+  },
+  "c10": {
+   "name": "near Lucknow",
+   "pixels": 4,
+   "method": null,
+   "xch4_ppb": 1953.815673828125,
+   "enhancement_ppb": 7.0548095703125,
+   "wind_ms": 0.4866724908351898,
+   "wind_to_deg": 307.42529296875,
+   "time_utc": "2026-12-25T08:46:08"
+  },
+  "c11": {
+   "name": "55 km from Hosapete",
+   "pixels": 24,
+   "method": null,
+   "xch4_ppb": 1948.7396240234375,
+   "enhancement_ppb": -3.1270751953125,
+   "wind_ms": 2.6095030307769775,
+   "wind_to_deg": 283.8046569824219,
+   "time_utc": "2026-12-25T08:43:07"
+  },
+  "c12": {
+   "name": "187 km from Bhuj",
+   "pixels": 39,
+   "method": {
+    "rate_kg_h_gamma1": -4015.128697047908,
+    "single_pass_sigma_kg_h": 86835.29821211426,
+    "z_single": -0.04623843966355797,
+    "wind_ms": 1.9115918673421533,
+    "orbits": [
+     "47669"
+    ]
+   },
+   "xch4_ppb": 1967.705078125,
+   "enhancement_ppb": 0.6456298828125,
+   "wind_ms": 1.91159188747406,
+   "wind_to_deg": 144.63320922851562,
+   "time_utc": "2026-12-25T08:45:39"
   },
   "c13": {
    "name": "40 km from Phyarpon",
@@ -75,13 +211,31 @@
    "wind_to_deg": 189.7989959716797,
    "time_utc": "2026-12-25T07:02:08"
   },
+  "c15": {
+   "name": "127 km from Dera Ghazi Khan",
+   "pixels": 50,
+   "method": {
+    "rate_kg_h_gamma1": 3754.9545021071317,
+    "single_pass_sigma_kg_h": 146129.02292696675,
+    "z_single": 0.025696158277769405,
+    "wind_ms": 1.8440865733020695,
+    "orbits": [
+     "47669"
+    ]
+   },
+   "xch4_ppb": 1935.0048828125,
+   "enhancement_ppb": -4.490234375,
+   "wind_ms": 1.8460919857025146,
+   "wind_to_deg": 48.96792984008789,
+   "time_utc": "2026-12-25T08:47:08"
+  },
   "c17": {
    "name": "43 km from Guwahati",
    "pixels": 33,
    "method": {
     "rate_kg_h_gamma1": 18432.614740456273,
-    "single_pass_sigma_kg_h": 108991.57150613714,
-    "z_single": 0.16911963453447737,
+    "single_pass_sigma_kg_h": 108991.57150613784,
+    "z_single": 0.1691196345344763,
     "wind_ms": 2.2685788617486042,
     "orbits": [
      "47668"
@@ -92,6 +246,34 @@
    "wind_ms": 2.2685787677764893,
    "wind_to_deg": 240.66807556152344,
    "time_utc": "2026-12-25T07:05:01"
+  },
+  "c19": {
+   "name": "near Ahmedabad",
+   "pixels": 22,
+   "method": null,
+   "xch4_ppb": 2017.9718017578125,
+   "enhancement_ppb": 33.5517578125,
+   "wind_ms": 1.7098932266235352,
+   "wind_to_deg": 118.0246810913086,
+   "time_utc": "2026-12-25T08:45:11"
+  },
+  "c20": {
+   "name": "48 km from Sadiqabad",
+   "pixels": 63,
+   "method": {
+    "rate_kg_h_gamma1": 12506.052260102568,
+    "single_pass_sigma_kg_h": 28478.019068355556,
+    "z_single": 0.43914754850344023,
+    "wind_ms": 1.4572525125425455,
+    "orbits": [
+     "47669"
+    ]
+   },
+   "xch4_ppb": 1966.6309814453125,
+   "enhancement_ppb": 13.6533203125,
+   "wind_ms": 1.4572525024414062,
+   "wind_to_deg": 205.2647247314453,
+   "time_utc": "2026-12-25T08:46:40"
   },
   "c21": {
    "name": "81 km from Nawabganj",
@@ -123,6 +305,34 @@
    "wind_to_deg": 163.1883087158203,
    "time_utc": "2026-12-25T07:02:52"
   },
+  "c28": {
+   "name": "near Hyderabad",
+   "pixels": 16,
+   "method": null,
+   "xch4_ppb": 1944.2158203125,
+   "enhancement_ppb": -1.925048828125,
+   "wind_ms": 3.875629186630249,
+   "wind_to_deg": 299.41070556640625,
+   "time_utc": "2026-12-25T08:43:29"
+  },
+  "c30": {
+   "name": "129 km from Rajkot",
+   "pixels": 44,
+   "method": {
+    "rate_kg_h_gamma1": 22170.628336390168,
+    "single_pass_sigma_kg_h": 70134.65794511512,
+    "z_single": 0.3161151559866466,
+    "wind_ms": 3.5357148394781692,
+    "orbits": [
+     "47669"
+    ]
+   },
+   "xch4_ppb": 1977.1239013671875,
+   "enhancement_ppb": 8.1939697265625,
+   "wind_ms": 3.5381078720092773,
+   "wind_to_deg": 157.55416870117188,
+   "time_utc": "2026-12-25T08:45:24"
+  },
   "c32": {
    "name": "near Dhaka",
    "pixels": 17,
@@ -133,6 +343,62 @@
    "wind_to_deg": 140.97767639160156,
    "time_utc": "2026-12-25T07:04:28"
   },
+  "c33": {
+   "name": "near Mumbai",
+   "pixels": 5,
+   "method": null,
+   "xch4_ppb": 1993.626220703125,
+   "enhancement_ppb": 11.3033447265625,
+   "wind_ms": 2.3892760276794434,
+   "wind_to_deg": 92.02649688720703,
+   "time_utc": "2026-12-25T08:44:06"
+  },
+  "c37": {
+   "name": "60 km from Bhuj",
+   "pixels": 34,
+   "method": {
+    "rate_kg_h_gamma1": -7013.845280638132,
+    "single_pass_sigma_kg_h": 75617.6921652658,
+    "z_single": -0.09275402461779796,
+    "wind_ms": 3.110192876536242,
+    "orbits": [
+     "47669"
+    ]
+   },
+   "xch4_ppb": 1950.19091796875,
+   "enhancement_ppb": -11.2906494140625,
+   "wind_ms": 3.103471517562866,
+   "wind_to_deg": 161.33932495117188,
+   "time_utc": "2026-12-25T08:45:31"
+  },
+  "c38": {
+   "name": "59 km from Zhob",
+   "pixels": 14,
+   "method": null,
+   "xch4_ppb": 1922.1427001953125,
+   "enhancement_ppb": -13.3121337890625,
+   "wind_ms": 1.4353522062301636,
+   "wind_to_deg": 12.758951187133789,
+   "time_utc": "2026-12-25T08:47:28"
+  },
+  "c39": {
+   "name": "187 km from Bhuj",
+   "pixels": 56,
+   "method": {
+    "rate_kg_h_gamma1": 7476.004409239285,
+    "single_pass_sigma_kg_h": 72442.81598529496,
+    "z_single": 0.10319869965790433,
+    "wind_ms": 1.8203185379060371,
+    "orbits": [
+     "47669"
+    ]
+   },
+   "xch4_ppb": 1964.4576416015625,
+   "enhancement_ppb": -2.119384765625,
+   "wind_ms": 1.8176409006118774,
+   "wind_to_deg": 139.08311462402344,
+   "time_utc": "2026-12-25T08:45:41"
+  },
   "c40": {
    "name": "64 km from Bhagalpur",
    "pixels": 1,
@@ -140,8 +406,92 @@
    "xch4_ppb": 1989.1566162109375,
    "enhancement_ppb": 22.46630859375,
    "wind_ms": 0.6653391718864441,
-   "wind_to_deg": 145.6921844482422,
+   "wind_to_deg": 145.69219970703125,
    "time_utc": "2026-12-25T07:05:22"
+  },
+  "c42": {
+   "name": "97 km from Dera Ghazi Khan",
+   "pixels": 23,
+   "method": null,
+   "xch4_ppb": 1925.0064697265625,
+   "enhancement_ppb": -14.1065673828125,
+   "wind_ms": 1.0420435667037964,
+   "wind_to_deg": 39.38479995727539,
+   "time_utc": "2026-12-25T08:47:18"
+  },
+  "c44": {
+   "name": "100 km from Bhuj",
+   "pixels": 5,
+   "method": null,
+   "xch4_ppb": 1965.65234375,
+   "enhancement_ppb": 7.3837890625,
+   "wind_ms": 3.1415295600891113,
+   "wind_to_deg": 171.1656036376953,
+   "time_utc": "2026-12-25T08:45:42"
+  },
+  "c46": {
+   "name": "133 km from Dera Ghazi Khan",
+   "pixels": 55,
+   "method": {
+    "rate_kg_h_gamma1": 3197.901818217382,
+    "single_pass_sigma_kg_h": 89626.27125766523,
+    "z_single": 0.03568040679750898,
+    "wind_ms": 1.8356761619691517,
+    "orbits": [
+     "47669"
+    ]
+   },
+   "xch4_ppb": 1934.93115234375,
+   "enhancement_ppb": -4.622802734375,
+   "wind_ms": 1.8356761932373047,
+   "wind_to_deg": 59.0909423828125,
+   "time_utc": "2026-12-25T08:47:06"
+  },
+  "c53": {
+   "name": "31 km from Hyderabad",
+   "pixels": 30,
+   "method": {
+    "rate_kg_h_gamma1": 6449.799737888188,
+    "single_pass_sigma_kg_h": 206292.60989800122,
+    "z_single": 0.03126529709948025,
+    "wind_ms": 2.614654103366162,
+    "orbits": [
+     "47669"
+    ]
+   },
+   "xch4_ppb": 1963.7220458984375,
+   "enhancement_ppb": 2.99658203125,
+   "wind_ms": 2.614654064178467,
+   "wind_to_deg": 172.9424285888672,
+   "time_utc": "2026-12-25T08:46:03"
+  },
+  "c54": {
+   "name": "38 km from Hyderabad",
+   "pixels": 33,
+   "method": {
+    "rate_kg_h_gamma1": -4256.534420013613,
+    "single_pass_sigma_kg_h": 149664.93547635636,
+    "z_single": -0.028440425317164876,
+    "wind_ms": 2.697277845669065,
+    "orbits": [
+     "47669"
+    ]
+   },
+   "xch4_ppb": 1964.7081298828125,
+   "enhancement_ppb": 4.04931640625,
+   "wind_ms": 2.697277784347534,
+   "wind_to_deg": 172.8457489013672,
+   "time_utc": "2026-12-25T08:46:01"
+  },
+  "c59": {
+   "name": "90 km from Bhuj",
+   "pixels": 5,
+   "method": null,
+   "xch4_ppb": 1963.0533447265625,
+   "enhancement_ppb": 4.9945068359375,
+   "wind_ms": 3.524843215942383,
+   "wind_to_deg": 171.62977600097656,
+   "time_utc": "2026-12-25T08:45:40"
   }
  },
  "log": [
@@ -326,6 +676,11 @@
    "integrity": "verified"
   },
   {
+   "key": "NRTI/L2__CH4___/2026/12/25/S5P_NRTI_L2__CH4____20261225T081310_20261225T081810_47669_03_030000_20261225T091624.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
    "key": "NRTI/L2__CH4___/2026/12/25/S5P_NRTI_L2__CH4____20261225T081810_20261225T082310_47669_03_030000_20261225T091438.nc",
    "pixels": 0,
    "integrity": "verified"
@@ -336,18 +691,128 @@
    "integrity": "verified"
   },
   {
+   "key": "NRTI/L2__CH4___/2026/12/25/S5P_NRTI_L2__CH4____20261225T084310_20261225T084810_47669_03_030000_20261225T091837.nc",
+   "pixels": 11735,
+   "integrity": "verified"
+  },
+  {
    "key": "NRTI/L2__CH4___/2026/12/25/S5P_NRTI_L2__CH4____20261225T084810_20261225T085310_47669_03_030000_20261225T093925.nc",
    "pixels": 2,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/25/S5P_NRTI_L2__CH4____20261225T085310_20261225T085810_47669_03_030000_20261225T104719.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/25/S5P_NRTI_L2__CH4____20261225T085810_20261225T090310_47669_03_030000_20261225T104312.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/25/S5P_NRTI_L2__CH4____20261225T094310_20261225T094810_47670_03_030000_20261225T104624.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/25/S5P_NRTI_L2__CH4____20261225T094810_20261225T095310_47670_03_030000_20261225T104937.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/25/S5P_NRTI_L2__CH4____20261225T095310_20261225T095810_47670_03_030000_20261225T105553.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/25/S5P_NRTI_L2__CH4____20261225T095810_20261225T100310_47670_03_030000_20261225T105518.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/25/S5P_NRTI_L2__CH4____20261225T100310_20261225T100810_47670_03_030000_20261225T105454.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/25/S5P_NRTI_L2__CH4____20261225T100810_20261225T101310_47670_03_030000_20261225T105541.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/25/S5P_NRTI_L2__CH4____20261225T101310_20261225T101810_47670_03_030000_20261225T105706.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/25/S5P_NRTI_L2__CH4____20261225T101810_20261225T102310_47670_03_030000_20261225T105808.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/25/S5P_NRTI_L2__CH4____20261225T102310_20261225T102810_47670_03_030000_20261225T111208.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/25/S5P_NRTI_L2__CH4____20261225T102810_20261225T103310_47670_03_030000_20261225T111633.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/25/S5P_NRTI_L2__CH4____20261225T103310_20261225T103810_47670_03_030000_20261225T123834.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/25/S5P_NRTI_L2__CH4____20261225T103810_20261225T104310_47670_03_030000_20261225T123502.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/25/S5P_NRTI_L2__CH4____20261225T104310_20261225T104810_47670_03_030000_20261225T123140.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/25/S5P_NRTI_L2__CH4____20261225T112310_20261225T112810_47671_03_030000_20261225T123556.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/25/S5P_NRTI_L2__CH4____20261225T112810_20261225T113310_47671_03_030000_20261225T123847.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/25/S5P_NRTI_L2__CH4____20261225T113310_20261225T113810_47671_03_030000_20261225T124608.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/25/S5P_NRTI_L2__CH4____20261225T113810_20261225T114310_47671_03_030000_20261225T124655.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/25/S5P_NRTI_L2__CH4____20261225T114310_20261225T114810_47671_03_030000_20261225T124618.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/25/S5P_NRTI_L2__CH4____20261225T114810_20261225T115310_47671_03_030000_20261225T124715.nc",
+   "pixels": 0,
    "integrity": "verified"
   }
  ],
  "integrity": {
-  "verified": 39,
+  "verified": 62,
   "unverifiable": 0,
   "mismatch": 0,
   "download_failed": 0,
   "policy": "each granule's MD5 is checked against the Copernicus Data Space catalogue; mismatches are rejected, unverifiable granules are accepted only when the mirror ETag matches"
  },
- "processed_utc": "2026-12-25T10:34:39",
+ "processed_utc": "2026-12-25T18:46:00",
  "source": "Copernicus Sentinel-5P TROPOMI NRTI L2 CH4, s3://meeo-s5p (public mirror)"
 }
