@@ -1,15 +1,16 @@
 {
  "stream": "NRTI",
  "day": "2026-12-25",
- "granules": 34,
+ "granules": 39,
  "orbits": [
-  "47668"
+  "47668",
+  "47669"
  ],
- "pixels": 2243,
+ "pixels": 2276,
  "sensing_start": "2026-12-25 07:02:02",
- "sensing_end": "2026-12-25 07:08:13",
- "mean_xch4_ppb": 1934.8348388671875,
- "observed_cells": 1434,
+ "sensing_end": "2026-12-25 08:48:07",
+ "mean_xch4_ppb": 1934.51318359375,
+ "observed_cells": 1460,
  "method_steps": [
   "qa >= 0.5",
   "Copernicus checksum",
@@ -23,8 +24,8 @@
  ],
  "texture": {
   "file": "latest.png",
-  "lo": 1866.9146423339844,
-  "hi": 2010.8482031250007,
+  "lo": 1867.1645812988281,
+  "hi": 2008.5743457031258,
   "nodata": 0,
   "lat_edges": [
    6.5,
@@ -50,9 +51,9 @@
    "name": "38 km from Dibrugarh",
    "pixels": 54,
    "method": {
-    "rate_kg_h_gamma1": -3615.707185980936,
+    "rate_kg_h_gamma1": -3615.7071859807374,
     "single_pass_sigma_kg_h": 67123.98830558869,
-    "z_single": -0.05386609582136369,
+    "z_single": -0.05386609582136073,
     "wind_ms": 1.0686472759694752,
     "orbits": [
      "47668"
@@ -61,7 +62,7 @@
    "xch4_ppb": 1949.4161376953125,
    "enhancement_ppb": 14.1435546875,
    "wind_ms": 1.074122428894043,
-   "wind_to_deg": 224.79417419433594,
+   "wind_to_deg": 224.794189453125,
    "time_utc": "2026-12-25T07:05:01"
   },
   "c13": {
@@ -139,7 +140,7 @@
    "xch4_ppb": 1989.1566162109375,
    "enhancement_ppb": 22.46630859375,
    "wind_ms": 0.6653391718864441,
-   "wind_to_deg": 145.69219970703125,
+   "wind_to_deg": 145.6921844482422,
    "time_utc": "2026-12-25T07:05:22"
   }
  },
@@ -310,18 +311,43 @@
    "integrity": "verified"
   },
   {
+   "key": "NRTI/L2__CH4___/2026/12/25/S5P_NRTI_L2__CH4____20261225T070810_20261225T071310_47668_03_030000_20261225T075918.nc",
+   "pixels": 31,
+   "integrity": "verified"
+  },
+  {
    "key": "NRTI/L2__CH4___/2026/12/25/S5P_NRTI_L2__CH4____20261225T071310_20261225T071810_47668_03_030000_20261225T090135.nc",
    "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/25/S5P_NRTI_L2__CH4____20261225T080810_20261225T081310_47669_03_030000_20261225T091004.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/25/S5P_NRTI_L2__CH4____20261225T081810_20261225T082310_47669_03_030000_20261225T091438.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/25/S5P_NRTI_L2__CH4____20261225T083310_20261225T083810_47669_03_030000_20261225T091718.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/25/S5P_NRTI_L2__CH4____20261225T084810_20261225T085310_47669_03_030000_20261225T093925.nc",
+   "pixels": 2,
    "integrity": "verified"
   }
  ],
  "integrity": {
-  "verified": 34,
+  "verified": 39,
   "unverifiable": 0,
   "mismatch": 0,
   "download_failed": 0,
   "policy": "each granule's MD5 is checked against the Copernicus Data Space catalogue; mismatches are rejected, unverifiable granules are accepted only when the mirror ETag matches"
  },
- "processed_utc": "2026-12-25T09:29:08",
+ "processed_utc": "2026-12-25T10:34:39",
  "source": "Copernicus Sentinel-5P TROPOMI NRTI L2 CH4, s3://meeo-s5p (public mirror)"
 }
