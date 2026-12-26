@@ -133,7 +133,7 @@ first/last overpass, wind, the stack image, z/p/q, calibrated t/h (16/50/84%), a
 Tiers: confirmed (q <= 0.05), detected (z >= 3), tentative (2 <= z < 3), not detected (upper limit).
 
 <!-- R6-TABLE -->
-Generated 2026-12-25T12:51 UTC from TROPOMI 2023-01-01..2026-12-22, 21,960,782 pixels, 64 sites tested: 11 confirmed, 14 at z >= 3.
+Generated 2026-12-26T11:59 UTC from TROPOMI 2023-01-01..2026-12-23, 21,966,721 pixels, 64 sites tested: 11 confirmed, 14 at z >= 3.
 
 | # | Site | Tier | t CH4/h [68%] | z | q (BY) | Sector | t CO2e20 per INR lakh |
 |---|---|---|---|---|---|---|---|
@@ -156,13 +156,13 @@ Generated 2026-12-25T12:51 UTC from TROPOMI 2023-01-01..2026-12-22, 21,960,782 p
 | 17 | near Lucknow | tentative | 13.7 [7.9, 19.8] | 2.6 | 0.176 | landfill | 533 |
 | 18 | 98 km from Burhanpur | tentative | 7.3 [3.6, 10.9] | 2.4 | 0.217 | landfill | 501 |
 | 19 | 58 km from Panaji | tentative | 21.7 [11.2, 31.9] | 2.4 | 0.218 | unattributed | 492 |
-| 20 | 60 km from Bhuj | tentative | 13.4 [4.6, 22.0] | 2.4 | 0.221 | unattributed | 474 |
+| 20 | 60 km from Bhuj | tentative | 13.4 [4.6, 22.0] | 2.4 | 0.219 | unattributed | 475 |
 | 21 | 133 km from Bhuj | tentative | 27.5 [14.5, 41.4] | 2.3 | 0.247 | unattributed | 474 |
 | 22 | 26 km from Shwebo | tentative | 9.3 [4.7, 14.1] | 2.3 | 0.266 | unattributed | 450 |
 | 23 | 64 km from Bhagalpur | tentative | 11.6 [5.5, 17.6] | 2.1 | 0.325 | unattributed | 431 |
 | 24 | near Shivamogga | tentative | 21.8 [11.5, 32.5] | 2.2 | 0.300 | unattributed | 429 |
 | 25 | 81 km from Nawabganj | tentative | 12.9 [6.0, 20.2] | 2.0 | 0.352 | unattributed | 399 |
-| 26 | 64 km from Hoshiarpur | tentative | 6.2 [1.9, 10.6] | 2.0 | 0.400 | unattributed | 376 |
+| 26 | 64 km from Hoshiarpur | tentative | 6.2 [1.9, 10.6] | 2.0 | 0.397 | unattributed | 378 |
 | 27 | near Hosapete | tentative | 12.3 [5.9, 19.1] | 2.0 | 0.352 | coal | 232 |
 | 28 | 65 km from Ranchi | not detected | < 27.9 | 2.0 | 0.352 | coal | - |
 | 29 | 105 km from Pune | not detected | < 29.3 | 1.4 | 0.657 | unattributed | - |
@@ -194,7 +194,7 @@ Generated 2026-12-25T12:51 UTC from TROPOMI 2023-01-01..2026-12-22, 21,960,782 p
 | 55 | 38 km from Hyderabad | not detected | < 15.5 | 0.7 | 1.000 | unattributed | - |
 | 56 | 55 km from Hosapete | not detected | < 11.3 | 1.0 | 1.000 | unattributed | - |
 | 57 | 59 km from Mandya | not detected | < 12.1 | 0.2 | 1.000 | unattributed | - |
-| 58 | near Aligarh | not detected | < 8.1 | 0.2 | 1.000 | unattributed | - |
+| 58 | near Aligarh | not detected | < 8.2 | 0.2 | 1.000 | unattributed | - |
 | 59 | near Myingyan | not detected | < 4.0 | 0.3 | 1.000 | oil_gas | - |
 | 60 | Korba coalfield, Chhattisgarh | not detected | < -3.4 | -1.7 | 1.000 | coal | - |
 | 61 | near Pyay | not detected | < 3.7 | -0.4 | 1.000 | unattributed | - |
