@@ -1,15 +1,16 @@
 {
  "stream": "NRTI",
  "day": "2026-12-26",
- "granules": 30,
+ "granules": 37,
  "orbits": [
-  "47682"
+  "47682",
+  "47683"
  ],
- "pixels": 690,
+ "pixels": 1173,
  "sensing_start": "2026-12-26 06:43:32",
- "sensing_end": "2026-12-26 06:48:16",
- "mean_xch4_ppb": 1936.339111328125,
- "observed_cells": 500,
+ "sensing_end": "2026-12-26 08:23:15",
+ "mean_xch4_ppb": 1926.0654296875,
+ "observed_cells": 848,
  "method_steps": [
   "qa >= 0.5",
   "Copernicus checksum",
@@ -23,8 +24,8 @@
  ],
  "texture": {
   "file": "latest.png",
-  "lo": 1896.3805249023437,
-  "hi": 2093.0007373046874,
+  "lo": 1876.7923474121094,
+  "hi": 2042.3695849609355,
   "nodata": 0,
   "lat_edges": [
    6.5,
@@ -265,15 +266,50 @@
    "key": "NRTI/L2__CH4___/2026/12/26/S5P_NRTI_L2__CH4____20261226T064310_20261226T064810_47682_03_030000_20261226T074401.nc",
    "pixels": 690,
    "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/26/S5P_NRTI_L2__CH4____20261226T064810_20261226T065310_47682_03_030000_20261226T074608.nc",
+   "pixels": 410,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/26/S5P_NRTI_L2__CH4____20261226T065310_20261226T065810_47682_03_030000_20261226T084816.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/26/S5P_NRTI_L2__CH4____20261226T065810_20261226T070310_47682_03_030000_20261226T084404.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/26/S5P_NRTI_L2__CH4____20261226T074310_20261226T074810_47683_03_030000_20261226T084750.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/26/S5P_NRTI_L2__CH4____20261226T080310_20261226T080810_47683_03_030000_20261226T085728.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/26/S5P_NRTI_L2__CH4____20261226T080810_20261226T081310_47683_03_030000_20261226T085928.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/26/S5P_NRTI_L2__CH4____20261226T081810_20261226T082310_47683_03_030000_20261226T090838.nc",
+   "pixels": 73,
+   "integrity": "verified"
   }
  ],
  "integrity": {
-  "verified": 30,
+  "verified": 37,
   "unverifiable": 0,
   "mismatch": 0,
   "download_failed": 0,
   "policy": "each granule's MD5 is checked against the Copernicus Data Space catalogue; mismatches are rejected, unverifiable granules are accepted only when the mirror ETag matches"
  },
- "processed_utc": "2026-12-26T09:01:23",
+ "processed_utc": "2026-12-26T10:00:00",
  "source": "Copernicus Sentinel-5P TROPOMI NRTI L2 CH4, s3://meeo-s5p (public mirror)"
 }
