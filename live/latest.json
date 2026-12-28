@@ -1,10 +1,82 @@
 {
  "stream": "NRTI",
  "day": "2026-12-28",
- "granules": 10,
- "pixels": 0,
- "orbits": [],
- "note": "no qa>=0.5 pixels over India (cloud/monsoon)",
+ "granules": 25,
+ "orbits": [
+  "47712"
+ ],
+ "pixels": 388,
+ "sensing_start": "2026-12-28 09:29:01",
+ "sensing_end": "2026-12-28 09:32:14",
+ "mean_xch4_ppb": 1938.3126220703125,
+ "observed_cells": 276,
+ "method_steps": [
+  "qa >= 0.5",
+  "Copernicus checksum",
+  "plane background (60-140 km)",
+  "ABD albedo/aerosol correction",
+  "wind rotation",
+  "footprint drizzle",
+  "noise weight",
+  "KPW phase weight",
+  "flux divergence (20 km)"
+ ],
+ "texture": {
+  "file": "latest.png",
+  "lo": 1881.2366943359375,
+  "hi": 1973.2518005371094,
+  "nodata": 0,
+  "lat_edges": [
+   6.5,
+   37.5
+  ],
+  "lon_edges": [
+   68.0,
+   97.5
+  ]
+ },
+ "sites": {
+  "c15": {
+   "name": "127 km from Dera Ghazi Khan",
+   "pixels": 6,
+   "method": null,
+   "xch4_ppb": 1913.8121337890625,
+   "enhancement_ppb": -17.4390869140625,
+   "wind_ms": 1.090804100036621,
+   "wind_to_deg": 152.0365753173828,
+   "time_utc": "2026-12-28T09:31:25"
+  },
+  "c20": {
+   "name": "48 km from Sadiqabad",
+   "pixels": 10,
+   "method": null,
+   "xch4_ppb": 1962.790771484375,
+   "enhancement_ppb": 21.7843017578125,
+   "wind_ms": 1.4063588380813599,
+   "wind_to_deg": 209.51368713378906,
+   "time_utc": "2026-12-28T09:30:57"
+  },
+  "c42": {
+   "name": "97 km from Dera Ghazi Khan",
+   "pixels": 1,
+   "method": null,
+   "xch4_ppb": 1913.0579833984375,
+   "enhancement_ppb": -0.1353759765625,
+   "wind_ms": 2.295090913772583,
+   "wind_to_deg": 113.36040496826172,
+   "time_utc": "2026-12-28T09:31:42"
+  },
+  "c46": {
+   "name": "133 km from Dera Ghazi Khan",
+   "pixels": 6,
+   "method": null,
+   "xch4_ppb": 1915.9747314453125,
+   "enhancement_ppb": -16.7181396484375,
+   "wind_ms": 0.9465339183807373,
+   "wind_to_deg": 148.53372192382812,
+   "time_utc": "2026-12-28T09:31:24"
+  }
+ },
  "log": [
   {
    "key": "NRTI/L2__CH4___/2026/12/28/S5P_NRTI_L2__CH4____20261228T075810_20261228T080310_47711_03_030000_20261228T094941.nc",
@@ -32,6 +104,11 @@
    "integrity": "verified"
   },
   {
+   "key": "NRTI/L2__CH4___/2026/12/28/S5P_NRTI_L2__CH4____20261228T085810_20261228T090310_47712_03_030000_20261228T100059.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
    "key": "NRTI/L2__CH4___/2026/12/28/S5P_NRTI_L2__CH4____20261228T090310_20261228T090810_47712_03_030000_20261228T095851.nc",
    "pixels": 0,
    "integrity": "verified"
@@ -52,18 +129,88 @@
    "integrity": "verified"
   },
   {
+   "key": "NRTI/L2__CH4___/2026/12/28/S5P_NRTI_L2__CH4____20261228T092810_20261228T093310_47712_03_030000_20261228T101714.nc",
+   "pixels": 388,
+   "integrity": "verified"
+  },
+  {
    "key": "NRTI/L2__CH4___/2026/12/28/S5P_NRTI_L2__CH4____20261228T093310_20261228T093810_47712_03_030000_20261228T102348.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/28/S5P_NRTI_L2__CH4____20261228T093810_20261228T094310_47712_03_030000_20261228T114100.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/28/S5P_NRTI_L2__CH4____20261228T094310_20261228T094810_47712_03_030000_20261228T113655.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/28/S5P_NRTI_L2__CH4____20261228T102810_20261228T103310_47713_03_030000_20261228T113943.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/28/S5P_NRTI_L2__CH4____20261228T103310_20261228T103810_47713_03_030000_20261228T114349.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/28/S5P_NRTI_L2__CH4____20261228T103810_20261228T104310_47713_03_030000_20261228T115026.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/28/S5P_NRTI_L2__CH4____20261228T104310_20261228T104810_47713_03_030000_20261228T114843.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/28/S5P_NRTI_L2__CH4____20261228T104810_20261228T105310_47713_03_030000_20261228T114820.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/28/S5P_NRTI_L2__CH4____20261228T105310_20261228T105810_47713_03_030000_20261228T114956.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/28/S5P_NRTI_L2__CH4____20261228T105810_20261228T110310_47713_03_030000_20261228T115115.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/28/S5P_NRTI_L2__CH4____20261228T110310_20261228T110810_47713_03_030000_20261228T115319.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/28/S5P_NRTI_L2__CH4____20261228T110810_20261228T111310_47713_03_030000_20261228T120923.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/28/S5P_NRTI_L2__CH4____20261228T111310_20261228T111810_47713_03_030000_20261228T121623.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/28/S5P_NRTI_L2__CH4____20261228T111810_20261228T112310_47713_03_030000_20261228T121818.nc",
    "pixels": 0,
    "integrity": "verified"
   }
  ],
  "integrity": {
-  "verified": 10,
+  "verified": 25,
   "unverifiable": 0,
   "mismatch": 0,
   "download_failed": 0,
   "policy": "each granule's MD5 is checked against the Copernicus Data Space catalogue; mismatches are rejected, unverifiable granules are accepted only when the mirror ETag matches"
  },
- "processed_utc": "2026-12-28T11:30:28",
+ "processed_utc": "2026-12-28T22:29:25",
  "source": "Copernicus Sentinel-5P TROPOMI NRTI L2 CH4, s3://meeo-s5p (public mirror)"
 }
