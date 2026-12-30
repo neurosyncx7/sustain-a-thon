@@ -1,10 +1,327 @@
 {
  "stream": "NRTI",
  "day": "2026-12-30",
- "granules": 14,
- "pixels": 0,
- "orbits": [],
- "note": "no qa>=0.5 pixels over India (cloud/monsoon)",
+ "granules": 40,
+ "orbits": [
+  "47739",
+  "47740"
+ ],
+ "pixels": 3531,
+ "sensing_start": "2026-12-30 07:08:36",
+ "sensing_end": "2026-12-30 08:48:09",
+ "mean_xch4_ppb": 1949.781982421875,
+ "observed_cells": 2243,
+ "method_steps": [
+  "qa >= 0.5",
+  "Copernicus checksum",
+  "plane background (60-140 km)",
+  "ABD albedo/aerosol correction",
+  "wind rotation",
+  "footprint drizzle",
+  "noise weight",
+  "KPW phase weight",
+  "flux divergence (20 km)"
+ ],
+ "texture": {
+  "file": "latest.png",
+  "lo": 1879.405927734375,
+  "hi": 1998.202541503906,
+  "nodata": 0,
+  "lat_edges": [
+   6.5,
+   37.5
+  ],
+  "lon_edges": [
+   68.0,
+   97.5
+  ]
+ },
+ "sites": {
+  "jharia": {
+   "name": "Jharia coal field, Jharkhand",
+   "pixels": 23,
+   "method": {
+    "rate_kg_h_gamma1": 4408.08738567217,
+    "single_pass_sigma_kg_h": 55211.57283764935,
+    "z_single": 0.07983991687094719,
+    "wind_ms": 2.250612103745307,
+    "orbits": [
+     "47739"
+    ]
+   },
+   "xch4_ppb": 1962.2630615234375,
+   "enhancement_ppb": -2.2347412109375,
+   "wind_ms": 2.2506120204925537,
+   "wind_to_deg": 150.83900451660156,
+   "time_utc": "2026-12-30T07:11:17"
+  },
+  "c01": {
+   "name": "near Dhaka",
+   "pixels": 7,
+   "method": null,
+   "xch4_ppb": 2016.3597412109375,
+   "enhancement_ppb": 41.128173828125,
+   "wind_ms": 2.3057868480682373,
+   "wind_to_deg": 145.0295867919922,
+   "time_utc": "2026-12-30T07:10:51"
+  },
+  "c03": {
+   "name": "38 km from Dibrugarh",
+   "pixels": 36,
+   "method": {
+    "rate_kg_h_gamma1": -7816.478807969925,
+    "single_pass_sigma_kg_h": 67188.34204139342,
+    "z_single": -0.11633683121923659,
+    "wind_ms": 1.6014355863408714,
+    "orbits": [
+     "47739"
+    ]
+   },
+   "xch4_ppb": 1949.33984375,
+   "enhancement_ppb": -0.7818603515625,
+   "wind_ms": 1.6014355421066284,
+   "wind_to_deg": 198.6696014404297,
+   "time_utc": "2026-12-30T07:11:28"
+  },
+  "c09": {
+   "name": "near Dhanbad",
+   "pixels": 21,
+   "method": {
+    "rate_kg_h_gamma1": 793.405828732765,
+    "single_pass_sigma_kg_h": null,
+    "z_single": null,
+    "wind_ms": 2.2738510865359003,
+    "orbits": [
+     "47739"
+    ]
+   },
+   "xch4_ppb": 1962.88525390625,
+   "enhancement_ppb": -0.4757080078125,
+   "wind_ms": 2.273851156234741,
+   "wind_to_deg": 151.38885498046875,
+   "time_utc": "2026-12-30T07:11:17"
+  },
+  "c13": {
+   "name": "40 km from Phyarpon",
+   "pixels": 2,
+   "method": null,
+   "xch4_ppb": 1976.207763671875,
+   "enhancement_ppb": null,
+   "wind_ms": 1.0671534538269043,
+   "wind_to_deg": 199.24685668945312,
+   "time_utc": "2026-12-30T07:08:36"
+  },
+  "c17": {
+   "name": "43 km from Guwahati",
+   "pixels": 31,
+   "method": null,
+   "xch4_ppb": 1939.70263671875,
+   "enhancement_ppb": 1.29443359375,
+   "wind_ms": 0.9956889748573303,
+   "wind_to_deg": 125.25965118408203,
+   "time_utc": "2026-12-30T07:11:26"
+  },
+  "c18": {
+   "name": "near Nawabganj",
+   "pixels": 2,
+   "method": null,
+   "xch4_ppb": 1970.519287109375,
+   "enhancement_ppb": 1.8896484375,
+   "wind_ms": 2.2360503673553467,
+   "wind_to_deg": 115.65621185302734,
+   "time_utc": "2026-12-30T07:11:21"
+  },
+  "c21": {
+   "name": "81 km from Nawabganj",
+   "pixels": 16,
+   "method": null,
+   "xch4_ppb": 1963.4317626953125,
+   "enhancement_ppb": 2.3651123046875,
+   "wind_ms": 3.5019006729125977,
+   "wind_to_deg": 126.22867584228516,
+   "time_utc": "2026-12-30T07:11:22"
+  },
+  "c22": {
+   "name": "49 km from Taungoo",
+   "pixels": 58,
+   "method": {
+    "rate_kg_h_gamma1": -3671.7918143700163,
+    "single_pass_sigma_kg_h": 39291.30419178572,
+    "z_single": -0.0934504947060944,
+    "wind_ms": 1.6778979974261337,
+    "orbits": [
+     "47739"
+    ]
+   },
+   "xch4_ppb": 1954.933349609375,
+   "enhancement_ppb": -2.7755126953125,
+   "wind_ms": 1.6867021322250366,
+   "wind_to_deg": 163.98809814453125,
+   "time_utc": "2026-12-30T07:09:10"
+  },
+  "c24": {
+   "name": "near Pyay",
+   "pixels": 25,
+   "method": {
+    "rate_kg_h_gamma1": 5416.337915225028,
+    "single_pass_sigma_kg_h": 52080.4738043462,
+    "z_single": 0.10399939784674206,
+    "wind_ms": 3.6666178303276644,
+    "orbits": [
+     "47739"
+    ]
+   },
+   "xch4_ppb": 1957.4024658203125,
+   "enhancement_ppb": -2.8380126953125,
+   "wind_ms": 3.6666178703308105,
+   "wind_to_deg": 163.68666076660156,
+   "time_utc": "2026-12-30T07:09:12"
+  },
+  "c25": {
+   "name": "near Ranchi",
+   "pixels": 14,
+   "method": null,
+   "xch4_ppb": 1968.1788330078125,
+   "enhancement_ppb": 10.4156494140625,
+   "wind_ms": 2.9545135498046875,
+   "wind_to_deg": 152.6803436279297,
+   "time_utc": "2026-12-30T07:11:16"
+  },
+  "c26": {
+   "name": "26 km from Shwebo",
+   "pixels": 17,
+   "method": {
+    "rate_kg_h_gamma1": 16585.084444754135,
+    "single_pass_sigma_kg_h": 43899.20921969476,
+    "z_single": 0.3777991617514939,
+    "wind_ms": 3.0633560699662192,
+    "orbits": [
+     "47739"
+    ]
+   },
+   "xch4_ppb": 1947.3114013671875,
+   "enhancement_ppb": 6.51025390625,
+   "wind_ms": 3.0633561611175537,
+   "wind_to_deg": 164.83253479003906,
+   "time_utc": "2026-12-30T07:10:08"
+  },
+  "c29": {
+   "name": "65 km from Ranchi",
+   "pixels": 18,
+   "method": {
+    "rate_kg_h_gamma1": -9253.357317566384,
+    "single_pass_sigma_kg_h": 112080.60186216213,
+    "z_single": -0.08255984678728133,
+    "wind_ms": 4.436320621406598,
+    "orbits": [
+     "47739"
+    ]
+   },
+   "xch4_ppb": 1967.6668701171875,
+   "enhancement_ppb": 9.418701171875,
+   "wind_ms": 4.436320781707764,
+   "wind_to_deg": 139.44046020507812,
+   "time_utc": "2026-12-30T07:11:27"
+  },
+  "c32": {
+   "name": "near Dhaka",
+   "pixels": 13,
+   "method": null,
+   "xch4_ppb": 1992.3270263671875,
+   "enhancement_ppb": 17.412841796875,
+   "wind_ms": 2.3213086128234863,
+   "wind_to_deg": 143.9803466796875,
+   "time_utc": "2026-12-30T07:10:52"
+  },
+  "c43": {
+   "name": "82 km from Shwebo",
+   "pixels": 12,
+   "method": null,
+   "xch4_ppb": 1938.5467529296875,
+   "enhancement_ppb": -6.9097900390625,
+   "wind_ms": 2.687535047531128,
+   "wind_to_deg": 190.29811096191406,
+   "time_utc": "2026-12-30T07:10:21"
+  },
+  "c49": {
+   "name": "26 km from Ranchi",
+   "pixels": 17,
+   "method": null,
+   "xch4_ppb": 1967.399169921875,
+   "enhancement_ppb": 9.739013671875,
+   "wind_ms": 2.6588294506073,
+   "wind_to_deg": 157.86090087890625,
+   "time_utc": "2026-12-30T07:11:14"
+  },
+  "c51": {
+   "name": "120 km from Raurkela",
+   "pixels": 5,
+   "method": null,
+   "xch4_ppb": 1949.343505859375,
+   "enhancement_ppb": -0.723876953125,
+   "wind_ms": 2.7750699520111084,
+   "wind_to_deg": 129.59632873535156,
+   "time_utc": "2026-12-30T07:11:25"
+  },
+  "c52": {
+   "name": "near Nawabganj",
+   "pixels": 2,
+   "method": null,
+   "xch4_ppb": 1970.519287109375,
+   "enhancement_ppb": 1.3450927734375,
+   "wind_ms": 2.2360503673553467,
+   "wind_to_deg": 115.65621185302734,
+   "time_utc": "2026-12-30T07:11:21"
+  },
+  "c55": {
+   "name": "near Myingyan",
+   "pixels": 5,
+   "method": null,
+   "xch4_ppb": 1968.8795166015625,
+   "enhancement_ppb": 22.8441162109375,
+   "wind_ms": 2.8725552558898926,
+   "wind_to_deg": 190.3069610595703,
+   "time_utc": "2026-12-30T07:09:58"
+  },
+  "c56": {
+   "name": "near Dhanbad",
+   "pixels": 19,
+   "method": {
+    "rate_kg_h_gamma1": 4444.473795136302,
+    "single_pass_sigma_kg_h": null,
+    "z_single": null,
+    "wind_ms": 1.8839866353583627,
+    "orbits": [
+     "47739"
+    ]
+   },
+   "xch4_ppb": 1962.8968505859375,
+   "enhancement_ppb": -1.7698974609375,
+   "wind_ms": 1.8839865922927856,
+   "wind_to_deg": 153.67724609375,
+   "time_utc": "2026-12-30T07:11:16"
+  },
+  "c60": {
+   "name": "50 km from Hetauda",
+   "pixels": 1,
+   "method": null,
+   "xch4_ppb": 1927.8621826171875,
+   "enhancement_ppb": -13.6029052734375,
+   "wind_ms": 0.7176510691642761,
+   "wind_to_deg": 355.2217102050781,
+   "time_utc": "2026-12-30T07:12:33"
+  },
+  "c62": {
+   "name": "68 km from Dhanbad",
+   "pixels": 20,
+   "method": null,
+   "xch4_ppb": 1960.173583984375,
+   "enhancement_ppb": 2.72314453125,
+   "wind_ms": 3.927711248397827,
+   "wind_to_deg": 145.41102600097656,
+   "time_utc": "2026-12-30T07:11:22"
+  }
+ },
  "log": [
   {
    "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T030310_20261230T030810_47737_03_030000_20261230T041115.nc",
@@ -72,18 +389,148 @@
    "integrity": "verified"
   },
   {
+   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T045310_20261230T045810_47738_03_030000_20261230T055917.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T045810_20261230T050310_47738_03_030000_20261230T060226.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
    "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T050310_20261230T050810_47738_03_030000_20261230T060039.nc",
    "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T050810_20261230T051310_47738_03_030000_20261230T060220.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T051810_20261230T052310_47738_03_030000_20261230T060238.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T052310_20261230T052810_47738_03_030000_20261230T060508.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T052810_20261230T053310_47738_03_030000_20261230T061944.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T053310_20261230T053810_47738_03_030000_20261230T062558.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T053810_20261230T054310_47738_03_030000_20261230T073222.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T054310_20261230T054810_47738_03_030000_20261230T072823.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T062810_20261230T063310_47739_03_030000_20261230T073343.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T063310_20261230T063810_47739_03_030000_20261230T073759.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T063810_20261230T064310_47739_03_030000_20261230T074247.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T064310_20261230T064810_47739_03_030000_20261230T074026.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T064810_20261230T065310_47739_03_030000_20261230T074158.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T065310_20261230T065810_47739_03_030000_20261230T074235.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T065810_20261230T070310_47739_03_030000_20261230T074352.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T070310_20261230T070810_47739_03_030000_20261230T074359.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T070810_20261230T071310_47739_03_030000_20261230T075908.nc",
+   "pixels": 3425,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T071310_20261230T071810_47739_03_030000_20261230T080641.nc",
+   "pixels": 105,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T071810_20261230T072310_47739_03_030000_20261230T091348.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T072310_20261230T072810_47739_03_030000_20261230T090937.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T080810_20261230T081310_47740_03_030000_20261230T091234.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T081310_20261230T081810_47740_03_030000_20261230T091604.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T082810_20261230T083310_47740_03_030000_20261230T092044.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T083310_20261230T083810_47740_03_030000_20261230T092224.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T084310_20261230T084810_47740_03_030000_20261230T093249.nc",
+   "pixels": 1,
    "integrity": "verified"
   }
  ],
  "integrity": {
-  "verified": 14,
+  "verified": 40,
   "unverifiable": 0,
   "mismatch": 0,
   "download_failed": 0,
   "policy": "each granule's MD5 is checked against the Copernicus Data Space catalogue; mismatches are rejected, unverifiable granules are accepted only when the mirror ETag matches"
  },
- "processed_utc": "2026-12-30T06:27:58",
+ "processed_utc": "2026-12-30T09:52:15",
  "source": "Copernicus Sentinel-5P TROPOMI NRTI L2 CH4, s3://meeo-s5p (public mirror)"
 }
