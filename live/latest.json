@@ -1,890 +1,104 @@
 {
  "stream": "NRTI",
- "day": "2026-12-30",
- "granules": 66,
- "orbits": [
-  "47739",
-  "47740"
- ],
- "pixels": 11945,
- "sensing_start": "2026-12-30 07:08:36",
- "sensing_end": "2026-12-30 08:54:42",
- "mean_xch4_ppb": 1956.083251953125,
- "observed_cells": 7052,
- "method_steps": [
-  "qa >= 0.5",
-  "Copernicus checksum",
-  "plane background (60-140 km)",
-  "ABD albedo/aerosol correction",
-  "wind rotation",
-  "footprint drizzle",
-  "noise weight",
-  "KPW phase weight",
-  "flux divergence (20 km)"
- ],
- "texture": {
-  "file": "latest.png",
-  "lo": 1898.103204345703,
-  "hi": 1992.4046484374999,
-  "nodata": 0,
-  "lat_edges": [
-   6.5,
-   37.5
-  ],
-  "lon_edges": [
-   68.0,
-   97.5
-  ]
- },
- "sites": {
-  "jawaharnagar": {
-   "name": "Jawaharnagar landfill, Hyderabad",
-   "pixels": 28,
-   "method": {
-    "rate_kg_h_gamma1": 6535.047408506736,
-    "single_pass_sigma_kg_h": 41652.50193054864,
-    "z_single": 0.1568944746561268,
-    "wind_ms": 2.732255445689674,
-    "orbits": [
-     "47740"
-    ]
-   },
-   "xch4_ppb": 1958.9530029296875,
-   "enhancement_ppb": 3.4302978515625,
-   "wind_ms": 2.732255458831787,
-   "wind_to_deg": 270.7408447265625,
-   "time_utc": "2026-12-30T08:50:01"
-  },
-  "pirana": {
-   "name": "Pirana landfill, Ahmedabad",
-   "pixels": 52,
-   "method": {
-    "rate_kg_h_gamma1": 9917.081169467634,
-    "single_pass_sigma_kg_h": 47163.44729851757,
-    "z_single": 0.21027048991347472,
-    "wind_ms": 3.9757840829853914,
-    "orbits": [
-     "47740"
-    ]
-   },
-   "xch4_ppb": 1966.970703125,
-   "enhancement_ppb": 10.8619384765625,
-   "wind_ms": 3.9757840633392334,
-   "wind_to_deg": 220.02809143066406,
-   "time_utc": "2026-12-30T08:51:41"
-  },
-  "khajod": {
-   "name": "Khajod landfill, Surat",
-   "pixels": 43,
-   "method": {
-    "rate_kg_h_gamma1": -1490.749803699268,
-    "single_pass_sigma_kg_h": 81539.00152021383,
-    "z_single": -0.018282659535997697,
-    "wind_ms": 3.676283784427406,
-    "orbits": [
-     "47740"
-    ]
-   },
-   "xch4_ppb": 1985.8592529296875,
-   "enhancement_ppb": 11.4012451171875,
-   "wind_ms": 3.684929370880127,
-   "wind_to_deg": 189.6854705810547,
-   "time_utc": "2026-12-30T08:51:08"
-  },
-  "deonar": {
-   "name": "Deonar/Mumbai landfill",
-   "pixels": 23,
-   "method": {
-    "rate_kg_h_gamma1": 13608.748966544352,
-    "single_pass_sigma_kg_h": 166310.22019159782,
-    "z_single": 0.0818274965354888,
-    "wind_ms": 1.5260463552693448,
-    "orbits": [
-     "47740"
-    ]
-   },
-   "xch4_ppb": 1992.9761962890625,
-   "enhancement_ppb": 25.5372314453125,
-   "wind_ms": 1.5260463953018188,
-   "wind_to_deg": 84.54489135742188,
-   "time_utc": "2026-12-30T08:50:35"
-  },
-  "jharia": {
-   "name": "Jharia coal field, Jharkhand",
-   "pixels": 23,
-   "method": {
-    "rate_kg_h_gamma1": 4408.08738567217,
-    "single_pass_sigma_kg_h": 55211.57283764986,
-    "z_single": 0.07983991687094645,
-    "wind_ms": 2.250612103745307,
-    "orbits": [
-     "47739"
-    ]
-   },
-   "xch4_ppb": 1962.2630615234375,
-   "enhancement_ppb": -2.2347412109375,
-   "wind_ms": 2.2506120204925537,
-   "wind_to_deg": 150.83900451660156,
-   "time_utc": "2026-12-30T07:11:17"
-  },
-  "c01": {
-   "name": "near Dhaka",
-   "pixels": 7,
-   "method": null,
-   "xch4_ppb": 2016.3597412109375,
-   "enhancement_ppb": 41.128173828125,
-   "wind_ms": 2.3057868480682373,
-   "wind_to_deg": 145.0295867919922,
-   "time_utc": "2026-12-30T07:10:51"
-  },
-  "c03": {
-   "name": "38 km from Dibrugarh",
-   "pixels": 36,
-   "method": {
-    "rate_kg_h_gamma1": -7816.478807969925,
-    "single_pass_sigma_kg_h": 67188.342041393,
-    "z_single": -0.11633683121923732,
-    "wind_ms": 1.6014355863408714,
-    "orbits": [
-     "47739"
-    ]
-   },
-   "xch4_ppb": 1949.33984375,
-   "enhancement_ppb": -0.7818603515625,
-   "wind_ms": 1.6014355421066284,
-   "wind_to_deg": 198.6696014404297,
-   "time_utc": "2026-12-30T07:11:28"
-  },
-  "c09": {
-   "name": "near Dhanbad",
-   "pixels": 21,
-   "method": {
-    "rate_kg_h_gamma1": 793.405828732765,
-    "single_pass_sigma_kg_h": null,
-    "z_single": null,
-    "wind_ms": 2.2738510865359003,
-    "orbits": [
-     "47739"
-    ]
-   },
-   "xch4_ppb": 1962.88525390625,
-   "enhancement_ppb": -0.4757080078125,
-   "wind_ms": 2.273851156234741,
-   "wind_to_deg": 151.38885498046875,
-   "time_utc": "2026-12-30T07:11:17"
-  },
-  "c11": {
-   "name": "55 km from Hosapete",
-   "pixels": 30,
-   "method": {
-    "rate_kg_h_gamma1": 5480.3118169813,
-    "single_pass_sigma_kg_h": 60456.33732878366,
-    "z_single": 0.09064908757501072,
-    "wind_ms": 3.5213604570074764,
-    "orbits": [
-     "47740"
-    ]
-   },
-   "xch4_ppb": 1951.810791015625,
-   "enhancement_ppb": 2.95458984375,
-   "wind_ms": 3.521360397338867,
-   "wind_to_deg": 258.32208251953125,
-   "time_utc": "2026-12-30T08:49:32"
-  },
-  "c13": {
-   "name": "40 km from Phyarpon",
-   "pixels": 2,
-   "method": null,
-   "xch4_ppb": 1976.207763671875,
-   "enhancement_ppb": null,
-   "wind_ms": 1.0671534538269043,
-   "wind_to_deg": 199.24685668945312,
-   "time_utc": "2026-12-30T07:08:36"
-  },
-  "c17": {
-   "name": "43 km from Guwahati",
-   "pixels": 31,
-   "method": null,
-   "xch4_ppb": 1939.70263671875,
-   "enhancement_ppb": 1.29443359375,
-   "wind_ms": 0.9956889748573303,
-   "wind_to_deg": 125.25965118408203,
-   "time_utc": "2026-12-30T07:11:26"
-  },
-  "c18": {
-   "name": "near Nawabganj",
-   "pixels": 2,
-   "method": null,
-   "xch4_ppb": 1970.519287109375,
-   "enhancement_ppb": 1.8896484375,
-   "wind_ms": 2.2360503673553467,
-   "wind_to_deg": 115.65621185302734,
-   "time_utc": "2026-12-30T07:11:21"
-  },
-  "c19": {
-   "name": "near Ahmedabad",
-   "pixels": 54,
-   "method": {
-    "rate_kg_h_gamma1": -8081.016196771667,
-    "single_pass_sigma_kg_h": null,
-    "z_single": null,
-    "wind_ms": 3.991769181401364,
-    "orbits": [
-     "47740"
-    ]
-   },
-   "xch4_ppb": 1967.3997802734375,
-   "enhancement_ppb": 10.1798095703125,
-   "wind_ms": 3.9945502281188965,
-   "wind_to_deg": 218.7167205810547,
-   "time_utc": "2026-12-30T08:51:39"
-  },
-  "c21": {
-   "name": "81 km from Nawabganj",
-   "pixels": 16,
-   "method": null,
-   "xch4_ppb": 1963.4317626953125,
-   "enhancement_ppb": 2.3651123046875,
-   "wind_ms": 3.5019006729125977,
-   "wind_to_deg": 126.22867584228516,
-   "time_utc": "2026-12-30T07:11:22"
-  },
-  "c22": {
-   "name": "49 km from Taungoo",
-   "pixels": 58,
-   "method": {
-    "rate_kg_h_gamma1": -3671.7918143700163,
-    "single_pass_sigma_kg_h": 39291.304191786585,
-    "z_single": -0.09345049470609235,
-    "wind_ms": 1.6778979974261337,
-    "orbits": [
-     "47739"
-    ]
-   },
-   "xch4_ppb": 1954.933349609375,
-   "enhancement_ppb": -2.7755126953125,
-   "wind_ms": 1.6867021322250366,
-   "wind_to_deg": 163.98809814453125,
-   "time_utc": "2026-12-30T07:09:10"
-  },
-  "c24": {
-   "name": "near Pyay",
-   "pixels": 25,
-   "method": {
-    "rate_kg_h_gamma1": 5416.337915225028,
-    "single_pass_sigma_kg_h": 52080.473804346366,
-    "z_single": 0.10399939784674173,
-    "wind_ms": 3.6666178303276644,
-    "orbits": [
-     "47739"
-    ]
-   },
-   "xch4_ppb": 1957.4024658203125,
-   "enhancement_ppb": -2.8380126953125,
-   "wind_ms": 3.6666178703308105,
-   "wind_to_deg": 163.68666076660156,
-   "time_utc": "2026-12-30T07:09:12"
-  },
-  "c25": {
-   "name": "near Ranchi",
-   "pixels": 14,
-   "method": null,
-   "xch4_ppb": 1968.1788330078125,
-   "enhancement_ppb": 10.4156494140625,
-   "wind_ms": 2.9545135498046875,
-   "wind_to_deg": 152.6803436279297,
-   "time_utc": "2026-12-30T07:11:16"
-  },
-  "c26": {
-   "name": "26 km from Shwebo",
-   "pixels": 17,
-   "method": {
-    "rate_kg_h_gamma1": 16585.084444754135,
-    "single_pass_sigma_kg_h": 43899.209219693366,
-    "z_single": 0.37779916175150596,
-    "wind_ms": 3.0633560699662192,
-    "orbits": [
-     "47739"
-    ]
-   },
-   "xch4_ppb": 1947.3114013671875,
-   "enhancement_ppb": 6.51025390625,
-   "wind_ms": 3.0633561611175537,
-   "wind_to_deg": 164.83253479003906,
-   "time_utc": "2026-12-30T07:10:08"
-  },
-  "c27": {
-   "name": "near Aligarh",
-   "pixels": 8,
-   "method": null,
-   "xch4_ppb": 1945.621337890625,
-   "enhancement_ppb": -8.003173828125,
-   "wind_ms": 3.373595952987671,
-   "wind_to_deg": 106.73049926757812,
-   "time_utc": "2026-12-30T08:52:58"
-  },
-  "c28": {
-   "name": "near Hyderabad",
-   "pixels": 30,
-   "method": {
-    "rate_kg_h_gamma1": 8171.345183759756,
-    "single_pass_sigma_kg_h": null,
-    "z_single": null,
-    "wind_ms": 2.7243305760121537,
-    "orbits": [
-     "47740"
-    ]
-   },
-   "xch4_ppb": 1958.6605224609375,
-   "enhancement_ppb": 2.9732666015625,
-   "wind_ms": 2.7243306636810303,
-   "wind_to_deg": 270.3869934082031,
-   "time_utc": "2026-12-30T08:50:01"
-  },
-  "c29": {
-   "name": "65 km from Ranchi",
-   "pixels": 18,
-   "method": {
-    "rate_kg_h_gamma1": -9253.357317566384,
-    "single_pass_sigma_kg_h": 112080.60186216123,
-    "z_single": -0.082559846787282,
-    "wind_ms": 4.436320621406598,
-    "orbits": [
-     "47739"
-    ]
-   },
-   "xch4_ppb": 1967.6668701171875,
-   "enhancement_ppb": 9.418701171875,
-   "wind_ms": 4.436320781707764,
-   "wind_to_deg": 139.44046020507812,
-   "time_utc": "2026-12-30T07:11:27"
-  },
-  "c30": {
-   "name": "129 km from Rajkot",
-   "pixels": 5,
-   "method": null,
-   "xch4_ppb": 1945.568603515625,
-   "enhancement_ppb": -8.706298828125,
-   "wind_ms": 4.051846504211426,
-   "wind_to_deg": 209.6460723876953,
-   "time_utc": "2026-12-30T08:51:56"
-  },
-  "c32": {
-   "name": "near Dhaka",
-   "pixels": 13,
-   "method": null,
-   "xch4_ppb": 1992.3270263671875,
-   "enhancement_ppb": 17.412841796875,
-   "wind_ms": 2.3213086128234863,
-   "wind_to_deg": 143.9803466796875,
-   "time_utc": "2026-12-30T07:10:52"
-  },
-  "c33": {
-   "name": "near Mumbai",
-   "pixels": 13,
-   "method": null,
-   "xch4_ppb": 1987.040771484375,
-   "enhancement_ppb": 20.945556640625,
-   "wind_ms": 2.6527395248413086,
-   "wind_to_deg": 104.14177703857422,
-   "time_utc": "2026-12-30T08:50:32"
-  },
-  "c35": {
-   "name": "105 km from Pune",
-   "pixels": 1,
-   "method": null,
-   "xch4_ppb": 1958.45263671875,
-   "enhancement_ppb": -5.9742431640625,
-   "wind_ms": 1.7276676893234253,
-   "wind_to_deg": 85.25439453125,
-   "time_utc": "2026-12-30T08:50:22"
-  },
-  "c36": {
-   "name": "58 km from Panaji",
-   "pixels": 1,
-   "method": null,
-   "xch4_ppb": 1956.0963134765625,
-   "enhancement_ppb": null,
-   "wind_ms": 3.017366647720337,
-   "wind_to_deg": 76.69526672363281,
-   "time_utc": "2026-12-30T08:49:45"
-  },
-  "c37": {
-   "name": "60 km from Bhuj",
-   "pixels": 1,
-   "method": null,
-   "xch4_ppb": 1944.6734619140625,
-   "enhancement_ppb": 0.4443359375,
-   "wind_ms": 4.256440162658691,
-   "wind_to_deg": 217.24696350097656,
-   "time_utc": "2026-12-30T08:51:58"
-  },
-  "c41": {
-   "name": "98 km from Burhanpur",
-   "pixels": 33,
-   "method": {
-    "rate_kg_h_gamma1": 108.78583590387974,
-    "single_pass_sigma_kg_h": 29319.43544257189,
-    "z_single": 0.003710365982897558,
-    "wind_ms": 2.9098288594764594,
-    "orbits": [
-     "47740"
-    ]
-   },
-   "xch4_ppb": 1974.5123291015625,
-   "enhancement_ppb": 6.1739501953125,
-   "wind_ms": 2.9098289012908936,
-   "wind_to_deg": 202.3737030029297,
-   "time_utc": "2026-12-30T08:51:18"
-  },
-  "c43": {
-   "name": "82 km from Shwebo",
-   "pixels": 12,
-   "method": null,
-   "xch4_ppb": 1938.5467529296875,
-   "enhancement_ppb": -6.9097900390625,
-   "wind_ms": 2.687535047531128,
-   "wind_to_deg": 190.29811096191406,
-   "time_utc": "2026-12-30T07:10:21"
-  },
-  "c48": {
-   "name": "near Hosapete",
-   "pixels": 7,
-   "method": null,
-   "xch4_ppb": 1949.980224609375,
-   "enhancement_ppb": -0.8416748046875,
-   "wind_ms": 3.7367987632751465,
-   "wind_to_deg": 259.99920654296875,
-   "time_utc": "2026-12-30T08:49:26"
-  },
-  "c49": {
-   "name": "26 km from Ranchi",
-   "pixels": 17,
-   "method": null,
-   "xch4_ppb": 1967.399169921875,
-   "enhancement_ppb": 9.739013671875,
-   "wind_ms": 2.6588294506073,
-   "wind_to_deg": 157.86090087890625,
-   "time_utc": "2026-12-30T07:11:14"
-  },
-  "c51": {
-   "name": "120 km from Raurkela",
-   "pixels": 5,
-   "method": null,
-   "xch4_ppb": 1949.343505859375,
-   "enhancement_ppb": -0.723876953125,
-   "wind_ms": 2.7750699520111084,
-   "wind_to_deg": 129.59632873535156,
-   "time_utc": "2026-12-30T07:11:25"
-  },
-  "c52": {
-   "name": "near Nawabganj",
-   "pixels": 2,
-   "method": null,
-   "xch4_ppb": 1970.519287109375,
-   "enhancement_ppb": 1.3450927734375,
-   "wind_ms": 2.2360503673553467,
-   "wind_to_deg": 115.65621185302734,
-   "time_utc": "2026-12-30T07:11:21"
-  },
-  "c55": {
-   "name": "near Myingyan",
-   "pixels": 5,
-   "method": null,
-   "xch4_ppb": 1968.8795166015625,
-   "enhancement_ppb": 22.8441162109375,
-   "wind_ms": 2.8725552558898926,
-   "wind_to_deg": 190.3069610595703,
-   "time_utc": "2026-12-30T07:09:58"
-  },
-  "c56": {
-   "name": "near Dhanbad",
-   "pixels": 19,
-   "method": {
-    "rate_kg_h_gamma1": 4444.473795136302,
-    "single_pass_sigma_kg_h": null,
-    "z_single": null,
-    "wind_ms": 1.8839866353583627,
-    "orbits": [
-     "47739"
-    ]
-   },
-   "xch4_ppb": 1962.8968505859375,
-   "enhancement_ppb": -1.7698974609375,
-   "wind_ms": 1.8839865922927856,
-   "wind_to_deg": 153.67724609375,
-   "time_utc": "2026-12-30T07:11:16"
-  },
-  "c60": {
-   "name": "50 km from Hetauda",
-   "pixels": 1,
-   "method": null,
-   "xch4_ppb": 1927.8621826171875,
-   "enhancement_ppb": -13.6029052734375,
-   "wind_ms": 0.7176510691642761,
-   "wind_to_deg": 355.2217102050781,
-   "time_utc": "2026-12-30T07:12:33"
-  },
-  "c62": {
-   "name": "68 km from Dhanbad",
-   "pixels": 20,
-   "method": null,
-   "xch4_ppb": 1960.173583984375,
-   "enhancement_ppb": 2.72314453125,
-   "wind_ms": 3.927711248397827,
-   "wind_to_deg": 145.41102600097656,
-   "time_utc": "2026-12-30T07:11:22"
-  },
-  "c63": {
-   "name": "near Hosapete",
-   "pixels": 3,
-   "method": null,
-   "xch4_ppb": 1944.9827880859375,
-   "enhancement_ppb": -6.8043212890625,
-   "wind_ms": 3.64870023727417,
-   "wind_to_deg": 260.37811279296875,
-   "time_utc": "2026-12-30T08:49:26"
-  }
- },
+ "day": "2026-12-31",
+ "granules": 17,
+ "pixels": 0,
+ "orbits": [],
+ "note": "no qa>=0.5 pixels over India (cloud/monsoon)",
  "log": [
   {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T030310_20261230T030810_47737_03_030000_20261230T041115.nc",
+   "key": "NRTI/L2__CH4___/2026/12/31/S5P_NRTI_L2__CH4____20261231T030310_20261231T030810_47751_03_030000_20261231T040143.nc",
    "pixels": 0,
    "integrity": "verified"
   },
   {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T030810_20261230T031310_47737_03_030000_20261230T041522.nc",
+   "key": "NRTI/L2__CH4___/2026/12/31/S5P_NRTI_L2__CH4____20261231T030810_20261231T031310_47751_03_030000_20261231T040137.nc",
    "pixels": 0,
    "integrity": "verified"
   },
   {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T031310_20261230T031810_47737_03_030000_20261230T041847.nc",
+   "key": "NRTI/L2__CH4___/2026/12/31/S5P_NRTI_L2__CH4____20261231T031310_20261231T031810_47751_03_030000_20261231T040222.nc",
    "pixels": 0,
    "integrity": "verified"
   },
   {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T031810_20261230T032310_47737_03_030000_20261230T042100.nc",
+   "key": "NRTI/L2__CH4___/2026/12/31/S5P_NRTI_L2__CH4____20261231T031810_20261231T032310_47751_03_030000_20261231T040311.nc",
    "pixels": 0,
    "integrity": "verified"
   },
   {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T032310_20261230T032810_47737_03_030000_20261230T041909.nc",
+   "key": "NRTI/L2__CH4___/2026/12/31/S5P_NRTI_L2__CH4____20261231T032310_20261231T032810_47751_03_030000_20261231T041236.nc",
    "pixels": 0,
    "integrity": "verified"
   },
   {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T032810_20261230T033310_47737_03_030000_20261230T041930.nc",
+   "key": "NRTI/L2__CH4___/2026/12/31/S5P_NRTI_L2__CH4____20261231T032810_20261231T033310_47751_03_030000_20261231T041433.nc",
    "pixels": 0,
    "integrity": "verified"
   },
   {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T033310_20261230T033810_47737_03_030000_20261230T041958.nc",
+   "key": "NRTI/L2__CH4___/2026/12/31/S5P_NRTI_L2__CH4____20261231T033310_20261231T033810_47751_03_030000_20261231T042412.nc",
    "pixels": 0,
    "integrity": "verified"
   },
   {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T033810_20261230T034310_47737_03_030000_20261230T042146.nc",
+   "key": "NRTI/L2__CH4___/2026/12/31/S5P_NRTI_L2__CH4____20261231T033810_20261231T034310_47751_03_030000_20261231T053231.nc",
    "pixels": 0,
    "integrity": "verified"
   },
   {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T034310_20261230T034810_47737_03_030000_20261230T042224.nc",
+   "key": "NRTI/L2__CH4___/2026/12/31/S5P_NRTI_L2__CH4____20261231T034310_20261231T034810_47751_03_030000_20261231T052849.nc",
    "pixels": 0,
    "integrity": "verified"
   },
   {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T034810_20261230T035310_47737_03_030000_20261230T043943.nc",
+   "key": "NRTI/L2__CH4___/2026/12/31/S5P_NRTI_L2__CH4____20261231T042310_20261231T042810_47752_03_030000_20261231T053120.nc",
    "pixels": 0,
    "integrity": "verified"
   },
   {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T035310_20261230T035810_47737_03_030000_20261230T044732.nc",
+   "key": "NRTI/L2__CH4___/2026/12/31/S5P_NRTI_L2__CH4____20261231T042810_20261231T043310_47752_03_030000_20261231T053455.nc",
    "pixels": 0,
    "integrity": "verified"
   },
   {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T035810_20261230T040310_47737_03_030000_20261230T055128.nc",
+   "key": "NRTI/L2__CH4___/2026/12/31/S5P_NRTI_L2__CH4____20261231T043310_20261231T043810_47752_03_030000_20261231T053849.nc",
    "pixels": 0,
    "integrity": "verified"
   },
   {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T044810_20261230T045310_47738_03_030000_20261230T055432.nc",
+   "key": "NRTI/L2__CH4___/2026/12/31/S5P_NRTI_L2__CH4____20261231T044310_20261231T044810_47752_03_030000_20261231T054133.nc",
    "pixels": 0,
    "integrity": "verified"
   },
   {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T045310_20261230T045810_47738_03_030000_20261230T055917.nc",
+   "key": "NRTI/L2__CH4___/2026/12/31/S5P_NRTI_L2__CH4____20261231T044810_20261231T045310_47752_03_030000_20261231T054206.nc",
    "pixels": 0,
    "integrity": "verified"
   },
   {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T045810_20261230T050310_47738_03_030000_20261230T060226.nc",
+   "key": "NRTI/L2__CH4___/2026/12/31/S5P_NRTI_L2__CH4____20261231T045810_20261231T050310_47752_03_030000_20261231T054341.nc",
    "pixels": 0,
    "integrity": "verified"
   },
   {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T050310_20261230T050810_47738_03_030000_20261230T060039.nc",
+   "key": "NRTI/L2__CH4___/2026/12/31/S5P_NRTI_L2__CH4____20261231T050310_20261231T050810_47752_03_030000_20261231T054358.nc",
    "pixels": 0,
    "integrity": "verified"
   },
   {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T050810_20261230T051310_47738_03_030000_20261230T060220.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T051810_20261230T052310_47738_03_030000_20261230T060238.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T052310_20261230T052810_47738_03_030000_20261230T060508.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T052810_20261230T053310_47738_03_030000_20261230T061944.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T053310_20261230T053810_47738_03_030000_20261230T062558.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T053810_20261230T054310_47738_03_030000_20261230T073222.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T054310_20261230T054810_47738_03_030000_20261230T072823.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T062810_20261230T063310_47739_03_030000_20261230T073343.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T063310_20261230T063810_47739_03_030000_20261230T073759.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T063810_20261230T064310_47739_03_030000_20261230T074247.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T064310_20261230T064810_47739_03_030000_20261230T074026.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T064810_20261230T065310_47739_03_030000_20261230T074158.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T065310_20261230T065810_47739_03_030000_20261230T074235.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T065810_20261230T070310_47739_03_030000_20261230T074352.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T070310_20261230T070810_47739_03_030000_20261230T074359.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T070810_20261230T071310_47739_03_030000_20261230T075908.nc",
-   "pixels": 3425,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T071310_20261230T071810_47739_03_030000_20261230T080641.nc",
-   "pixels": 105,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T071810_20261230T072310_47739_03_030000_20261230T091348.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T072310_20261230T072810_47739_03_030000_20261230T090937.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T080810_20261230T081310_47740_03_030000_20261230T091234.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T081310_20261230T081810_47740_03_030000_20261230T091604.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T081810_20261230T082310_47740_03_030000_20261230T092327.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T082310_20261230T082810_47740_03_030000_20261230T092200.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T082810_20261230T083310_47740_03_030000_20261230T092044.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T083310_20261230T083810_47740_03_030000_20261230T092224.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T083810_20261230T084310_47740_03_030000_20261230T092439.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T084310_20261230T084810_47740_03_030000_20261230T093249.nc",
-   "pixels": 1,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T084810_20261230T085310_47740_03_030000_20261230T093526.nc",
-   "pixels": 8347,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T085310_20261230T085810_47740_03_030000_20261230T094656.nc",
-   "pixels": 67,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T085810_20261230T090310_47740_03_030000_20261230T105615.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T090310_20261230T090810_47740_03_030000_20261230T105149.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T094810_20261230T095310_47741_03_030000_20261230T105227.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T095310_20261230T095810_47741_03_030000_20261230T105528.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T095810_20261230T100310_47741_03_030000_20261230T110247.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T100310_20261230T100810_47741_03_030000_20261230T110232.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T100810_20261230T101310_47741_03_030000_20261230T110253.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T101310_20261230T101810_47741_03_030000_20261230T110308.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T101810_20261230T102310_47741_03_030000_20261230T110530.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T102310_20261230T102810_47741_03_030000_20261230T110443.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T102810_20261230T103310_47741_03_030000_20261230T110713.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T103810_20261230T104310_47741_03_030000_20261230T124524.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T104310_20261230T104810_47741_03_030000_20261230T124252.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T104810_20261230T105310_47741_03_030000_20261230T123915.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T112810_20261230T113310_47742_03_030000_20261230T124141.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T113310_20261230T113810_47742_03_030000_20261230T124446.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T113810_20261230T114310_47742_03_030000_20261230T125150.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T114310_20261230T114810_47742_03_030000_20261230T125333.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T114810_20261230T115310_47742_03_030000_20261230T125248.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T115310_20261230T115810_47742_03_030000_20261230T125346.nc",
-   "pixels": 0,
-   "integrity": "verified"
-  },
-  {
-   "key": "NRTI/L2__CH4___/2026/12/30/S5P_NRTI_L2__CH4____20261230T115810_20261230T120310_47742_03_030000_20261230T125512.nc",
+   "key": "NRTI/L2__CH4___/2026/12/31/S5P_NRTI_L2__CH4____20261231T050810_20261231T051310_47752_03_030000_20261231T060259.nc",
    "pixels": 0,
    "integrity": "verified"
   }
  ],
  "integrity": {
-  "verified": 66,
+  "verified": 17,
   "unverifiable": 0,
   "mismatch": 0,
   "download_failed": 0,
   "policy": "each granule's MD5 is checked against the Copernicus Data Space catalogue; mismatches are rejected, unverifiable granules are accepted only when the mirror ETag matches"
  },
- "processed_utc": "2026-12-30T23:41:22",
+ "processed_utc": "2026-12-31T06:22:41",
  "source": "Copernicus Sentinel-5P TROPOMI NRTI L2 CH4, s3://meeo-s5p (public mirror)"
 }
