@@ -1,10 +1,211 @@
 {
  "stream": "NRTI",
  "day": "2027-01-01",
- "granules": 13,
- "pixels": 0,
- "orbits": [],
- "note": "no qa>=0.5 pixels over India (cloud/monsoon)",
+ "granules": 31,
+ "orbits": [
+  "47767",
+  "47768"
+ ],
+ "pixels": 6163,
+ "sensing_start": "2027-01-01 06:31:30",
+ "sensing_end": "2027-01-01 08:13:16",
+ "mean_xch4_ppb": 1954.497314453125,
+ "observed_cells": 3198,
+ "method_steps": [
+  "qa >= 0.5",
+  "Copernicus checksum",
+  "plane background (60-140 km)",
+  "ABD albedo/aerosol correction",
+  "wind rotation",
+  "footprint drizzle",
+  "noise weight",
+  "KPW phase weight",
+  "flux divergence (20 km)"
+ ],
+ "texture": {
+  "file": "latest.png",
+  "lo": 1904.7906762695313,
+  "hi": 1983.6789978027343,
+  "nodata": 0,
+  "lat_edges": [
+   6.5,
+   37.5
+  ],
+  "lon_edges": [
+   68.0,
+   97.5
+  ]
+ },
+ "sites": {
+  "jawaharnagar": {
+   "name": "Jawaharnagar landfill, Hyderabad",
+   "pixels": 48,
+   "method": {
+    "rate_kg_h_gamma1": 945.4954200806633,
+    "single_pass_sigma_kg_h": 41652.50193054864,
+    "z_single": 0.022699606896536054,
+    "wind_ms": 3.2375054812303063,
+    "orbits": [
+     "47768"
+    ]
+   },
+   "xch4_ppb": 1958.5836181640625,
+   "enhancement_ppb": 1.5482177734375,
+   "wind_ms": 3.2375054359436035,
+   "wind_to_deg": 284.1910705566406,
+   "time_utc": "2027-01-01T08:12:24"
+  },
+  "c03": {
+   "name": "38 km from Dibrugarh",
+   "pixels": 5,
+   "method": null,
+   "xch4_ppb": 1976.1552734375,
+   "enhancement_ppb": null,
+   "wind_ms": 1.3151344060897827,
+   "wind_to_deg": 193.43795776367188,
+   "time_utc": "2027-01-01T06:34:17"
+  },
+  "c07": {
+   "name": "near Shivamogga",
+   "pixels": 21,
+   "method": null,
+   "xch4_ppb": 1937.896728515625,
+   "enhancement_ppb": -15.05224609375,
+   "wind_ms": 5.090843677520752,
+   "wind_to_deg": 271.4350891113281,
+   "time_utc": "2027-01-01T08:11:44"
+  },
+  "c11": {
+   "name": "55 km from Hosapete",
+   "pixels": 43,
+   "method": {
+    "rate_kg_h_gamma1": 12483.477160975088,
+    "single_pass_sigma_kg_h": 60456.33732878366,
+    "z_single": 0.20648748687975219,
+    "wind_ms": 4.570187857953091,
+    "orbits": [
+     "47768"
+    ]
+   },
+   "xch4_ppb": 1965.80615234375,
+   "enhancement_ppb": 9.6336669921875,
+   "wind_ms": 4.570188045501709,
+   "wind_to_deg": 271.9359436035156,
+   "time_utc": "2027-01-01T08:12:07"
+  },
+  "c14": {
+   "name": "59 km from Proddatur",
+   "pixels": 4,
+   "method": null,
+   "xch4_ppb": 1962.6424560546875,
+   "enhancement_ppb": 9.9544677734375,
+   "wind_ms": 4.576947212219238,
+   "wind_to_deg": 266.2743225097656,
+   "time_utc": "2027-01-01T08:11:31"
+  },
+  "c16": {
+   "name": "30 km from Davangere",
+   "pixels": 5,
+   "method": null,
+   "xch4_ppb": 1939.506103515625,
+   "enhancement_ppb": -14.4320068359375,
+   "wind_ms": 5.270449638366699,
+   "wind_to_deg": 268.2585754394531,
+   "time_utc": "2027-01-01T08:11:53"
+  },
+  "c22": {
+   "name": "49 km from Taungoo",
+   "pixels": 1,
+   "method": null,
+   "xch4_ppb": 1888.3095703125,
+   "enhancement_ppb": null,
+   "wind_ms": 0.9976217746734619,
+   "wind_to_deg": 216.917236328125,
+   "time_utc": "2027-01-01T06:32:07"
+  },
+  "c28": {
+   "name": "near Hyderabad",
+   "pixels": 48,
+   "method": {
+    "rate_kg_h_gamma1": -6545.821592968448,
+    "single_pass_sigma_kg_h": null,
+    "z_single": null,
+    "wind_ms": 3.16565444778412,
+    "orbits": [
+     "47768"
+    ]
+   },
+   "xch4_ppb": 1959.2802734375,
+   "enhancement_ppb": 2.2095947265625,
+   "wind_ms": 3.165654420852661,
+   "wind_to_deg": 285.30963134765625,
+   "time_utc": "2027-01-01T08:12:24"
+  },
+  "c48": {
+   "name": "near Hosapete",
+   "pixels": 36,
+   "method": {
+    "rate_kg_h_gamma1": -27571.28725086401,
+    "single_pass_sigma_kg_h": 67213.39725149497,
+    "z_single": -0.4102052325624824,
+    "wind_ms": 4.743926846987152,
+    "orbits": [
+     "47768"
+    ]
+   },
+   "xch4_ppb": 1957.1314697265625,
+   "enhancement_ppb": 0.4139404296875,
+   "wind_ms": 4.743927001953125,
+   "wind_to_deg": 269.7580871582031,
+   "time_utc": "2027-01-01T08:12:00"
+  },
+  "c50": {
+   "name": "49 km from Tumakuru",
+   "pixels": 35,
+   "method": {
+    "rate_kg_h_gamma1": -2972.985533720443,
+    "single_pass_sigma_kg_h": 71193.3418484018,
+    "z_single": -0.041759319853970064,
+    "wind_ms": 4.602332762343601,
+    "orbits": [
+     "47768"
+    ]
+   },
+   "xch4_ppb": 1946.8966064453125,
+   "enhancement_ppb": -3.2135009765625,
+   "wind_ms": 4.602332592010498,
+   "wind_to_deg": 275.6665954589844,
+   "time_utc": "2027-01-01T08:11:28"
+  },
+  "c55": {
+   "name": "near Myingyan",
+   "pixels": 2,
+   "method": null,
+   "xch4_ppb": 1931.1759033203125,
+   "enhancement_ppb": null,
+   "wind_ms": 2.2708680629730225,
+   "wind_to_deg": 176.0944366455078,
+   "time_utc": "2027-01-01T06:32:47"
+  },
+  "c63": {
+   "name": "near Hosapete",
+   "pixels": 35,
+   "method": {
+    "rate_kg_h_gamma1": -17593.386591410803,
+    "single_pass_sigma_kg_h": 71916.80985859744,
+    "z_single": -0.24463524767022973,
+    "wind_ms": 4.6454369278203975,
+    "orbits": [
+     "47768"
+    ]
+   },
+   "xch4_ppb": 1957.490234375,
+   "enhancement_ppb": 0.404296875,
+   "wind_ms": 4.645436763763428,
+   "wind_to_deg": 270.8646545410156,
+   "time_utc": "2027-01-01T08:11:59"
+  }
+ },
  "log": [
   {
    "key": "NRTI/L2__CH4___/2027/01/01/S5P_NRTI_L2__CH4____20270101T030310_20270101T030810_47765_03_030000_20270101T035407.nc",
@@ -52,6 +253,11 @@
    "integrity": "verified"
   },
   {
+   "key": "NRTI/L2__CH4___/2027/01/01/S5P_NRTI_L2__CH4____20270101T043310_20270101T043810_47766_03_030000_20270101T052513.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
    "key": "NRTI/L2__CH4___/2027/01/01/S5P_NRTI_L2__CH4____20270101T043810_20270101T044310_47766_03_030000_20270101T052247.nc",
    "pixels": 0,
    "integrity": "verified"
@@ -70,15 +276,100 @@
    "key": "NRTI/L2__CH4___/2027/01/01/S5P_NRTI_L2__CH4____20270101T045810_20270101T050310_47766_03_030000_20270101T055209.nc",
    "pixels": 0,
    "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2027/01/01/S5P_NRTI_L2__CH4____20270101T054810_20270101T055310_47767_03_030000_20270101T065353.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2027/01/01/S5P_NRTI_L2__CH4____20270101T055310_20270101T055810_47767_03_030000_20270101T065806.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2027/01/01/S5P_NRTI_L2__CH4____20270101T055810_20270101T060310_47767_03_030000_20270101T070118.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2027/01/01/S5P_NRTI_L2__CH4____20270101T060310_20270101T060810_47767_03_030000_20270101T070358.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2027/01/01/S5P_NRTI_L2__CH4____20270101T060810_20270101T061310_47767_03_030000_20270101T070318.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2027/01/01/S5P_NRTI_L2__CH4____20270101T061310_20270101T061810_47767_03_030000_20270101T070454.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2027/01/01/S5P_NRTI_L2__CH4____20270101T061810_20270101T062310_47767_03_030000_20270101T070412.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2027/01/01/S5P_NRTI_L2__CH4____20270101T062310_20270101T062810_47767_03_030000_20270101T070625.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2027/01/01/S5P_NRTI_L2__CH4____20270101T062810_20270101T063310_47767_03_030000_20270101T071934.nc",
+   "pixels": 47,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2027/01/01/S5P_NRTI_L2__CH4____20270101T063310_20270101T063810_47767_03_030000_20270101T072955.nc",
+   "pixels": 64,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2027/01/01/S5P_NRTI_L2__CH4____20270101T063810_20270101T064310_47767_03_030000_20270101T073741.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2027/01/01/S5P_NRTI_L2__CH4____20270101T064310_20270101T064810_47767_03_030000_20270101T083414.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2027/01/01/S5P_NRTI_L2__CH4____20270101T072810_20270101T073310_47768_03_030000_20270101T083353.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2027/01/01/S5P_NRTI_L2__CH4____20270101T073310_20270101T073810_47768_03_030000_20270101T083656.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2027/01/01/S5P_NRTI_L2__CH4____20270101T074810_20270101T075310_47768_03_030000_20270101T084307.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2027/01/01/S5P_NRTI_L2__CH4____20270101T075310_20270101T075810_47768_03_030000_20270101T084414.nc",
+   "pixels": 0,
+   "integrity": "verified"
+  },
+  {
+   "key": "NRTI/L2__CH4___/2027/01/01/S5P_NRTI_L2__CH4____20270101T080810_20270101T081310_47768_03_030000_20270101T084629.nc",
+   "pixels": 6052,
+   "integrity": "verified"
   }
  ],
  "integrity": {
-  "verified": 13,
+  "verified": 31,
   "unverifiable": 0,
   "mismatch": 0,
   "download_failed": 0,
   "policy": "each granule's MD5 is checked against the Copernicus Data Space catalogue; mismatches are rejected, unverifiable granules are accepted only when the mirror ETag matches"
  },
- "processed_utc": "2027-01-01T06:55:48",
+ "processed_utc": "2027-01-01T10:12:01",
  "source": "Copernicus Sentinel-5P TROPOMI NRTI L2 CH4, s3://meeo-s5p (public mirror)"
 }
