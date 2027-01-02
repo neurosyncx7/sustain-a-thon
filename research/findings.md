@@ -133,7 +133,7 @@ first/last overpass, wind, the stack image, z/p/q, calibrated t/h (16/50/84%), a
 Tiers: confirmed (q <= 0.05), detected (z >= 3), tentative (2 <= z < 3), not detected (upper limit).
 
 <!-- R6-TABLE -->
-Generated 2027-01-01T14:10 UTC from TROPOMI 2023-01-01..2026-12-29, 22,032,645 pixels, 64 sites tested: 11 confirmed, 14 at z >= 3.
+Generated 2027-01-02T12:45 UTC from TROPOMI 2023-01-01..2026-12-29, 22,032,645 pixels, 64 sites tested: 11 confirmed, 14 at z >= 3.
 
 | # | Site | Tier | t CH4/h [68%] | z | q (BY) | Sector | t CO2e20 per INR lakh |
 |---|---|---|---|---|---|---|---|
